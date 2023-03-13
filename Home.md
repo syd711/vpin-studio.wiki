@@ -19,12 +19,12 @@ It includes the active competitions, player ranking and and latest scores.
 The dashboard layout shown on startup of the Studio does not match with the one
 shown as overlay.
 
-<img src="./dashboard1.png" width="800"><br/>
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard1.png|alt=]]
 _The VPin Studio Dashboard_
 
 The actual overlay is shown on the VPin startup or when the overlay key (mapped in the preferences) was pressed:
 
-<img src="./vpin-dashboard.png" width="800"><br/>
+<img src="vpin-dashboard.png" width="800"><br/>
 _The VPin Overlay_
 
 ## Tables
