@@ -1,6 +1,4 @@
-# Documentation
-
-The given documentation gives a brief summary about the most important features of the VPin Studio.
+This wiki gives a summary about the most important features of the VPin Studio.
 Be aware that the given screenshots might not match with the latest release.
 
 * [Dashboard](#dashboard)
