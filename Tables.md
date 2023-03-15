@@ -1,1 +1,15 @@
-sadf
+
+The table management is the heart of the software and contains different
+functionalities and validators that help you to get the best experience out of your VPin.
+
+<img src="./tables1.png" width="800"><br/>
+_Table Overview_
+
+The table validation ensures that all tables are setup properly and that
+all highscores can be read. If specific validators do not apply to your VPin,
+you can disable them in the preferences. Additionally, you can disable validations
+for every table.
+
+<img src="./tables-validation.png" width="800"><br/>
+_Validation Issue Example_
+
