@@ -14,3 +14,7 @@
 * [Competition Widgets](https://github.com/syd711/vpin-studio/wiki/Dashboard#offline--online-competition-widget)
 
 ## [Tables](https://github.com/syd711/vpin-studio/wiki/Tables)
+
+## [Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions)
+
+## [Players](https://github.com/syd711/vpin-studio/wiki/Players)
