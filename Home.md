@@ -14,8 +14,7 @@ The VPin Studio is a toolbox for Visual Pinball tables. It provides various feat
 
 The VPin Studio only supports VPX tables and requires PinUP Popper to be installed as front end for your VPin.
 
-
-## Installation
+## Download & Installation
 
 Download the latest installer from the [releases section](https://github.com/syd711/vpin-studio/releases). 
 
