@@ -7,6 +7,7 @@ shown as overlay.
 _The VPin Studio Dashboard_
 
 ## Latest Highscore Widget
+
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/latest-scores-widget.png]]
 _Latest Highscore Widget_
 
