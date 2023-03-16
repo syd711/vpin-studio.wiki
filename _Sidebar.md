@@ -5,6 +5,8 @@
 * [Bug Tracking](https://github.com/syd711/vpin-studio/wiki#bug-tracking)
 * [Features](https://github.com/syd711/vpin-studio/wiki#features)
 
+## [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores)
+
 ## [Dashboard](https://github.com/syd711/vpin-studio/wiki/Dashboard)
 
 * [Latest Highscore Widget](https://github.com/syd711/vpin-studio/wiki/Dashboard#latest-highscores-widget)
