@@ -1,9 +1,12 @@
-
 The table management is the heart of the software and contains different
 functionalities and validators that help you to get the best experience out of your VPin.
 
 <img src="./tables1.png" width="800"><br/>
 _Table Overview_
+
+## Table Scans
+
+## Table Validations
 
 The table validation ensures that all tables are setup properly and that
 all highscores can be read. If specific validators do not apply to your VPin,
@@ -12,4 +15,12 @@ for every table.
 
 <img src="./tables-validation.png" width="800"><br/>
 _Validation Issue Example_
+
+## Table Script Inspection
+
+## Table Import/Export
+
+## Media View
+
+
 
