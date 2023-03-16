@@ -5,3 +5,8 @@ shown as overlay.
 
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard1.png|alt=]]
 _The VPin Studio Dashboard_
+
+## Latest Highscore Widget
+## Player Ranking Widget
+## Offline Competition Widget
+## Latest Highscore Widget
