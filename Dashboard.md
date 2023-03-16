@@ -7,6 +7,9 @@ shown as overlay.
 _The VPin Studio Dashboard_
 
 ## Latest Highscore Widget
+
 ## Player Ranking Widget
+
 ## Offline Competition Widget
+
 ## Latest Highscore Widget
