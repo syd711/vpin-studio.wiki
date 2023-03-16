@@ -1,7 +1,5 @@
 [[https://github.com/syd711/vpin-studio/blob/main/vpin-studio-ui/src/main/resources/de/mephisto/vpin/ui/logo-128.png|alt=]]
 
-_The VPin Studio Dashboard_
-
 ## What is the VPin Studio?
 
 The VPin Studio is a toolbox for Visual Pinball tables. It provides various features such as:
