@@ -1,7 +1,7 @@
 # Welcome to the VPin Studio
 
-<img src="vpin-dashboard.png" width="800"><br/>
-
+[[https://github.com/syd711/vpin-studio/blob/main/vpin-studio-ui/src/main/resources/de/mephisto/vpin/ui/logo-128.png|alt=]]
+_The VPin Studio Dashboard_
 
 ## What is the VPin Studio?
 
