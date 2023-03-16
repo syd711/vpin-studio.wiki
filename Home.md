@@ -7,10 +7,6 @@ The VPin Studio is a toolbox for Visual Pinball tables. It provides various feat
 - table archiving
 - Discord integration
 - highscore card generation
-- ...
-
-
-## Requirements
 
 The VPin Studio only supports VPX tables and requires PinUP Popper to be installed as front end for your VPin.
 
