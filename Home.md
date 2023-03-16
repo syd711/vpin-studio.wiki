@@ -21,6 +21,6 @@ Download the latest installer from the [releases section](https://github.com/syd
 In general, the VPin Studio has a client/server architecture,
 supporting the configuration of multiple VPins with one client.
 That's why every release comes with two different installers:
-- Full Installer: this installer must always be installed on the actual VPin and contains the server and the client UI.
-- Client Installer: this installer only contains the UI client which let's you connect from any other Windows PC to your VPin.
+- **Full Installer**: this installer must always be installed on the actual VPin and contains the server and the client UI.
+- **Client Installer**: this installer only contains the UI client which let's you connect from any other Windows PC to your VPin.
 
