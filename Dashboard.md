@@ -28,6 +28,8 @@ _Player Ranking Widget_
 The total score of the player is calculated by a certain amount of points for every score position.
 Additionally, the amount of competitions won by the player can also be taken into account.
 
+These points can be customized in the Settings:**_ Players Prefernces -> Ranking_**
+
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/players/player-score-points.png|alt=]]
 
 _Player Ranking Points_
