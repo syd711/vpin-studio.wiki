@@ -4,3 +4,10 @@
 * [Download and Installation](https://github.com/syd711/vpin-studio/wiki#download--installation)
 
 ## [Dashboard](https://github.com/syd711/vpin-studio/wiki/Dashboard)
+
+* [Latest Highscore Widget](https://github.com/syd711/vpin-studio/dashboard#latest-highscores-widget)
+* [Player Ranking Widget](https://github.com/syd711/vpin-studio/dashboard#player-ranking-widget)
+* [Offline Competition Widget](https://github.com/syd711/vpin-studio/dashboard#offline-competition-widget)
+* [Online Competition Widget](https://github.com/syd711/vpin-studio/dashboard#online-competition-widget)
+
+## [Tables](https://github.com/syd711/vpin-studio/wiki/Tables)
