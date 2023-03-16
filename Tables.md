@@ -6,6 +6,8 @@ _Table Overview_
 
 ## Table Scans
 
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-scan.png]]
+
 ## Table Validations
 
 The table validation ensures that all tables are setup properly and that
