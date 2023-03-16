@@ -12,4 +12,4 @@ _The VPin Studio Dashboard_
 
 ## Offline Competition Widget
 
-## Latest Highscore Widget
+## Online Competition Widget
