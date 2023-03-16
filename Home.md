@@ -1,3 +1,11 @@
+# Welcome to the VPin Studio
+
+<img src="vpin-dashboard.png" width="800"><br/>
+
+
+## What is the VPin Studio?
+
+
 This wiki gives a summary about the most important features of the VPin Studio.
 Be aware that the given screenshots might not match with the latest release.
 
