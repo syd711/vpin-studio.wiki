@@ -15,22 +15,14 @@ The VPin Studio is a toolbox for Visual Pinball tables. It provides various feat
 
 The VPin Studio only supports VPX tables and requires PinUP Popper to be installed as front end for your VPin.
 
+
 ## Installation
 
+Download the latest installer from the [releases section](https://github.com/syd711/vpin-studio/releases). 
 
-This wiki gives a summary about the most important features of the VPin Studio.
-Be aware that the given screenshots might not match with the latest release.
+In general, the VPin Studio has a client/server architecture,
+supporting the configuration of multiple VPins with one client.
+That's why every release comes with two different installers:
+- Full Installer: this installer must always be installed on the actual VPin and contains the server and the client UI.
+- Client Installer: this installer only contains the UI client which let's you connect from any other Windows PC to your VPin.
 
-* [Dashboard](#dashboard)
-* [Tables](#tables)
-* [Player](#players)
-* [Competitions](#competitions)
-* [Highscore Cards](#highscore-cards)
-* [Trouble Shooting / FAQ](#trouble-shooting)
-
-
-
-The actual overlay is shown on the VPin startup or when the overlay key (mapped in the preferences) was pressed:
-
-<img src="vpin-dashboard.png" width="800"><br/>
-_The VPin Overlay_
