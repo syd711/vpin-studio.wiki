@@ -30,7 +30,7 @@ Additionally, the amount of competitions won by the player can also be taken int
 
 These points can be customized in the Settings: **_Players Prefernces -> Ranking_**
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/players/player-score-points.png|alt=|width=100]]
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/players/player-score-points.png | alt= | width=100]]
 
 _Player Ranking Points_
 
