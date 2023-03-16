@@ -13,6 +13,10 @@ all highscores can be read. If specific validators do not apply to your VPin,
 you can disable them in the preferences. Additionally, you can disable validations
 for every table.
 
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-validate.png]]
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/validation-states.png]]
+
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/validation-error.png]]
 _Validation Issue Example_
 
@@ -20,7 +24,11 @@ _Validation Issue Example_
 
 ## Table Import/Export
 
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-export.png]]
+
 ## Media View
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png]]
 
 
 
