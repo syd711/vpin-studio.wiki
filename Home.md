@@ -26,6 +26,13 @@ That's why every release comes with two different installers:
 You have feedback or want to report a bug? Join the VPin Studio Discord server:
 https://discord.com/invite/69YqHYd3wD
 
+## Bug Tracking 
+
+Please do not hesitate to report bugs of feature wishes on Github.
+https://github.com/syd711/vpin-studio/issues
+
+Alternatively, you can also contact the me via the Discord server link above.
+
 ## Features
 
 The given overview shows the key features and roadmap of the VPin Studio
