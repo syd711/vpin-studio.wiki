@@ -35,7 +35,18 @@ These points can be customized in the Settings: **_Players Prefernces -> Ranking
 _Player Ranking Points_
 
 
+## Offline / Online Competition Widget
 
-## Offline Competition Widget
+The dashboard shows two type of competition widgets: offline competition and Discord (online) competition.
+The widgets shows all mandatory information about an active competition such as the name, start- and end-date and
+the current highscore.
 
-## Online Competition Widget
+When the widget is used on for the VPin overlay, the widgets shows an additionial row with the first place and some other additional data:
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/offline-competitions-widget-full.png]]
+_Competition Widget Full View_
+
+When used inside the VPin Studio, a compact view is used:
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/offline-competitions-widget.png]]
+_Competition Widget Compact View_
