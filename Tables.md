@@ -67,7 +67,7 @@ Note that this inspection only allows to view the table script and does not modi
 ## Table Export
 
 The table overview has a button to export tables into the tables repository manager.
-More about the table import and export and the table repositories can be found in the [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repository) section.
+More about the table import and export and the table repositories can be found in the [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories) section.
 
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-export.png]]
 
