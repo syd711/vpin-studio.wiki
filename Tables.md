@@ -59,7 +59,15 @@ the previously "Dismiss" messages.
 
 ## Table Script Inspection
 
+The table inspection is a small utility to take a look on the table script of every table.
+The action triggers the export of the VPX table script into a temporary file and shows it to the user.
+This somes in handy if for some reason the ROM name resolving fails and you want to look up the actual name.
+Note that this inspection only allows to view the table script and does not modify the table in any way!
+
 ## Table Import/Export
+
+The table overview has a button to export tables into the tables repository manager.
+More about the table import and export and the table repositories can be found in the "Table Repositories" section.
 
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-export.png]]
 
