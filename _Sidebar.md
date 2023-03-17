@@ -40,9 +40,10 @@
 
 ## [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager)
 
+## [Players](https://github.com/syd711/vpin-studio/wiki/Players)
+
 ## [Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions)
 
-## [Players](https://github.com/syd711/vpin-studio/wiki/Players)
 
 ## [Preferences](https://github.com/syd711/vpin-studio/wiki/Preferences)
 
