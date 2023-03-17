@@ -15,7 +15,7 @@ This table scan has three main task:
 - determine the default image that should be used for highscore cards and competitions
 
 Once the scan is finished, the overall table status is visalized using a green icon if everything is fine
-or a red one if one of the validators ound an issue:
+or a red one if one of the validators ound an issue (see also next section "Table Validation").
 
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/validation-states.png]]
 
@@ -28,7 +28,6 @@ The action supports multi-selection, so you can re-scan multiple tables at once.
 
 _Table Scan Button_
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-validate.png]]
 
 
 ## Table Validations
@@ -38,6 +37,7 @@ all highscores can be read. If specific validators do not apply to your VPin,
 you can disable them in the preferences. Additionally, you can disable validations
 for every table.
 
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-validate.png]]
 
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/validation-states.png]]
 
