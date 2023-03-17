@@ -16,6 +16,9 @@
 
 ## [Tables](https://github.com/syd711/vpin-studio/wiki/Tables)
 
+* [Table Scan](https://github.com/syd711/vpin-studio/wiki/Tables#table-scans)
+* [Table Validation](https://github.com/syd711/vpin-studio/wiki/Tables#table-validations)
+
 ## [Table Repository](https://github.com/syd711/vpin-studio/wiki/Table-Repository)
 
 ## [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager)
