@@ -1,1 +1,3 @@
-sdf
+## Offline Competitions
+
+## Discord Competitions
