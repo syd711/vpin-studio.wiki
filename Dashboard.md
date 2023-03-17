@@ -6,6 +6,11 @@ shown as overlay.
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard1.png|alt=]]
 _The VPin Studio Dashboard_
 
+## Dashboard Customization
+
+At this point, the customization of the dashboard is not possible.
+Please write a ticket if you have ideas how to improve the dashboard.
+
 ## Latest Highscore Widget
 
 The latest highscores widget shows the recently created highscore, sorted by date.
