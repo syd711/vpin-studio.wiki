@@ -16,6 +16,10 @@
 
 ## [Tables](https://github.com/syd711/vpin-studio/wiki/Tables)
 
+## [Table Repository](https://github.com/syd711/vpin-studio/wiki/Table-Repository)
+
+## [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager)
+
 ## [Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions)
 
 ## [Players](https://github.com/syd711/vpin-studio/wiki/Players)
