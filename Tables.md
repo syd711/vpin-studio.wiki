@@ -1,5 +1,6 @@
 The table management is the heart of the software and contains different
 functionalities and validators that help you to get the best experience out of your VPin.
+It's main task is to see, validate and improve the resolved configuration and media assets for every table.
 
 <img src="./tables1.png" width="800"><br/>
 _Table Overview_
