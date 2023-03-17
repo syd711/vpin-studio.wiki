@@ -42,8 +42,8 @@
 
 ## [Players](https://github.com/syd711/vpin-studio/wiki/Players)
 
-* [](https://github.com/syd711/vpin-studio/wiki/Players#buildin-users)
-* [](https://github.com/syd711/vpin-studio/wiki/Players#discord-users)
+* [Build-In Players](https://github.com/syd711/vpin-studio/wiki/Players#buildin-users)
+* [Discord Players](https://github.com/syd711/vpin-studio/wiki/Players#discord-users)
 
 ## [Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions)
 
