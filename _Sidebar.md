@@ -53,6 +53,8 @@
 * [Offline Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions#offline-competitions)
 * [Discord Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions#discord-competitions)
 
-## [Preferences](https://github.com/syd711/vpin-studio/wiki/Preferences)
+## [Other Preferences](https://github.com/syd711/vpin-studio/wiki/Other-Preferences)
+
+* [Automatic Shutdown](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#automatic-shutdown)
 
 ## [FAQ](https://github.com/syd711/vpin-studio/wiki/FAQ)
