@@ -33,14 +33,23 @@ _Table Scan Button_
 
 ## Table Validations
 
-The table validation ensures that all tables are setup properly and that
-all highscores can be read. If specific validators do not apply to your VPin,
+The table validation ensures that all tables are setup properly and gives you hints
+what configuration or assets are missing or should be adjusted. 
+If specific validators do not apply to your VPin,
 you can disable them in the preferences. Additionally, you can disable validations
-for every table.
+for every table. The colored icon in front of every table indicates the overall validation state
+of the table. If the icon is green, no issue was found. Otherwise check the footer information
+and take the required action.
+
+__**Note that the validators are likely to change in the future. Feel free to suggest additional ones here!**__
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/validation-states.png]]
+
+_Table Validation State_
+
 
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-validate.png]]
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/validation-states.png]]
 
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/validation-error.png]]
 _Validation Issue Example_
