@@ -108,10 +108,18 @@ The default image is resolved in this order:
 * If not _directb2s_ file is found, the video or image of Popper's media configuration is taken from screen "Backglass". The VPin Studio Server extracts an image from the video if one is available there.
 * If none of the previous media is found, the PUP pack of the table (if available) is analyzed. If a default video for the backglass can be determined, an image is extracted from this video. (Because this can result in rather unexpected results, this is the last option).
 
+Alternatively, the upload action can be used to set a default image manually.
+
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/default-background-view.png]]
 
 ### Highscores
 
+The highscore section gives a complete summary about the tables highscore, including the highscore history that is generated
+by the VPin Studio Server. Read more about highscores in section [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores).
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/highscores-view.png]]
+
+_Table Highscore Details_
 
 ### Point Of View (POV)
 
