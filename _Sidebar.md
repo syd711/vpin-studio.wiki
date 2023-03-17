@@ -31,6 +31,13 @@
 
 ## [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories)
 
+* [VPA Files](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-files)
+  * [Manifest Data](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#manifest-data)
+  * [Details](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#details)
+* [Repository Settings](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#repository-settings)
+* [VPA Download](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-download)
+* [VPA Upload](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-upload)
+
 ## [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager)
 
 ## [Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions)
