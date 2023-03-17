@@ -22,7 +22,7 @@
 * [Table Script Inspection](https://github.com/syd711/vpin-studio/wiki/Tables#table-script-inspection)
 * [Table Export](https://github.com/syd711/vpin-studio/wiki/Tables#table-export)
 * [Tables Sidebar](https://github.com/syd711/vpin-studio/wiki/Tables#table-sidebar)
-* [Media View](https://github.com/syd711/vpin-studio/wiki/Tables#media-view)
+  * [Media View](https://github.com/syd711/vpin-studio/wiki/Tables#media-view)
   * [Default Background](https://github.com/syd711/vpin-studio/wiki/Tables#default-background)
   * [Highscores](https://github.com/syd711/vpin-studio/wiki/Tables#highscores)
   * [Point of View (POV)](https://github.com/syd711/vpin-studio/wiki/Tables#point-of-view-pov)
