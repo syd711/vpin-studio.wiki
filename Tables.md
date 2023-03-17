@@ -122,7 +122,8 @@ The section has the additional actions:
 * Card: shows the current highscore card for the selected table. The card is re-generated for every call of this action.
 * Reset: resets the highscore.
 
-**ATTENTION**
+**ATTENTION!!!**
+
 **Once the highscore has been deleted, it can only be restored if you have backed up your table! The VPin Studio supports the backup of tables, including their highscore. So you might want to create one before deleting your scores.**
 
 More information of how to backup and restore tables can be found in the section [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repository).
@@ -133,9 +134,29 @@ _Table Highscore Details_
 
 ### Point Of View (POV)
 
+"Point Of View" (POV) files allow you to configure view and physics specific parameters for a table outside the VPX editor.
+The VPin Studio supports the automatic generation/extraction of these files via VPX and supports the configuration
+for some of the settings that are supported by POV files.
+
+If no POV file is found for a table, the VPin Studio offers a button to extract the POV file:
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-1.png]]
+
+_POV File Extraction Button_
+
+Once the extraction has been finished, multiple editors are shown to configure POV settings.
+The details of these fields are not part of this wiki. Please consult the usual forums for questions
+regarding POV.
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-2.png]]
+
+_POV Settings Editor_
+
 ### Audio Settings
+
+https://github.com/syd711/vpin-studio/blob/main/documentation/tables/audio-view.png
 
 ### Metadata
 
-
+https://github.com/syd711/vpin-studio/blob/main/documentation/tables/metadata-view.png
 
