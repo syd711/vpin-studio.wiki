@@ -29,7 +29,7 @@
   * [Audio Settings](https://github.com/syd711/vpin-studio/wiki/Tables#audio-settings)
   * [Metadata](https://github.com/syd711/vpin-studio/wiki/Tables#metadata)
 
-## [Table Repository](https://github.com/syd711/vpin-studio/wiki/Table-Repository)
+## [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories)
 
 ## [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager)
 
