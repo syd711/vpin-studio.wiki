@@ -73,9 +73,28 @@ More about the table import and export and the table repositories can be found i
 
 ## Table Sidebar
 
+The table overviews left sidebar sums up the different aspects of the selected table.
+It helps you gain more more insights into the tables configuration and tweak it.
+
 ### Media View
 
+The media view shows the summary of your PinUP Popper media configuration of the selected table.
+In combination with the table validators, it quickly reveals if you missed to configure for some tables.
+
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png]]
+
+_The Table Media View_
+
+If you don't use some screens or audio sections from Popper, you can ignore the validation of those
+in the preferences. Open the settings and go to section _**PinUP Popper Settings -> Screens**_ and disable the 
+section that should be ignored.
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/screen-preferences.png]]
+
+_PinUP Popper Screen Preferences_
+
+If the screens are disabled, the corresponding media validators in the validator preferences section
+are disabled automatically.
 
 ### Default Background
 
