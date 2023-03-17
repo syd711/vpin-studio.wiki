@@ -126,7 +126,7 @@ The section has the additional actions:
 
 **Once the highscore has been deleted, it can only be restored if you have backed up your table! The VPin Studio supports the backup of tables, including their highscore. So you might want to create one before deleting your scores.**
 
-More information of how to backup and restore tables can be found in the section [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repository).
+More information of how to backup and restore tables can be found in the section [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories).
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/highscores-view.png" width="600"/>
 
