@@ -28,7 +28,7 @@ https://discord.com/invite/69YqHYd3wD
 
 ## Bug Tracking 
 
-Please do not hesitate to report bugs of feature wishes on Github.
+Please do not hesitate to report bugs of feature requests on Github.
 https://github.com/syd711/vpin-studio/issues
 
 Alternatively, you can also contact the me via the Discord server link above.
