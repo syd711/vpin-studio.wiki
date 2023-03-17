@@ -16,8 +16,10 @@
 
 ## [Tables](https://github.com/syd711/vpin-studio/wiki/Tables)
 
-* [Table Scan](https://github.com/syd711/vpin-studio/wiki/Tables#table-scans)
-* [Table Validation](https://github.com/syd711/vpin-studio/wiki/Tables#table-validations)
+* [Table Scans](https://github.com/syd711/vpin-studio/wiki/Tables#table-scans)
+* [Table Validations](https://github.com/syd711/vpin-studio/wiki/Tables#table-validations)
+* [Table Script Inspection](https://github.com/syd711/vpin-studio/wiki/Tables#table-script-inspection)
+* [Table Export](https://github.com/syd711/vpin-studio/wiki/Tables#table-export)
 
 ## [Table Repository](https://github.com/syd711/vpin-studio/wiki/Table-Repository)
 
