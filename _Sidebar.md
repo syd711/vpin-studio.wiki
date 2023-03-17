@@ -14,12 +14,20 @@
 * [Player Ranking Widget](https://github.com/syd711/vpin-studio/wiki/Dashboard#player-ranking-widget)
 * [Competition Widgets](https://github.com/syd711/vpin-studio/wiki/Dashboard#offline--online-competition-widget)
 
+
 ## [Tables](https://github.com/syd711/vpin-studio/wiki/Tables)
 
 * [Table Scans](https://github.com/syd711/vpin-studio/wiki/Tables#table-scans)
 * [Table Validations](https://github.com/syd711/vpin-studio/wiki/Tables#table-validations)
 * [Table Script Inspection](https://github.com/syd711/vpin-studio/wiki/Tables#table-script-inspection)
 * [Table Export](https://github.com/syd711/vpin-studio/wiki/Tables#table-export)
+* [Tables Sidebar](https://github.com/syd711/vpin-studio/wiki/Tables#table-sidebar)
+** [Media View](https://github.com/syd711/vpin-studio/wiki/Tables#media-view)
+** [Default Background](https://github.com/syd711/vpin-studio/wiki/Tables#default-background)
+** [Highscores](https://github.com/syd711/vpin-studio/wiki/Tables#highscores)
+** [Point of View (POV)](https://github.com/syd711/vpin-studio/wiki/Tables#point-of-view-pov)
+** [Audio Settings](https://github.com/syd711/vpin-studio/wiki/Tables#audio-settings)
+** [Metadata](https://github.com/syd711/vpin-studio/wiki/Tables#metadata)
 
 ## [Table Repository](https://github.com/syd711/vpin-studio/wiki/Table-Repository)
 
