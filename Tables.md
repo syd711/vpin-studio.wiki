@@ -117,6 +117,16 @@ Alternatively, the upload action can be used to set a default image manually.
 The highscore section gives a complete summary about the tables highscore, including the highscore history that is generated
 by the VPin Studio Server. Read more about highscores in section [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores).
 
+The section has the additional actions:
+* Scan: re-scans the highscore of the selected table
+* Card: shows the current highscore card for the selected table. The card is re-generated for every call of this action.
+* Reset: resets the highscore.
+
+**ATTENTION**
+**Once the highscore has been deleted, it can only be restored if you have backed up your table! The VPin Studio supports the backup of tables, including their highscore. So you might want to create one before deleting your scores.**
+
+More information of how to backup and restore tables can be found in the section [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repository).
+
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/highscores-view.png]]
 
 _Table Highscore Details_
