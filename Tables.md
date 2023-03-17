@@ -80,6 +80,8 @@ It helps you gain more more insights into the tables configuration and tweak it.
 
 The media view shows the summary of your PinUP Popper media configuration of the selected table.
 In combination with the table validators, it quickly reveals if you missed to configure for some tables.
+Note that the simultaniously playback of different video is quite CPU consuming. If you are experiencing
+performance issues here, disable the preview for a smoother navigation.
 
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png]]
 
@@ -97,6 +99,16 @@ If the screens are disabled, the corresponding media validators in the validator
 are disabled automatically.
 
 ### Default Background
+
+The "Default Background" section shows the background image that is used when a highscore card
+is generated for the table or when a competition image is generated.
+The default image is resolved in this order:
+
+* Check if the table is using a _directb2s_ file. If the file is available, extract the background image from it.
+* If not _directb2s_ file is found, the video or image of Popper's media configuration is taken from screen "Backglass". The VPin Studio Server extracts an image from the video if one is available there.
+* If none of the previous media is found, the PUP pack of the table (if available) is analyzed. If a default video for the backglass can be determined, an image is extracted from this video. (Because this can result in rather unexpected results, this is the last option).
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/default-background-view.png]]
 
 ### Highscores
 
