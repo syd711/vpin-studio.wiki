@@ -51,7 +51,7 @@ When the widget is used on for the VPin overlay, the widgets shows an additionia
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/offline-competitions-widget-full.png]]
 _Competition Widget Full View_
 
-When used inside the VPin Studio, a compact view is used:
+When used inside the VPin Studio, a compact view is used (the lower part is not visible):
 
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/offline-competitions-widget.png]]
 _Competition Widget Compact View_
