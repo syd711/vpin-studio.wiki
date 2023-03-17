@@ -162,6 +162,6 @@ the sound volume settings that are part of POV files.
 
 ### Metadata
 
-
+The metadata sectoi
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/metadata-view.png" width="600"/>
 
