@@ -9,6 +9,7 @@
 
 ## [Dashboard](https://github.com/syd711/vpin-studio/wiki/Dashboard)
 
+* [Dashboard Customization](https://github.com/syd711/vpin-studio/wiki/Dashboard#dashboard-customization)
 * [Latest Highscore Widget](https://github.com/syd711/vpin-studio/wiki/Dashboard#latest-highscores-widget)
 * [Player Ranking Widget](https://github.com/syd711/vpin-studio/wiki/Dashboard#player-ranking-widget)
 * [Competition Widgets](https://github.com/syd711/vpin-studio/wiki/Dashboard#offline--online-competition-widget)
