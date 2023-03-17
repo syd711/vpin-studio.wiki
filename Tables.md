@@ -77,7 +77,7 @@ More about the table import and export and the table repositories can be found i
 
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png]]
 
-### Defalt Background
+### Default Background
 
 ### Highscores
 
