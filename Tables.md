@@ -83,7 +83,7 @@ In combination with the table validators, it quickly reveals if you missed to co
 Note that the simultaniously playback of different video is quite CPU consuming. If you are experiencing
 performance issues here, disable the preview for a smoother navigation.
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png width="600"/>
 
 _The Table Media View_
 
@@ -91,7 +91,7 @@ If you don't use some screens or audio sections from Popper, you can ignore the 
 in the preferences. Open the settings and go to section _**PinUP Popper Settings -> Screens**_ and disable the 
 section that should be ignored.
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/screen-preferences.png]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/screen-preferences.png width="600"/>
 
 _PinUP Popper Screen Preferences_
 
@@ -110,7 +110,7 @@ The default image is resolved in this order:
 
 Alternatively, the upload action can be used to set a default image manually.
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/default-background-view.png]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/default-background-view.png width="600"/>
 
 ### Highscores
 
@@ -128,7 +128,7 @@ The section has the additional actions:
 
 More information of how to backup and restore tables can be found in the section [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repository).
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/highscores-view.png]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/highscores-view.png width="600"/>
 
 _Table Highscore Details_
 
@@ -140,7 +140,7 @@ for some of the settings that are supported by POV files.
 
 If no POV file is found for a table, the VPin Studio offers a button to extract the POV file:
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-1.png]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-1.png width="600"/>
 
 _POV File Extraction Button_
 
@@ -148,15 +148,20 @@ Once the extraction has been finished, multiple editors are shown to configure P
 The details of these fields are not part of this wiki. Please consult the usual forums for questions
 regarding POV.
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-2.png]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-2.png width="600"/>
 
 _POV Settings Editor_
 
 ### Audio Settings
 
-https://github.com/syd711/vpin-studio/blob/main/documentation/tables/audio-view.png
+In the audio settings section allows to adjust volumes for those areas where an
+external "adjustment" is possible, such as the PinUP Popper table volume and 
+the sound volume settings that are part of POV files.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/audio-view.png" width="600"/>
 
 ### Metadata
 
-https://github.com/syd711/vpin-studio/blob/main/documentation/tables/metadata-view.png
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/metadata-view.png width="600"/>
 
