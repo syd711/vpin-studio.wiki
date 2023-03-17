@@ -71,9 +71,22 @@ More about the table import and export and the table repositories can be found i
 
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-export.png]]
 
-## Media View
+## Table Sidebar
+
+### Media View
 
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png]]
+
+### Defalt Background
+
+### Highscores
+
+
+### Point Of View (POV)
+
+### Audio Settings
+
+### Metadata
 
 
 
