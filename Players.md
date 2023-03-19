@@ -15,3 +15,5 @@ Go to the preferences and read the section "Bot FAQ".
 Alternatively also read the section [Discord Integration](https://github.com/syd711/vpin-studio/wiki/Discord-Integration).
 
 <img src="./players-discord.png" width="800">
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/players/player-scores.png" width="600"/>
