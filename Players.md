@@ -6,6 +6,8 @@ These users only exist on your VPin. If your VPin has no internet connection and
 you play with friends and family, you can create players for them here.
 The full name will then be shown in the player ranking and for newly created scores.
 
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/players/add-player.png" width="500" />
+
 ### Discord Users
 
 The more preferable solution is using a Discord server for your competitions and player mappings.
@@ -17,3 +19,6 @@ Alternatively also read the section [Discord Integration](https://github.com/syd
 <img src="./players-discord.png" width="800">
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/players/player-scores.png" width="600"/>
+
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/players/player-score-points.png" width="600" />
