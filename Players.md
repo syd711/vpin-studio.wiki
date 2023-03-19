@@ -14,6 +14,7 @@ _Build-In Players_
 The Build-In Players section supports the editing and deleting of players. The creation dialog for new players also comes with an avatar generator.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/players/add-player.png" width="500" />
+
 _Add Player Dialog_
 
 ### Discord Users
