@@ -8,6 +8,7 @@ you play with friends and family, you can create players for them here.
 The full name will then be shown in the player ranking and for newly created scores.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/players/offline-player.png" width="500" />
+
 _Build-In Players_
 
 The Build-In Players section supports the editing and deleting of players. The creation dialog for new players also comes with an avatar generator.
