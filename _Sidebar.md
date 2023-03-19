@@ -56,5 +56,9 @@
 ## [Other Preferences](https://github.com/syd711/vpin-studio/wiki/Other-Preferences)
 
 * [Automatic Shutdown](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#automatic-shutdown)
+* [Overlay Preferences](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#overlay-preferences)
+* [Reset Settings](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#reset-settings)
+
+* [Automatic Shutdown](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#automatic-shutdown)
 
 ## [FAQ](https://github.com/syd711/vpin-studio/wiki/FAQ)
