@@ -48,7 +48,7 @@
 
 ## [Players](https://github.com/syd711/vpin-studio/wiki/Players)
 
-* [Build-In Players](https://github.com/syd711/vpin-studio/wiki/Players#buildin-users)
+* [Build-In Players](https://github.com/syd711/vpin-studio/wiki/Players#build-in-users)
 * [Discord Players](https://github.com/syd711/vpin-studio/wiki/Players#discord-users)
 * [Player Highscores](https://github.com/syd711/vpin-studio/wiki/Players#player-highscores)
 * [Player Ranking](https://github.com/syd711/vpin-studio/wiki/Players#player-ranking)
