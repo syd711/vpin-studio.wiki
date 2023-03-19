@@ -50,6 +50,7 @@
 
 * [Build-In Players](https://github.com/syd711/vpin-studio/wiki/Players#buildin-users)
 * [Discord Players](https://github.com/syd711/vpin-studio/wiki/Players#discord-users)
+* [Player Ranking](https://github.com/syd711/vpin-studio/wiki/Players#player-ranking)
 
 ## [Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions)
 
