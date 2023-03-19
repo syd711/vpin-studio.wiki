@@ -38,4 +38,12 @@ and/or build-in players do not exist twice. If duplicates initials are found, th
 
 _Player Scores_
 
+## Player Ranking
+
+The ranking of a player is defined by the amount of highscores and competitions won.
+For highscores, only the first three positions are taken into account. The amount of points given for every position
+can be changed in the preferences of the VPin Studio.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/players/player-score-points.png" width="600" />
+
+_Scoring Points_
