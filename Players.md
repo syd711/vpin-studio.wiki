@@ -1,7 +1,7 @@
 The player management helps you to map three-letter-highscore-acronyms to real names.
 The VPin Studio supports two different types of players:
 
-## BuildIn Users
+## Build-In Users
 
 These users only exist on your VPin. If your VPin has no internet connection and
 you play with friends and family, you can create players for them here.
