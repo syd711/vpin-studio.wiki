@@ -9,6 +9,9 @@ It can be used to install and archive tables on the fly, without leaving Popper.
 
 ## Table Manager Preferences
 
+To make the Table Manager available to PinUP Popper, select a playlist in the preferences _*Table Management -> Tabel Manager*_.
+After the playlist selection the manager will appear in the table selection of PinUP Popper.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/manager/preferences.png" width="600" />
 
 _Table Manager Preferences_
