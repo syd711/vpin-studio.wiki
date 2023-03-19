@@ -40,6 +40,7 @@
 
 ## [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager)
 
+* [Table Manager Preferences](https://github.com/syd711/vpin-studio/wiki/Table-Manager#table-manager-preferences)
 * [Table Installation](https://github.com/syd711/vpin-studio/wiki/Table-Manager#table-installation)
 * [Table Archiving](https://github.com/syd711/vpin-studio/wiki/Table-Manager#table-archiving)
 
