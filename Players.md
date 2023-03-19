@@ -28,7 +28,7 @@ Alternatively also read the section [Discord Integration](https://github.com/syd
 
 <img src="./players-discord.png" width="800">
 
-## Player Scores
+## Player Highscores
 
 For both players (Build-In and Discord players) the VPin Studio tries to resolve existing highscores that 
 are available for the initials of the selected players. It is important that the initials from Discord users
