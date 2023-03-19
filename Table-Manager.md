@@ -1,5 +1,7 @@
 The table manager is kind of a simplified VPin Studio UI that is shipped with the VPin Studio.
 It can be actived in the preferences so it can be started as a regular "game" out of PinUP popper.
+The terms "table" and "archive" are used in a mixed context here. The term archive describes the "zipped" format
+of a VPX table with all its assets, stored with the suffix _.vpa_ (Visual Pinball Archive).
 
 To navigate inside the table manager, the regular "left", "right", "start" and "exit" buttons can be used.
 
