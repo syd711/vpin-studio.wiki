@@ -7,6 +7,8 @@
 
 ## [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores)
 
+## [Discord Integration](https://github.com/syd711/vpin-studio/wiki/Discord-Integration)
+
 ## [Dashboard](https://github.com/syd711/vpin-studio/wiki/Dashboard)
 
 * [Dashboard Customization](https://github.com/syd711/vpin-studio/wiki/Dashboard#dashboard-customization)
