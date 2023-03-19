@@ -1,6 +1,6 @@
 ## Automatic Shutdown
 
-## Overlay Settings
+## Overlay Preferences
 
-## Reset Options
+## Reset Settings
 
