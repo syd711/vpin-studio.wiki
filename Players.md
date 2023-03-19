@@ -1,5 +1,5 @@
 The player management helps you to map three-letter-highscore-acronyms to real names.
-The VPin Studio supports two different types of users:
+The VPin Studio supports two different types of players:
 
 ## BuildIn Users
 
