@@ -1,5 +1,5 @@
 The player management helps you to map three-letter-highscore-acronyms to real names.
-The VPin Studio supports two different users:
+The VPin Studio supports two different types of users:
 
 ### BuildIn Users
 These users only exist on your VPin. If your VPin has no internet connection and
@@ -11,5 +11,7 @@ The full name will then be shown in the player ranking and for newly created sco
 The more preferable solution is using a Discord server for your competitions and player mappings.
 The VPin Studio has a detailed documentation how to setup a Discord bot and players.
 Go to the preferences and read the section "Bot FAQ".
+
+Alternatively also read the section [Discord Integration](https://github.com/syd711/vpin-studio/wiki/Discord-Integration).
 
 <img src="./players-discord.png" width="800">
