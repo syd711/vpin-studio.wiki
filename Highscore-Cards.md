@@ -27,6 +27,8 @@ int the [Tables](https://github.com/syd711/vpin-studio/wiki/Tables) section.
 
 _The Default Background View_
 
-
+To enable the highscore generation, a valid Popper target screen must be selected in the preferences under _*Highscore Preferences -> Card Preferences*_.
+If a screen has been selected, but the corresponding key binding isn't configured in PinUP Popper, an additional error messsage will be shown.
+In that case, open the *PinUP Popper Config* tool, select _*Popper Setup -> Controller Setup*_ and add a key binding that matches the selected screen.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/cards/preferences.png" width="600" />
