@@ -39,6 +39,7 @@
 * [Repository Settings](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#repository-settings)
 * [VPA Download](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-download)
 * [VPA Upload](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-upload)
+* [VPA Install](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-install)
 
 ## [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager)
 
