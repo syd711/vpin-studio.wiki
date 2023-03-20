@@ -65,7 +65,7 @@ _Repository Settings_
 
 ## VPA Download
 
-**Work in progress -> no documentation or tooling for HTTP base repositories available yet**
+**Work in progress -> no documentation or tooling for HTTP based repositories available yet**
 
 HTTP based repositores support the browsing of VPA archives that can be downloaded from a server (e.g. your NAS) into your 
 local repository and also can be directly installed afterwards.
