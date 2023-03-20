@@ -84,3 +84,9 @@ or use the [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Mana
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/vpa-upload.png" width="600" />
 
 _VPA Upload_
+
+## VPA Install
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/install.png" width="600" />
+
+_VPA Install_
