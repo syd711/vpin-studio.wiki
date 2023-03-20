@@ -9,7 +9,7 @@ The VPin Studio Server has one default repository where table are exported to. I
 the installation folder of the VPin Studio Server.
 When the repository view is opened, this repository is selected by default:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/default-repository.png" width="300"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/default-repository.png" width="500"/>
 
 _Repository Selector_
 
