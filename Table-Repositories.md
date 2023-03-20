@@ -3,11 +3,15 @@ Table repositories can be found in the tables section on the **Table Repository*
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/overview.png" />
 
+_Table Repository Overview_
+
 The VPin Studio Server has one default repository where table are exported to. It is located under *./resources/vpa* in
 the installation folder of the VPin Studio Server.
 When the repository view is opened, this repository is selected by default:
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/default-repository.png" width="300"/>
+
+_Repository Selector_
 
 Additional repositores can be added in the preference section, e.g HTTP repositories where VPA files can be selected and downloaded.
 
@@ -15,16 +19,37 @@ Additional repositores can be added in the preference section, e.g HTTP reposito
 
 ## VPA Files
 
-VPA files (Visual Pinball Archives)
+The files stored in the repository/repositories are so called VPA files. VPA is the abbrevation for "Visual Pinball Archive".
+Every VPA file contains the VPX table and additional required or mandatory assets, such as the ROM file, backglass, Pup Pack, music files,
+POV files and highscore data.
+
+The VPA Studio supports also creation of backups and restoring all the following highscore types:
+- EM highscore text files
+- VPReg.stg highscore entries
+- NVRam highscore files
+
+The VPin Studio also stores the highscore history for every exported table which will be restored on table import.
+
+**Note that intention of the file format is solely for easily creating backups and restore tables of your VPin!!!**
 
 ### Manifest Data
 
+Every VPA file contains an additional JSON file which contains the metadata of the archive.
+This metadata contains the complete game info (manifest) which will be written to PinUP Popper when the VPA file is imported.
+The repository details view shows the details of the manifest data:
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/manifest.png" width="600" />
+
+_VPA Manifest Data_
 
 ### Details
 
+Additionally, the VPA file contains information about it's own size and which assets have been added to the archive.
+This way, the user knows what the file contains before executing the actual import.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/details.png" width="600" />
 
+_VPA Details_
 
 
 ## Repository Settings
