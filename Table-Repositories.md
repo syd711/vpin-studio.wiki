@@ -55,7 +55,7 @@ _VPA Details_
 ## Repository Settings
 
 The preferences of the VPin Studio supports the configuration of additional table repositories.
-These preferences can be found under _**Table Management -> Repositories **_.
+These preferences can be found under **Table Management -> Repositories**.
 
 **Work in progress -> the repository management is still under construction**
 
