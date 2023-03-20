@@ -54,11 +54,25 @@ _VPA Details_
 
 ## Repository Settings
 
+The preferences of the VPin Studio supports the configuration of additional table repositories.
+These preferences can be found under _**Table Management -> Repositories **_.
+
+**Work in progress -> the repository management is still under construction**
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/repositories.png" width="600" />
+
+_Repository Settings_
 
 ## VPA Download
 
+**Work in progress -> no documentation or tooling for HTTP base repositories available yet**
+
+HTTP based repositores support the browsing of VPA archives that can be downloaded from a server (e.g. your NAS) into your 
+local repository and also can be directly installed afterwards.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/vpa-download.png" width="600" />
+
+_VPA Download_
 
 
 ## VPA Upload
