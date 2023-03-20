@@ -77,4 +77,10 @@ _VPA Download_
 
 ## VPA Upload
 
+If you want to transfer VPA files from one PC/VPin to another (e.g. prepage a table on your PC and transfer it to your VPin),
+you can use the upload function to upload VPA files into the default repository. You can install the table afterwards
+or use the [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager) to install them out of PinUP Popper.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/vpa-upload.png" width="600" />
+
+_VPA Upload_
