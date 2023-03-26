@@ -56,9 +56,33 @@ Read more about how to [reset and restore highscores](https://github.com/syd711/
 
 ## How Discord Competitions Work
 
+Discord competitions use two different data storages to save competition data:
+- the channel topic (limited to 1000 characters, only 2 updates per minute allowed)
+- the channel message queue
 
+When a Discord competition starts, all competition data is written to the topic of the channel:
+- competition name
+- table name
+- table ROM
+- table size
+- start date
+- end date
+
+When other players want to join this competition, this topic data is read and offered in the **Join** dialog
+of the VPin Studion. The player who wants to join must select a matching table (ROM and file size).
+After submitting the joining process, the local history is resetted and new highscores achieved for this table
+will be send to the discord channel, including a **UUID** (a unique identifier which identifies the competition).
+
+Every other VPin bot that is participating the competition will read every message that contains the this UUID.
+This way, the current highscore can be calculated and is updated with every highscore submit ob a player.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/discord-competitions.png?raw=true" width="800" />
 
+_Discord Competition: Highscores and Players_
+
+If the competition finishes, the winner will be announced in a separate notification and the topic data will be deleted automatically.
+
+_**Note that all bots/VPins have their own database entry for the active competition, but only the owner of the competition is able to finish it. Therefore, the owner of the competition must make sure to come online with their VPin so that the bot can finish the competition and announce the winner.**_
 
 ## Competition Badges
+
