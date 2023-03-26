@@ -6,11 +6,11 @@ Let's start with with an overview what highscore are available for a VPin table:
 
 The VPin Studio supports three different highscore types:
 
-### EM Highscores
+#### EM Highscores
 
-### NVRam Highscores
+#### NVRam Highscores
 
-### VSTReg.stg Highscores
+#### VSTReg.stg Highscores
 
 
 
