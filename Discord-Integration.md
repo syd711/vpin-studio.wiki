@@ -9,6 +9,7 @@ Open the settings and select **Discord Integration -> Bot FAQ**.
 
 _Discord FAQ_
 
+Please read also the FAQ to make sure your Discord integration is working properly.
 
 
 ## Bot Commands
