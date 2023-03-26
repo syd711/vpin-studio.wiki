@@ -27,6 +27,15 @@ _**Note that this list may not be up-to-date and is subject to change.**_
 _**Unlike other bots, the commands for this bot can only be send as private messages. The bot will not respond if the command is executed
 on a channel. The reason for this is the support for multiple VPin bots on one Discord server to support multiplayer/multi-vpin challanges.**_
 
-## Multiplayer Competitions
+Because every member on the server can send private messages to the bot and requests statistics, the allowed users can be limited
+in the Discord Integration settings:
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/allow-list.png?raw=true" width="700" />
 
 ## Notifications
+
+Not only is the Discord bot used to receive commands and give details about tables and players. It also emits notifications for [competitions](https://github.com/syd711/vpin-studio/wiki/Competitions) and newly created highscores.
+
+
+
+## Multiplayer Competitions
