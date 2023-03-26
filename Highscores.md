@@ -14,7 +14,7 @@ The VPin Studio does detect this name during the (initial) table scan, so it kno
 when looking for a highscore update.
 
 The name of the EM highscore file is editable in the tables metadata section.
-Please correct it manually if the name isn't resolving properly.
+Please correct it manually if the name isn't resolved properly.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/em-name.png" width="600" />
 
@@ -23,10 +23,24 @@ _EM Highscore Filename_
 
 #### NVRam Highscores
 
-#### VSTReg.stg Highscores
+nvram files are stored in the folder **VisualPinball\VPinMAME\nvram\** and their filename always match with the ROM name
+a table is using.
+
+The VPin Studio utilizes [PINemHi](http://www.pinemhi.com/) to extract the highscores from these files.
 
 
+#### VPReg.stg Highscores
+
+The **VPReg.stg** file is located in the **VisualPinball\User** folder. The file is Windows storage file which
+can be understood as a filesystem within a file. This encapsulated file system stores miscellaneous metadata of VPX tables, including
+highscores or number of plays.
 
 ## Highscore Resolving
 
+
+
 ## Highscore Versioning
+
+## Highscore Reset
+
+See also: [Highscore Details](https://github.com/syd711/vpin-studio/wiki/Tables#highscore-details)
