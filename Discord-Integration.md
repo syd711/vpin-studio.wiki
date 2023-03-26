@@ -48,6 +48,8 @@ By default, the VPin Studio server will send highscore updates to this channel i
 
 ### Competition Notifications
 
-
+Competition notification are similar to the default highscore notifications, but also include the name of the competition the
+score has been created for. The channel where the update is posted may differ, because the update channel for a competition
+can be selected individually.
 
 ## Multiplayer Competitions
