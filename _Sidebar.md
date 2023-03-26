@@ -1,6 +1,7 @@
 ## [Welcome](https://github.com/syd711/vpin-studio/wiki)
 
 * [Download and Installation](https://github.com/syd711/vpin-studio/wiki#download--installation)
+* [Updates](https://github.com/syd711/vpin-studio/wiki#updates)
 * [Discord](https://github.com/syd711/vpin-studio/wiki#discord)
 * [Bug Tracking](https://github.com/syd711/vpin-studio/wiki#bug-tracking)
 * [Features](https://github.com/syd711/vpin-studio/wiki#features)
