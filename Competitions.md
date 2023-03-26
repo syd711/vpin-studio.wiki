@@ -23,7 +23,26 @@ Another one is send, once the competition is finished, including the announcemen
 When new highscores are submitted, the initials of the player is mapped against the [build-in players](https://github.com/syd711/vpin-studio/wiki/Players#build-in-users) **and** the [Discord players](https://github.com/syd711/vpin-studio/wiki/Players#discord-users) of the server which has been selected for notifications.
 
 
-
 ## Discord Competitions
+
+Discord competitions are actual online competition where different players compete with their own VPin against each other.
+To start a competition, make sure to follow the given steps:
+
+- Ensure that you have a working Discord bot (on your own server). See also how to [setup the VPin Studio Discord bot](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-setup).
+- Decide on which Discord server the competition should take place. (Most likely every player has their own Discord server for their VPin, so everyone has to agree on one server to play on or create a separate one. Thanks to Discord, a new one is setup in no time).
+- Create a **new** Discord Bot URL on the Discord developer portal and send this link to the admin of the server you want to compete on. Again, read how [setup the VPin Studio Discord bot](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-setup) for details about this. This way, all player bots will be available on the same server.
+- Next, the admin of the server creates a new Discord competition and selects the table and duration of it. 
+- When the competition starts, the competition data is read into the **topic** of the selected Discord channel. **Other players can only join after the competition has been started!**.
+- The other players can join the competition now by pressing the **Join** button on the **Discord Competitions** tab.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/discord-competitions.png?raw=true" width="800" />
+
+_Discord Competitions_
+
+### Add Competition
+
+### Join Competition
+
+[Bot Setup](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-setup)
 
 ## Competition Badges
