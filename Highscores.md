@@ -8,6 +8,8 @@ The VPin Studio supports three different highscore types:
 
 #### EM Highscores
 
+The scores for EM tables are stored in plain text files that are located in the **VisualPinball\User**
+
 #### NVRam Highscores
 
 #### VSTReg.stg Highscores
