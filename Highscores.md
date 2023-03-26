@@ -42,14 +42,22 @@ The VPin Studio uses Poppers "Table Exit" script to invoke a REST call to the VP
 The call includes the name of the table that has been exited and triggers the highscore extraction
 with a delay of a few seconds (to avoid concurrent write access to highscore files).
 After the highscore has been extracted, the current score is stored into the database.
-If the player has created a new highscore, the current score is compared with the one in the databas
+If the player has created a new highscore, the current score is compared with the one in the database
 and corresponding change events ([Discord Notifications](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#notifications)) are "fired".
 Additionally, the "old" highscore is versioned.
 
 ## Highscore Versioning
 
-## Highscore Backup
+Everytime a new highscore has been created, a new highscore version entry is recorded in the database.
+This highscore history is used to create highscore graphs to see the progress of highscores and competitions.
 
-## Highscore Reset
+## Highscore Reset and Backup
+
+The VPin Studio allows to reset highscores and even requires it for [online competitions on Discord] (https://github.com/syd711/vpin-studio/wiki/Discord-Integration#multiplayer-competitions).
+Of course, no one wants to loose their highscores, that's why the VPin Studio supports a full backup of tables,
+including highscores and their assets, such as Popper media files, PUP packs, audio files and B2S files.
+
+More information about backups and table repositories can be found in section [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories).
 
 See also: [Highscore Details](https://github.com/syd711/vpin-studio/wiki/Tables#highscore-details)
+
