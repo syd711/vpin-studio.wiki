@@ -52,4 +52,14 @@ Competition notification are similar to the default highscore notifications, but
 score has been created for. The channel where the update is posted may differ, because the update channel for a competition
 can be selected individually.
 
+## Offline Competitions
+
+Altough called "offline" competitions, the updates of these competitions can be published on Discord once the bot has been setup.
+This gives other players which play on the same machine the opportunity to receive updates, if their scores have been beaten.
+The channel where these notifications are posted can be selected individually for every competition.
+
+Read more about this in section [Offline Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions#offline-competitions).
+
 ## Multiplayer Competitions
+
+
