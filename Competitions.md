@@ -86,3 +86,8 @@ _**Note that all bots/VPins have their own database entry for the active competi
 
 ## Competition Badges
 
+When creating a competition, an additional badge icon can be attached to the wheel icon of a table. If the table's wheel icon
+is already augmented at the time of the selection (because it is used in another parallel competition), the badge selection is ignored
+when the competition starts. The badge is automatically removed when the competition is finished.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/badges.png?raw=true" width="400" />
