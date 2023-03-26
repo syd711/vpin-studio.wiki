@@ -22,12 +22,15 @@ That's why every release comes with two different installers:
 
 ## Updates
 
+### Automated Updates
 The VPin Studio comes with an automated updates.
 The Studio will indicate that a new update is available by showing a green download button on the header toolbar:
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/update-btn.png?raw=true" width="400" />
 
 _Update Button_
+
+### Manual Updates
 
 If you cabinet is not connected to the internet and you only want to use the offline features, you can simply perform
 the update manually:
