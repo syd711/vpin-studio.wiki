@@ -28,26 +28,35 @@ When new highscores are submitted, the initials of the player is mapped against 
 Discord competitions are actual online competition where different players compete with their own VPin against each other.
 To start a competition, make sure to follow the given steps:
 
-- Ensure that you have a working Discord bot (on your own server). See also how to [setup the VPin Studio Discord bot](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-setup).
-- Decide on which Discord server the competition should take place. (Most likely every player has their own Discord server for their VPin, so everyone has to agree on one server to play on or create a separate one. Thanks to Discord, a new one is setup in no time).
-- Create a **new** Discord Bot URL on the Discord developer portal and send this link to the admin of the server you want to compete on. Again, read how [setup the VPin Studio Discord bot](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-setup) for details about this. This way, all player bots will be available on the same server.
-- Next, the admin of the server creates a new Discord competition and selects the table and duration of it. 
+1. Ensure that you have a working Discord bot (on your own server). See also how to [setup the VPin Studio Discord bot](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-setup).
+2. Decide on which Discord server the competition should take place. (Most likely every player has their own Discord server for their VPin, so everyone has to agree on one server to play on or create a separate one. Thanks to Discord, a new one is setup in no time).
+3. Create a **new** Discord Bot URL on the Discord developer portal and send this link to the admin of the server you want to compete on. Again, read how [setup the VPin Studio Discord bot](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-setup) for details about this. This way, all player bots will be available on the same server.
+4. Next, the admin of the server creates a new Discord competition and selects the table and duration of it. 
+5. When the competition starts, the competition data is read into the **topic** of the selected Discord channel. **Other players can only join after the competition has been started!** The other players can join the competition by pressing the **Join** button on the **Discord Competitions** tab.
+
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/discord-competitions-dialog.png?raw=true" width="600" />
 
 _Create Discord Competition Dialog_
 
 
-
-- When the competition starts, the competition data is read into the **topic** of the selected Discord channel. **Other players can only join after the competition has been started!**.
-- The other players can join the competition now by pressing the **Join** button on the **Discord Competitions** tab.
-
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/discord-competitions-join-dialog.png?raw=true" width="600" />
 
 _Join Discord Competition Dialog_
 
 
+#### But why do I have to reset my highcores?
+
+The highscore reset is required so that all players start from zero - or to be more accurate - start with the table default scores.
+If a player achieves a highscore that is higher than the one of the other players but not higher than all existing on their VPin, no 
+highscore change can be detected by the VPin Server. As a result, no score update is submitted to Discord and this new highscore would 
+simply be ignored. 
+
+Read more about how to [reset and restore highscores](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-reset-and-backup).
+
 ## How Discord Competitions Work
+
+
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/discord-competitions.png?raw=true" width="800" />
 
