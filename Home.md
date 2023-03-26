@@ -22,6 +22,21 @@ That's why every release comes with two different installers:
 
 ## Updates
 
+The VPin Studio comes with an automated updates.
+The Studio will indicate that a new update is available by showing a green download button on the header toolbar:
+
+<img src="documentation/misc/update-btn.png" width="600" />
+_Update Button_
+
+If you cabinet is not connected to the internet and you only want to use the offline features, you can simply perform
+the update manually:
+
+- Terminate the VPin Studio Server. This can easily done by right-clicking the Windows tray icon of the VPin Studio Server:
+<img src="documentation/misc/tray.png" width="600" />
+
+- Download all zip files (*VPin-Studio.zip* and *VPin-Studio-Server.zip*) from the [releases](https://github.com/syd711/vpin-studio/releases) page of this repository.
+
+- Unzip the two zip files and restart the server.
 
 
 ## Discord
