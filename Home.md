@@ -25,7 +25,7 @@ That's why every release comes with two different installers:
 The VPin Studio comes with an automated updates.
 The Studio will indicate that a new update is available by showing a green download button on the header toolbar:
 
-<img src="https://github.com/syd711/vpin-studio/documentation/misc/update-btn.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/update-btn.png?raw=true" width="600" />
 
 _Update Button_
 
@@ -34,7 +34,7 @@ the update manually:
 
 - Terminate the VPin Studio Server. This can easily done by right-clicking the Windows tray icon of the VPin Studio Server:
 
-<img src="https://github.com/syd711/vpin-studio/documentation/misc/tray.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/tray.png" width="600" />
 
 _The VPin Studio Server Tray_
 
