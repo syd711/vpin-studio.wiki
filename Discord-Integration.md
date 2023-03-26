@@ -36,6 +36,18 @@ in the Discord Integration settings:
 
 Not only is the Discord bot used to receive commands and give details about tables and players. It also emits notifications for [competitions](https://github.com/syd711/vpin-studio/wiki/Competitions) and newly created highscores.
 
+### Default Notifications
+
+The default channel for new notifications can be configured in the preferences **Bot Settings**:
+
+[Default Channel Settings](https://github.com/syd711/vpin-studio/blob/main/documentation/discord/default-channel.png)
+
+_Default Channel Selection_
+
+By default, the VPin Studio server will send highscore updates to this channel if the corresponding table isn't part of a competition.
+
+### Competition Notifications
+
 
 
 ## Multiplayer Competitions
