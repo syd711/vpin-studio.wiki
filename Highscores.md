@@ -6,7 +6,7 @@ Let's start with with an overview what highscore types are available for VPin ta
 
 The VPin Studio supports three different highscore types:
 
-#### EM Highscores
+### EM Highscores
 
 The scores for EM tables are stored in plain text files that are located in the **VisualPinball\User** folder.
 The name of the actual text file is defined in the VPX script of the table.
@@ -21,7 +21,7 @@ Please correct it manually if the name isn't resolved properly.
 _EM Highscore Filename_
 
 
-#### NVRam Highscores
+### NVRam Highscores
 
 nvram files are stored in the folder **VisualPinball\VPinMAME\nvram** and their filename always match with the ROM name
 a table is using.
@@ -29,7 +29,7 @@ a table is using.
 The VPin Studio utilizes [PINemHi](http://www.pinemhi.com/) to extract the highscores from these files.
 
 
-#### VPReg.stg Highscores
+### VPReg.stg Highscores
 
 The **VPReg.stg** file is located in the **VisualPinball\User** folder. The file is Windows storage file which
 can be understood as a filesystem within a file. This encapsulated file system stores miscellaneous metadata of VPX tables, including
