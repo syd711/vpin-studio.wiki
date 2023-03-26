@@ -112,7 +112,7 @@ Alternatively, the upload action can be used to set a default image manually.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/default-background-view.png" width="600"/>
 
-### Highscores
+### Highscore Details
 
 The highscore section gives a complete summary about the tables highscore, including the highscore history that is generated
 by the VPin Studio Server. Read more about highscores in section [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores).
