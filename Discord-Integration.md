@@ -40,7 +40,7 @@ Not only is the Discord bot used to receive commands and give details about tabl
 
 The default channel for new notifications can be configured in the preferences **Bot Settings**:
 
-[Default Channel Settings](https://github.com/syd711/vpin-studio/blob/main/documentation/discord/default-channel.png)
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/default-channel.png" width="700" />
 
 _Default Channel Selection_
 
