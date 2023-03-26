@@ -31,7 +31,7 @@
 * [Tables Sidebar](https://github.com/syd711/vpin-studio/wiki/Tables#table-sidebar)
   * [Media View](https://github.com/syd711/vpin-studio/wiki/Tables#media-view)
   * [Default Background](https://github.com/syd711/vpin-studio/wiki/Tables#default-background)
-  * [Highscores](https://github.com/syd711/vpin-studio/wiki/Tables#highscores)
+  * [Highscores](https://github.com/syd711/vpin-studio/wiki/Tables#highscore-details)
   * [Point of View (POV)](https://github.com/syd711/vpin-studio/wiki/Tables#point-of-view-pov)
   * [Audio Settings](https://github.com/syd711/vpin-studio/wiki/Tables#audio-settings)
   * [Metadata](https://github.com/syd711/vpin-studio/wiki/Tables#metadata)
