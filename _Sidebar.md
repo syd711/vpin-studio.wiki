@@ -8,6 +8,10 @@
 
 ## [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores)
 
+* [Highscore Types](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-types)
+* [Highscore Resolving](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-resolving)
+* [Highscore Versioning](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-versioning)
+
 ## [Discord Integration](https://github.com/syd711/vpin-studio/wiki/Discord-Integration)
 
 ## [Dashboard](https://github.com/syd711/vpin-studio/wiki/Dashboard)
