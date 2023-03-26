@@ -21,6 +21,11 @@ Start with with the **/commands** command to get an overview of supported comman
 
 _Discord Bot Commands_
 
+_**Note that this list may not be up-to-date and is subject to change.**_
+
+_**Unlike other bots, the commands for this bot can only be send as private messages. The bot will not respond if the command is executed
+on a channel. The reason for this is the support for multiple VPin bots on one Discord server to support multiplayer/multi-vpin challanges.**_
+
 ## Multiplayer Competitions
 
 ## Notifications
