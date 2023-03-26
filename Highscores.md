@@ -37,9 +37,18 @@ highscores or number of plays.
 
 ## Highscore Resolving
 
-
+The actual highscore resolving takes place when a Game is exited from PinUP Popper.
+The VPin Studio uses Poppers "Table Exit" script to invoke a REST call to the VPin Studio Server.
+The call includes the name of the table that has been exited and triggers the highscore extraction
+with a delay of a few seconds (to avoid concurrent write access to highscore files).
+After the highscore has been extracted, the current score is stored into the database.
+If the player has created a new highscore, the current score is compared with the one in the databas
+and corresponding change events ([Discord Notifications](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#notifications)) are "fired".
+Additionally, the "old" highscore is versioned.
 
 ## Highscore Versioning
+
+## Highscore Backup
 
 ## Highscore Reset
 
