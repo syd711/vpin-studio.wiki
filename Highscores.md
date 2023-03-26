@@ -23,7 +23,7 @@ _EM Highscore Filename_
 
 #### NVRam Highscores
 
-nvram files are stored in the folder **VisualPinball\VPinMAME\nvram\** and their filename always match with the ROM name
+nvram files are stored in the folder **VisualPinball\VPinMAME\nvram** and their filename always match with the ROM name
 a table is using.
 
 The VPin Studio utilizes [PINemHi](http://www.pinemhi.com/) to extract the highscores from these files.
