@@ -17,7 +17,7 @@ Once the bot/the bot token has been setup properly, the bot will come online on 
 to when your VPin has been started. You can now send bot commands by sending **slash commands** as a private message to the bot.
 Start with with the **/commands** command to get an overview of supported commands.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/commands.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/commands.png" width="700" />
 
 _Discord Bot Commands_
 
