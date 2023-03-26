@@ -132,6 +132,8 @@ More information of how to backup and restore tables can be found in the section
 
 _Table Highscore Details_
 
+See also: [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores)
+
 ### Point Of View (POV)
 
 "Point Of View" (POV) files allow you to configure view and physics specific parameters for a table outside the VPX editor.
