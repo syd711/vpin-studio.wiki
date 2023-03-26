@@ -53,7 +53,7 @@ This highscore history is used to create highscore graphs to see the progress of
 
 ## Highscore Reset and Backup
 
-The VPin Studio allows to reset highscores and even requires it for [online competitions on Discord] (https://github.com/syd711/vpin-studio/wiki/Discord-Integration#multiplayer-competitions).
+The VPin Studio allows to reset highscores and even requires it for [online competitions on Discord](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#multiplayer-competitions).
 Of course, no one wants to loose their highscores, that's why the VPin Studio supports a full backup of tables,
 including highscores and their assets, such as Popper media files, PUP packs, audio files and B2S files.
 
