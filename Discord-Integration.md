@@ -3,3 +3,5 @@
 ## BOT Commands
 
 ## Multiplayer Competitions
+
+## Notifications
