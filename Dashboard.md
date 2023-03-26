@@ -3,7 +3,8 @@ It includes the active competitions, player ranking and and latest scores.
 **The dashboard layout shown on startup of the Studio does not match with the one**
 **shown as overlay.**
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard1.png|alt=]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard1.png" width="600" />
+
 _The VPin Studio Dashboard_
 
 ## Dashboard Customization
