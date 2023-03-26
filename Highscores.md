@@ -1,6 +1,6 @@
 Dealing with highscores is one of the core features of the VPin Studio.
 This section describes when and how new highscores are detected and processed.
-Let's start with with an overview what highscore are available for a VPin table:
+Let's start with with an overview what highscore types are available for a VPin table:
 
 ## Highscore Types
 
