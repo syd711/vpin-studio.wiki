@@ -30,7 +30,7 @@ on a channel. The reason for this is the support for multiple VPin bots on one D
 Because every member on the server can send private messages to the bot and requests statistics, the allowed users can be limited
 in the Discord Integration settings:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/allow-list.png?raw=true" width="700" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/allow-list.png?raw=true" width="750" />
 
 ## Notifications
 
@@ -40,7 +40,7 @@ Not only is the Discord bot used to receive commands and give details about tabl
 
 The default channel for new notifications can be configured in the preferences **Bot Settings**:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/default-channel.png" width="700" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/default-channel.png" width="750" />
 
 _Default Channel Selection_
 
