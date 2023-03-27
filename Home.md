@@ -22,7 +22,13 @@ That's why every release comes with two different installers:
 
 ## Getting Started
 
+#### Installation
 [![Installation](https://i.ytimg.com/vi/qszXCkZeufg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2rzXcWvyigysunjJF7SxE6pfboA)](https://www.youtube.com/watch?v=qszXCkZeufg)
+
+#### Table Management
+[![Table Management](https://i.ytimg.com/vi/qszXCkZeufg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2rzXcWvyigysunjJF7SxE6pfboA)](https://www.youtube.com/watch?v=qszXCkZeufg)
+
+
 
 ## Updates
 
