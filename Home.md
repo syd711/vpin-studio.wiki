@@ -90,6 +90,7 @@ The given overview shows the key features and roadmap of the VPin Studio
   - table upload
   - rom upload
   - directb2s upload
+  - directb2s metadata extraction
   - table backup and restore (including highscores)
 
 #### User Management
