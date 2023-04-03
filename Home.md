@@ -70,7 +70,7 @@ https://discord.com/invite/69YqHYd3wD
 Please do not hesitate to report bugs of feature requests on Github.
 https://github.com/syd711/vpin-studio/issues
 
-Alternatively, you can also contact the me via the [Discord](https://discord.com/invite/69YqHYd3wD).
+Alternatively, you can also contact me via the [Discord](https://discord.com/invite/69YqHYd3wD).
 
 ## Features
 
