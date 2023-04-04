@@ -29,7 +29,7 @@ That's why every release comes with two different installers:
 [![Table Management](https://i9.ytimg.com/vi/A3jd4WZF8Xg/mqdefault.jpg?v=6421c031&sqp=CMS_saEG&rs=AOn4CLBLEAVph0QB-E-_ZPymky9CvsIZqA)](https://www.youtube.com/watch?v=qszXCkZeufg)
 
 #### Highscore Card Editing
-[![Table Management](https://i9.ytimg.com/vi/j71DUuDmrzs/mqdefault.jpg?v=64231573&sqp=CIisjKEG&rs=AOn4CLAQzIl1JhtaCFjDn7d_XznkrW_svw)](https://www.youtube.com/watch?v=j71DUuDmrzs)
+[![Table Management](https://i9.ytimg.com/vi/j71DUuDmrzs/mqdefault.jpg?v=64231573&sqp=CMS_saEG&rs=AOn4CLAh6o7RPRALkd_YiXkiycKkMvwicA)](https://www.youtube.com/watch?v=j71DUuDmrzs)
 
 
 
