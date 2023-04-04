@@ -31,7 +31,10 @@ That's why every release comes with two different installers:
 #### Highscore Card Editing
 [![Table Management](https://i9.ytimg.com/vi/j71DUuDmrzs/mqdefault.jpg?v=64231573&sqp=CMS_saEG&rs=AOn4CLAh6o7RPRALkd_YiXkiycKkMvwicA)](https://www.youtube.com/watch?v=j71DUuDmrzs)
 
-
+#### Player Management
+[![Player Management](
+![image](https://i9.ytimg.com/vi/S6diRB7rqjU/mqdefault.jpg?v=64232fa3&sqp=CKTSsaEG&rs=AOn4CLBCDq1J0lSXbB7gW5uIZFYak-R01Q)
+)
 
 
 ## Updates
