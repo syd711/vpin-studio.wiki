@@ -22,17 +22,19 @@ That's why every release comes with two different installers:
 
 ## Getting Started
 
-#### Installation
-[![Installation](https://i.ytimg.com/vi/qszXCkZeufg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2rzXcWvyigysunjJF7SxE6pfboA)](https://www.youtube.com/watch?v=qszXCkZeufg)
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/yt/connection-manager.png?raw=true" width="400" />
+[Installation](https://www.youtube.com/watch?v=qszXCkZeufg)
 
-#### Table Management
-[![Table Management](https://i9.ytimg.com/vi/A3jd4WZF8Xg/mqdefault.jpg?v=6421c031&sqp=CMS_saEG&rs=AOn4CLBLEAVph0QB-E-_ZPymky9CvsIZqA)](https://www.youtube.com/watch?v=qszXCkZeufg)
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/yt/table-management.png?raw=true" width="400" />
+[Table Management](https://www.youtube.com/watch?v=qszXCkZeufg)
 
-#### Highscore Card Editing
-[![Table Management](https://i9.ytimg.com/vi/j71DUuDmrzs/mqdefault.jpg?v=64231573&sqp=CMS_saEG&rs=AOn4CLAh6o7RPRALkd_YiXkiycKkMvwicA)](https://www.youtube.com/watch?v=j71DUuDmrzs)
 
-#### Player Management
-[![Player Management](https://github.com/syd711/vpin-studio/blob/main/documentation/yt/build-in-players.png?raw=true)
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/yt/hs-cards.png?raw=true" width="400" />
+[Highscore Card Editing](https://www.youtube.com/watch?v=j71DUuDmrzs)
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/update-btn.png?raw=true" width="400" />
+
+[Player Management](https://www.youtube.com/watch?v=S6diRB7rqjU&ab_channel=VPinStudio)
 
 
 ## Updates
