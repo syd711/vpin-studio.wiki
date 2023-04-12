@@ -40,7 +40,7 @@
   * [Metadata](https://github.com/syd711/vpin-studio/wiki/Tables#metadata)  
   * [DirectB2S](https://github.com/syd711/vpin-studio/wiki/Tables#directb2s)  
   * [PUP Pack](https://github.com/syd711/vpin-studio/wiki/Tables#pup-pack)  
-  * [Highscores](https://github.com/syd711/vpin-studio/wiki/Tables#highscore-details)
+  * [Highscores](https://github.com/syd711/vpin-studio/wiki/Tables#highscores)
   * [Point of View (POV)](https://github.com/syd711/vpin-studio/wiki/Tables#point-of-view-pov)
   * [PinUP Popper Settings](https://github.com/syd711/vpin-studio/wiki/Tables#audio-settings)
   * [Default Background](https://github.com/syd711/vpin-studio/wiki/Tables#default-background)
