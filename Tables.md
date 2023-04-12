@@ -85,7 +85,7 @@ performance issues here, disable the preview for a smoother navigation.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png" width="600"/>
 
-_The Table Media View_
+_PinUP Popper Media_
 
 If you don't use some screens or audio sections from Popper, you can ignore the validation of those
 in the preferences. Open the settings and go to section _**PinUP Popper Settings -> Screens**_ and disable the 
@@ -98,21 +98,19 @@ _PinUP Popper Screen Preferences_
 If the screens are disabled, the corresponding media validators in the validator preferences section
 are disabled automatically.
 
-### Default Background
+### Metadata
 
-The "Default Background" section shows the background image that is used when a highscore card
-is generated for the table or when a competition image is generated.
-The default image is resolved in this order:
+The metadata shows several information extracted from the VPX table script and additional game data.
+The important information to take from here is the name of the ROM. If the (correct) ROM name couldn't be extracted
+from the script by the VPin Studio Server, it has to be corrected here. Otherwise the highscore extraction
+and other features won't work.
 
-* Check if the table is using a _directb2s_ file. If the file is available, extract the background image from it.
-* If not _directb2s_ file is found, the video or image of Popper's media configuration is taken from screen "Backglass". The VPin Studio Server extracts an image from the video if one is available there.
-* If none of the previous media is found, the PUP pack of the table (if available) is analyzed. If a default video for the backglass can be determined, an image is extracted from this video. (Because this can result in rather unexpected results, this is the last option).
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/metadata-view.png" width="600"/>
 
-Alternatively, the upload action can be used to set a default image manually.
+### PUP Pack
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/default-background-view.png" width="600"/>
 
-### Highscore Details
+### Highscores
 
 The highscore section gives a complete summary about the tables highscore, including the highscore history that is generated
 by the VPin Studio Server. Read more about highscores in section [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores).
@@ -155,20 +153,27 @@ regarding POV.
 
 _POV Settings Editor_
 
-### Audio Settings
+### PinUP Popper Settings
 
-In the audio settings section allows to adjust volumes for those areas where an
-external "adjustment" is possible, such as the PinUP Popper table volume and 
-the sound volume settings that are part of POV files.
+The section allows to adjust volumes via the PinUP Popper table volume control and miscellaneous other stuff.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/audio-view.png" width="600"/>
 
-### Metadata
+### ALT Sound
 
-The metadata shows several information extracted from the VPX table script and additional game data.
-The important information to take from here is the name of the ROM. If the (correct) ROM name couldn't be extracted
-from the script by the VPin Studio Server, it has to be corrected here. Otherwise the highscore extraction
-and other features won't work.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/metadata-view.png" width="600"/>
+### Default Background
+
+The "Default Background" section shows the background image that is used when a highscore card
+is generated for the table or when a competition image is generated.
+The default image is resolved in this order:
+
+* Check if the table is using a _directb2s_ file. If the file is available, extract the background image from it.
+* If not _directb2s_ file is found, the video or image of Popper's media configuration is taken from screen "Backglass". The VPin Studio Server extracts an image from the video if one is available there.
+* If none of the previous media is found, the PUP pack of the table (if available) is analyzed. If a default video for the backglass can be determined, an image is extracted from this video. (Because this can result in rather unexpected results, this is the last option).
+
+Alternatively, the upload action can be used to set a default image manually.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/default-background-view.png" width="600"/>
+
 
