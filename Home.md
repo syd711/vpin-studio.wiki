@@ -22,25 +22,7 @@ That's why every release comes with two different installers:
 
 ## Getting Started
 
-Here is the list of relevant YouTube videos. Checkout the channel for the latest updates: https://www.youtube.com/@vpin-studio
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/yt/connection-manager.png?raw=true" width="400" />
-
-[Installation](https://www.youtube.com/watch?v=qszXCkZeufg)
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/yt/table-management.png?raw=true" width="400" />
-
-[Table Management](https://www.youtube.com/watch?v=qszXCkZeufg)
-
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/yt/hs-cards.png?raw=true" width="400" />
-
-[Highscore Card Editing](https://www.youtube.com/watch?v=j71DUuDmrzs)
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/update-btn.png?raw=true" width="400" />
-
-[Player Management](https://www.youtube.com/watch?v=S6diRB7rqjU&ab_channel=VPinStudio)
-
+Visit the YouTube channel: https://www.youtube.com/@vpin-studio/videos
 
 ## Updates
 
