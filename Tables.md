@@ -76,7 +76,7 @@ More about the table import and export and the table repositories can be found i
 The table overviews left sidebar sums up the different aspects of the selected table.
 It helps you gain more more insights into the tables configuration and tweak it.
 
-### Media View
+### PinUP Popper Media
 
 The media view shows the summary of your PinUP Popper media configuration of the selected table.
 In combination with the table validators, it quickly reveals if you missed to configure for some tables.
@@ -109,6 +109,7 @@ and other features won't work.
 
 ### PUP Pack
 
+WIP
 
 ### Highscores
 
