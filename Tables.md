@@ -170,7 +170,7 @@ The ALT sound can be enabled/disabled there, so you don't have to start VPX to c
 Additionally, the VPin Studio comes with a ALT sound CSV editor. You mainly can adjust the "duck" and "gain" values there 
 to adjust the volume of the table's sound effects.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-editor.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-editor.png" width="800"/>
 
 
 ### Default Background
