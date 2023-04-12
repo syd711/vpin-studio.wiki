@@ -158,9 +158,19 @@ _POV Settings Editor_
 
 The section allows to adjust volumes via the PinUP Popper table volume control and miscellaneous other stuff.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/audio-view.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pinup-popper-view.png" width="600"/>
 
 ### ALT Sound
+
+The ALT sound section shows metadata information about the installed ALT sound package, if available.
+The ALT sound can be enabled/disabled there, so you don't have to start VPX to change the flag for MAME for this.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-view.png" width="600"/>
+
+Additionally, the VPin Studio comes with a ALT sound CSV editor. You mainly can adjust the "duck" and "gain" values there 
+to adjust the volume of the table's sound effects.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-editor.png" width="600"/>
 
 
 ### Default Background
