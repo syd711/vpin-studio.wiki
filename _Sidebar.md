@@ -16,7 +16,8 @@
 
 ## [Discord Integration](https://github.com/syd711/vpin-studio/wiki/Discord-Integration)
 
-* [Bot Setup](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-setup)
+* [Bot Permissions](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-permissions)
+* [Bot Setup (VPin Studio)](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-setup)
 * [Bot Commands](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-commands)
 * [Notifications](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#notifications)
 
