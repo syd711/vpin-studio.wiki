@@ -22,6 +22,7 @@ Another one is send, once the competition is finished, including the announcemen
 
 When new highscores are submitted, the initials of the player is mapped against the [build-in players](https://github.com/syd711/vpin-studio/wiki/Players#build-in-users) **and** the [Discord players](https://github.com/syd711/vpin-studio/wiki/Players#discord-users) of the server which has been selected for notifications.
 
+Note that only tables are supported for selection which have a recorded highscore. So either the nvram extraction with pinemhi must have been executed successfully at least once, or the table must have an EM or VPReg.stg entry.
 
 ## Discord Competitions
 
