@@ -1,8 +1,25 @@
 Another core feature and focus of development of the VPin Studio is the integration with Discord.
 
+A complete guilde of how to setup the VPin Studio Discord bot can be found in the preferences of the VPin Studio.
+
+## Bot Permissions
+
+(This section is subject to change on not fully verified yet.)
+
+When a Discord bot should be added to a server, a list of permission can be configured which allows the bot to access
+the different services of a server. The given screenshots are showing the flags to set for the VPin Studio bot.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-permissions-1.png?raw=true" width="600" />
+_Bot Scope Flag_
+
+Note that the "Manage Channel" permissions are only required for the player who starts a competition. For player bots who should only be able 
+to join a competition, the flag is not required. 
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-permissions-2.png?raw=true" width="600" />
+_Bot Permission Flags_
+
 ## Bot Setup
 
-A complete guilde of how to setup the VPin Studio Discord bot can be found in the preferences of the VPin Studio.
 Open the settings and select **Discord Integration -> Bot FAQ**.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/faq-links.png?raw=true" width="600" />
