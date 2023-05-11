@@ -107,6 +107,10 @@ and other features won't work.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/metadata-view.png" width="600"/>
 
+### DirectB2S
+
+WIP
+
 ### PUP Pack
 
 WIP
