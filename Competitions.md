@@ -57,20 +57,19 @@ Read more about how to [reset and restore highscores](https://github.com/syd711/
 
 ## How Discord Competitions Work
 
-Discord competitions use two different data storages to save competition data:
-- the channel topic (limited to 1000 characters, only 2 updates per minute allowed)
-- the channel message queue
-
-When a Discord competition starts, all competition data is written to the topic of the channel:
+Discord competitions using messages to save competition data.
+When a Discord competition starts, all competition data is written as a base64 message with an additional image to sum up the information
+of the competition. The data message contains:
 - competition name
 - table name
 - table ROM
 - table size
+- join mode
 - start date
 - end date
 
-When other players want to join this competition, this topic data is read and offered in the **Join** dialog
-of the VPin Studion. The player who wants to join must select a matching table (ROM and file size).
+When other players want to join this competition, this data is read from the message history and offered in the **Join** dialog
+of the VPin Studion. The player who wants to join must select a matching table (ROM and maybe also a matching file size).
 After submitting the joining process, the local history is resetted and new highscores achieved for this table
 will be send to the discord channel, including a **UUID** (a unique identifier which identifies the competition).
 
