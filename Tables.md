@@ -98,9 +98,9 @@ _PinUP Popper Screen Preferences_
 If the screens are disabled, the corresponding media validators in the validator preferences section
 are disabled automatically.
 
-### Metadata
+### Script Details
 
-The metadata shows several information extracted from the VPX table script and additional game data.
+The script details section shows several information extracted from the VPX table script.
 The important information to take from here is the name of the ROM. If the (correct) ROM name couldn't be extracted
 from the script by the VPin Studio Server, it has to be corrected here. Otherwise the highscore extraction
 and other features won't work.
