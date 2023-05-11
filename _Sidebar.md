@@ -46,7 +46,7 @@
   * [PinUP Popper Settings](https://github.com/syd711/vpin-studio/wiki/Tables#audio-settings)
   * [Default Background](https://github.com/syd711/vpin-studio/wiki/Tables#default-background)
   
-
+<!-- a normal html comment 
 ## [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories)
 
 * [VPA Files](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-files)
@@ -56,6 +56,8 @@
 * [VPA Download](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-download)
 * [VPA Upload](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-upload)
 * [VPA Install](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-install)
+
+-->
 
 ## [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager)
 
