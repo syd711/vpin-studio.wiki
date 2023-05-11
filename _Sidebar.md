@@ -35,7 +35,7 @@
 * [Table Scans](https://github.com/syd711/vpin-studio/wiki/Tables#table-scans)
 * [Table Validations](https://github.com/syd711/vpin-studio/wiki/Tables#table-validations)
 * [Table Script Inspection](https://github.com/syd711/vpin-studio/wiki/Tables#table-script-inspection)
-* [Table Export](https://github.com/syd711/vpin-studio/wiki/Tables#table-export)
+* [Table Backup](https://github.com/syd711/vpin-studio/wiki/Tables#table-backup)
 * [Tables Sidebar](https://github.com/syd711/vpin-studio/wiki/Tables#table-sidebar)
   * [PinUP Popper Media](https://github.com/syd711/vpin-studio/wiki/Tables#media-view)
   * [Script Details](https://github.com/syd711/vpin-studio/wiki/Tables#script-details)  
