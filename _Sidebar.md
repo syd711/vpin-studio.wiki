@@ -38,7 +38,7 @@
 * [Table Export](https://github.com/syd711/vpin-studio/wiki/Tables#table-export)
 * [Tables Sidebar](https://github.com/syd711/vpin-studio/wiki/Tables#table-sidebar)
   * [PinUP Popper Media](https://github.com/syd711/vpin-studio/wiki/Tables#media-view)
-  * [Metadata](https://github.com/syd711/vpin-studio/wiki/Tables#metadata)  
+  * [Script Details](https://github.com/syd711/vpin-studio/wiki/Tables#script-details)  
   * [DirectB2S](https://github.com/syd711/vpin-studio/wiki/Tables#directb2s)  
   * [PUP Pack](https://github.com/syd711/vpin-studio/wiki/Tables#pup-pack)  
   * [Highscores](https://github.com/syd711/vpin-studio/wiki/Tables#highscores)
