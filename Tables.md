@@ -109,7 +109,8 @@ and other features won't work.
 
 ### DirectB2S
 
-WIP
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/directb2s-view.png" width="600"/>
+
 
 ### PUP Pack
 
