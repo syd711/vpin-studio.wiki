@@ -124,7 +124,7 @@ The given overview shows the key features and roadmap of the VPin Studio
 
 ### Visual Pinball Backup Manager
 
-<img src="documentation/vpbm-128.png" width="64"/> 
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/vpbm-128.png?raw=true" width="64"/> 
 
 
 Download: https://github.com/mmattner/vPinBackupManagerApp/releases
@@ -134,7 +134,7 @@ Documentation: https://github.com/mmattner/vPinBackupManagerApp/wiki
 
 ### PINemHi and PINemHi Leaderboard
 
-<img src="documentation/pinemhi.png" width="64"/> 
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/pinemhi.png?raw=true" width="64" />
 
 Download: http://www.pinemhi.com/
 
