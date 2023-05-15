@@ -1,4 +1,4 @@
-The term "table repository" is used here for the location where table archive files are stored.
+The term "table repository" is used here for the location where table backup files are stored.
 Table repositories can be found in the tables section on the **Table Repository** tab
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/overview.png" />
@@ -31,7 +31,7 @@ The VPin Studio also stores the highscore history for every exported table which
 
 ### Manifest Data
 
-For every VPBM archive an additional JSON file is generated which contains the metadata of the archive.
+For every VPBM backup an additional JSON file is generated which contains the metadata of the backup.
 This metadata contains the complete game info (manifest) which will be written to PinUP Popper when the archive is imported.
 The repository details view shows the details of the manifest data:
 
@@ -41,7 +41,7 @@ _Archive Manifest Data_
 
 ### Details
 
-Additionally, the archive descriptor file contains information about it's own size and which assets have been added to the archive.
+Additionally, the archive descriptor file contains information about it's own size and which assets have been added to the backup.
 This way, the user knows what the file contains before executing the actual import.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/details.png" width="600" />
@@ -60,7 +60,7 @@ _Repository Settings_
 
 ## Backup Download
 
-HTTP based repositores support the browsing of archives that can be downloaded from a server (e.g. your NAS) into your 
+HTTP based repositores support the browsing of backups that can be downloaded from a server (e.g. your NAS) into your 
 local repository and also can be directly installed afterwards.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/download.png" width="600" />
@@ -70,8 +70,8 @@ _Backup HTTP Download_
 
 ## BackupUpload
 
-If you want to transfer archive files from one PC/VPin to another (e.g. prepage a table on your PC and transfer it to your VPin),
-you can use the upload function to upload archive files into the default repository. You can install the table afterwards
+If you want to transfer backup files from one PC/VPin to another (e.g. prepage a table on your PC and transfer it to your VPin),
+you can use the upload function to upload backup files into the default repository. You can install the table afterwards
 or use the [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager) to install them out of PinUP Popper.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/upload.png" width="600" />
