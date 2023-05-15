@@ -47,18 +47,16 @@
   * [PinUP Popper Settings](https://github.com/syd711/vpin-studio/wiki/Tables#audio-settings)
   * [Default Background](https://github.com/syd711/vpin-studio/wiki/Tables#default-background)
   
-<!-- a normal html comment 
 ## [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories)
 
-* [VPA Files](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-files)
+* [Backup Files](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-files)
   * [Manifest Data](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#manifest-data)
   * [Details](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#details)
 * [Repository Settings](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#repository-settings)
-* [VPA Download](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-download)
-* [VPA Upload](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-upload)
-* [VPA Install](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#vpa-install)
+* [Backup Download](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-download)
+* [Backup Upload](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-upload)
+* [Backup Restore](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-restore)
 
--->
 
 ## [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager)
 
