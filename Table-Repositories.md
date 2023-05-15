@@ -13,7 +13,7 @@ When the repository view is opened, this repository is selected by default:
 
 _Repository Selector_
 
-Additional repositores can be added in the preference section, e.g HTTP repositories where VPA files can be selected and downloaded.
+Additional repositores can be added in the preference section, e.g HTTP repositories where backup files can be selected and downloaded.
 
 **Work in progress** => the repositories are still work in progress and subject to change.
 
@@ -63,7 +63,7 @@ _Repository Settings_
 HTTP based repositores support the browsing of archives that can be downloaded from a server (e.g. your NAS) into your 
 local repository and also can be directly installed afterwards.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/vpa-download.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/download.png" width="600" />
 
 _Backup HTTP Download_
 
@@ -74,7 +74,7 @@ If you want to transfer archive files from one PC/VPin to another (e.g. prepage 
 you can use the upload function to upload archive files into the default repository. You can install the table afterwards
 or use the [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager) to install them out of PinUP Popper.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/vpa-upload.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/upload.png" width="600" />
 
 _Backup Upload_
 
