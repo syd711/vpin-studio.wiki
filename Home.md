@@ -118,3 +118,24 @@ The given overview shows the key features and roadmap of the VPin Studio
 #### Miscellaneous
 - Automatic shutdown support for VPins
 - PinUP Popper reset support
+
+
+## Third Party Integrations
+
+### Visual Pinball Backup Manager
+
+<img src="documentation/vpbm-128.png" width="64"/> 
+
+
+Download: https://github.com/mmattner/vPinBackupManagerApp/releases
+
+Documentation: https://github.com/mmattner/vPinBackupManagerApp/wiki 
+
+
+### PINemHi and PINemHi Leaderboard
+
+<img src="documentation/pinemhi.png" width="64"/> 
+
+Download: http://www.pinemhi.com/
+
+Documentation: http://www.pinemhi.com/
