@@ -6,6 +6,7 @@
 * [Discord](https://github.com/syd711/vpin-studio/wiki#discord)
 * [Bug Tracking](https://github.com/syd711/vpin-studio/wiki#bug-tracking)
 * [Features](https://github.com/syd711/vpin-studio/wiki#features)
+* [Third Party Integrations](https://github.com/syd711/vpin-studio/wiki#third-party-integrations)
 
 ## [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores)
 
