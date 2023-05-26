@@ -35,7 +35,7 @@ Once the bot/the bot token has been setup properly, the bot will come online on 
 to when your VPin has been started. You can now send bot commands by sending **slash commands** as a private message to the bot.
 Start with with the **/commands** command to get an overview of supported commands.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/commands.png" width="700" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/commands.png" width="900" />
 
 _Discord Bot Commands_
 
@@ -47,7 +47,7 @@ on a channel. The reason for this is the support for multiple VPin bots on one D
 Because every member on the server can send private messages to the bot and requests statistics, the allowed users can be limited
 in the Discord Integration settings:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/allow-list.png?raw=true" width="750" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/allow-list.png?raw=true" width="900" />
 
 ## Notifications
 
@@ -57,7 +57,7 @@ Not only is the Discord bot used to receive commands and give details about tabl
 
 The default channel for new notifications can be configured in the preferences **Bot Settings**:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/default-channel.png" width="750" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/default-channel.png" width="900" />
 
 _Default Channel Selection_
 
