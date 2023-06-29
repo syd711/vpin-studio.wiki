@@ -114,7 +114,7 @@ and other features won't work.
 
 ### PUP Pack
 
-WIP
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pup-pack-view.png" width="600"/>
 
 ### ALT Sound
 
@@ -130,7 +130,7 @@ to adjust the volume of the table's sound effects.
 
 ### ALT Color
 
-WIP
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-color-view.png" width="600"/>
 
 
 ### Point Of View (POV)
@@ -186,11 +186,11 @@ The section allows to adjust volumes via the PinUP Popper table volume control a
 
 ### VPin Mame
 
-WIP
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/vpin-mame-view.png" width="600"/>
 
 ### Virtual Pinball Spreadsheet
 
-WIP
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/vps-view.png" width="600"/>
 
 ### Default Background
 
