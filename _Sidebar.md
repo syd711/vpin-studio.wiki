@@ -48,6 +48,7 @@
   * [Highscores](https://github.com/syd711/vpin-studio/wiki/Tables#highscores)
   * [Script Details](https://github.com/syd711/vpin-studio/wiki/Tables#script-details)  
   * [VPin Mame](https://github.com/syd711/vpin-studio/wiki/Tables#vpin-mame)  
+  * [Virtual Pinball Spreadsheet](https://github.com/syd711/vpin-studio/wiki/Tables#virtual-pinball-spreadsheet)  
   * [Default Background](https://github.com/syd711/vpin-studio/wiki/Tables#default-background)
   
 ## [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories)
