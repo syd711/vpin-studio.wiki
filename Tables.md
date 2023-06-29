@@ -116,6 +116,43 @@ and other features won't work.
 
 WIP
 
+### ALT Sound
+
+The ALT sound section shows metadata information about the installed ALT sound package, if available.
+The ALT sound can be enabled/disabled there, so you don't have to start VPX to change the flag for MAME for this.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-view.png" width="600"/>
+
+Additionally, the VPin Studio comes with a ALT sound CSV editor. You mainly can adjust the "duck" and "gain" values there 
+to adjust the volume of the table's sound effects.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-editor.png" width="800"/>
+
+### ALT Color
+
+WIP
+
+
+### Point Of View (POV)
+
+"Point Of View" (POV) files allow you to configure view and physics specific parameters for a table outside the VPX editor.
+The VPin Studio supports the automatic generation/extraction of these files via VPX and supports the configuration
+for some of the settings that are supported by POV files.
+
+If no POV file is found for a table, the VPin Studio offers a button to extract the POV file:
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-1.png" width="600"/>
+
+_POV File Extraction Button_
+
+Once the extraction has been finished, multiple editors are shown to configure POV settings.
+The details of these fields are not part of this wiki. Please consult the usual forums for questions
+regarding POV.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-2.png" width="600"/>
+
+_POV Settings Editor_
+
 ### Highscores
 
 The highscore section gives a complete summary about the tables highscore, including the highscore history that is generated
@@ -139,44 +176,21 @@ More information about highscores can be found in the section [Highscores](https
 _Table Highscore Details_
 
 
-### Point Of View (POV)
 
-"Point Of View" (POV) files allow you to configure view and physics specific parameters for a table outside the VPX editor.
-The VPin Studio supports the automatic generation/extraction of these files via VPX and supports the configuration
-for some of the settings that are supported by POV files.
-
-If no POV file is found for a table, the VPin Studio offers a button to extract the POV file:
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-1.png" width="600"/>
-
-_POV File Extraction Button_
-
-Once the extraction has been finished, multiple editors are shown to configure POV settings.
-The details of these fields are not part of this wiki. Please consult the usual forums for questions
-regarding POV.
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-2.png" width="600"/>
-
-_POV Settings Editor_
-
-### PinUP Popper Settings
+### Script Details
 
 The section allows to adjust volumes via the PinUP Popper table volume control and miscellaneous other stuff.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pinup-popper-view.png" width="600"/>
 
-### ALT Sound
 
-The ALT sound section shows metadata information about the installed ALT sound package, if available.
-The ALT sound can be enabled/disabled there, so you don't have to start VPX to change the flag for MAME for this.
+### VPin Mame
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-view.png" width="600"/>
+WIP
 
-Additionally, the VPin Studio comes with a ALT sound CSV editor. You mainly can adjust the "duck" and "gain" values there 
-to adjust the volume of the table's sound effects.
+### Virtual Pinball Spreadsheet
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-editor.png" width="800"/>
-
+WIP
 
 ### Default Background
 
