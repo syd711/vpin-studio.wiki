@@ -34,10 +34,17 @@ and other features won't work.
 
 ### DirectB2S
 
+The section gives a preview for the available directb2s file and the metadata that is stored in the file.
+Additionally, you can upload a new one or replace the existing one using the upload dialog.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/directb2s-view.png" width="600"/>
 
 
 ### PUP Pack
+
+The PUP Pack section shows the metadata about the PUP pup if available for the selected table.
+Beside the upload option, the VPin Studio tries to resolve PUP pack options automatically. These are a available 
+for a lot of PUP packs, so it makes the configuration easier.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pup-pack-view.png" width="600"/>
 
