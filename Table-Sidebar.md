@@ -55,6 +55,10 @@ to adjust the volume of the table's sound effects.
 
 ### ALT Color
 
+The ALT Color section shows if the table has a colored DMD and if the files and the DMD extension is configured
+correctly. The upload option the supports all availabe formats and allows to upload the raw files or zip archives.
+The files are automatically extracted and renamed to the correct folder.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-color-view.png" width="600"/>
 
 
