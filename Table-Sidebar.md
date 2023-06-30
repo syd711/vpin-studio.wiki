@@ -1,6 +1,3 @@
-
-## Table Sidebar
-
 The table overviews left sidebar sums up the different aspects of the selected table.
 It helps you gain more more insights into the tables configuration and tweak it.
 
@@ -113,6 +110,10 @@ The section allows to adjust volumes via the PinUP Popper table volume control a
 
 
 ### VPin Mame
+
+The VPin Mame section allows to change Mame specific configurtation flags for every game.
+The attributes are matching with the one when you press F1 during the gameplay in VPX.
+Here, you can enable ROM coloring and sound with the necessity of starting each table.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/vpin-mame-view.png" width="600"/>
 
