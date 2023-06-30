@@ -119,6 +119,11 @@ Here, you can enable ROM coloring and sound with the necessity of starting each 
 
 ### Virtual Pinball Spreadsheet
 
+The Virtual Pinball Spreadsheet section shows the available resources for the selected table based on the database of 
+https://virtual-pinball-spreadsheet.web.app/.
+The matching database entry is resolved automatically, but you may have to adjust or search for the correct table and table version yourself.
+You can also filter the resources that are already available for the selected table.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/vps-view.png" width="600"/>
 
 ### Default Background
