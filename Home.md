@@ -81,9 +81,14 @@ The given overview shows the key features and roadmap of the VPin Studio
   - rom upload
   - directb2s upload
   - directb2s metadata extraction
+  - PUP pack upload and error analysis
   - PinUP Popper table metadata editor
   - table backup and restore (including highscores)
-  - ALT sound CSV editor
+  - ALT sound upload, analysis and CSV editor
+  - ALT color upload
+  - basic playlist management
+  - Virtual Pinball Spreadsheet integration (https://virtual-pinball-spreadsheet.web.app/)
+  - VPBM integration
 
 #### User Management
   - build in user management
