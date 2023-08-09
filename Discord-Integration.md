@@ -47,7 +47,11 @@ on a channel. The reason for this is the support for multiple VPin bots on one D
 Because every member on the server can send private messages to the bot and requests statistics, the allowed users can be limited
 in the Discord Integration settings:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/allow-list.png?raw=true" width="900" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/user-filter.png?raw=true" width="900" />
+
+Additionally, you can also disable bot commands completely:
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/commands-disabled.png?raw=true" width="900" />
 
 ## Notifications
 
