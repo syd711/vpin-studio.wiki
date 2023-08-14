@@ -6,3 +6,13 @@ See also: https://forums.gameex.com/forums/topic/26335-scores-files-text-from-pi
 
 
 ![](./region-settings.png)
+
+
+### How to change the background image for the maintenance mode?
+
+The image is located in the resources folder of the VPin Studio Server: "resources/maintenance.jpg"
+
+![maintenance](https://github.com/syd711/vpin-studio/assets/1169826/45207015-b422-4299-9122-c7a441ddab8f)
+
+You can exchange the image with another one as long as the name is the same.
+You can choose a higher or lower resolution too, the image will be scaled accordingly.
