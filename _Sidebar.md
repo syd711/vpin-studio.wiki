@@ -8,6 +8,10 @@
 * [Features](https://github.com/syd711/vpin-studio/wiki#features)
 * [Third Party Integrations](https://github.com/syd711/vpin-studio/wiki#third-party-integrations)
 
+## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/ConnectionManager)
+
+* [Maintenance Mode](https://github.com/syd711/vpin-studio/wiki/ConnectionManager#maintenance-mode)
+
 ## [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores)
 
 * [Highscore Types](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-types)
