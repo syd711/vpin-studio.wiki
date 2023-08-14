@@ -1,1 +1,1 @@
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/remote/connection-manager.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/remote/connection-manager.png" width="800" />
