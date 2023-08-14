@@ -11,6 +11,7 @@
 ## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
 
 * [Maintenance Mode](https://github.com/syd711/vpin-studio/wiki/ConnectionManager#maintenance-mode)
+* [Remote Connections](https://github.com/syd711/vpin-studio/wiki/ConnectionManager#remote-connections)
 
 ## [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores)
 
