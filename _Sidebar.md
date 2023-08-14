@@ -8,7 +8,7 @@
 * [Features](https://github.com/syd711/vpin-studio/wiki#features)
 * [Third Party Integrations](https://github.com/syd711/vpin-studio/wiki#third-party-integrations)
 
-## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/ConnectionManager)
+## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
 
 * [Maintenance Mode](https://github.com/syd711/vpin-studio/wiki/ConnectionManager#maintenance-mode)
 
