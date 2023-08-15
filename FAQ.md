@@ -1,3 +1,7 @@
+## Overview
+
+- [I got encoding problems on my highscore cards!](https://github.com/syd711/vpin-studio/wiki/FAQ#)
+
 ### I got encoding problems on my highscore cards!
 
 Users have reported whitespace problems for their generated highscore cards.
