@@ -1,6 +1,6 @@
 ## Overview
 
-- [I got encoding problems on my highscore cards!](https://github.com/syd711/vpin-studio/wiki/FAQ#)
+- [I got encoding problems on my highscore cards!](https://github.com/syd711/vpin-studio/wiki/FAQ#i-got-encoding-problems-on-my-highscore-cards)
 - [How to change the background image for the maintenance mode?](https://github.com/syd711/vpin-studio/wiki/FAQ#how-to-change-the-background-image-for-the-maintenance-mode)
 
 ### I got encoding problems on my highscore cards!
