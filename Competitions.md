@@ -99,4 +99,13 @@ when the competition starts. The badge is automatically removed when the competi
 Table subscriptions allow you to create a separate Discord channel for a table, depending on the ROM name of it.
 New highscores will be posted there so you can always check your current score of all tables via Discord.
 **Also** other players can subscribe to the channel. By doing this, their highscores will compete with yours.
+
+### Creating new subscriptions
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/subscriptions-add.png?raw=true" width="400" />
+
+### Subscribing to other tables
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/subscriptions-join.png?raw=true" width="400" />
+
 More details about this can be found here: https://www.youtube.com/@vpin-studio/videos
