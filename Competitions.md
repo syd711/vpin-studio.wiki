@@ -102,10 +102,10 @@ New highscores will be posted there so you can always check your current score o
 
 ### Creating new subscriptions
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/subscription-add.png?raw=true" width="400" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/subscription-add.png?raw=true" width="500" />
 
 ### Subscribing to other tables
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/subscription-join.png?raw=true" width="400" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/subscription-join.png?raw=true" width="500" />
 
 More details about this can be found here: https://www.youtube.com/@vpin-studio/videos
