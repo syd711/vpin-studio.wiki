@@ -97,15 +97,30 @@ when the competition starts. The badge is automatically removed when the competi
 
 "Table Subscriptions" combine the best of both worlds: offline competitions and Discord competitions.
 Table subscriptions allow you to create a separate Discord channel for a table, depending on the ROM name of it.
-New highscores will be posted there so you can always check your current score of all tables via Discord.
+New highscores will be posted there so you can always check the current highscores of all your tables via Discord.
 **Also** other players can subscribe to the channel. By doing this, their highscores will compete with yours.
 
 ### Creating new subscriptions
 
+Subscriptions can be created via two different methods: manually or automatically when a new highscore is created.
+To create a new subscription channel for a table, go to the "Table Subscriptions" tab under section "Competitions" and click add.
+You only have to select the server, Discord server category and table in order to create a new subscription.
+
+Note that when you selected "Highscore Reset", the highscore will be resetted, but a backup will be created from the existing data.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/subscription-add.png?raw=true" width="500" />
+
+If you have "Dynamic Subscriptions" enabled in the "Bot Settings" section, a new channel will be created on-the-fly when a new highscore is created
+for a table.
 
 ### Subscribing to other tables
 
+If your bot is on another Discord server (maybe you have created a shared one with friends), you can subscribe to a table's channel.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/subscription-join.png?raw=true" width="500" />
+
+After selecting the the channel, you only have to select the table on your cabinet that matches the one of the channel.
+After joining the channel, your new highscores for that table will be submitted to the channel and compared to the ones of your friends.
+An update will be posted for every new highscore submission.
 
 More details about this can be found here: https://www.youtube.com/@vpin-studio/videos
