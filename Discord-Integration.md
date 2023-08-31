@@ -10,6 +10,8 @@ the different services of a server. The given screenshots are showing the flags 
 
 ## Discord Permissions (for adding a bot to YOUR server)
 
+If you want add a bot to your own Discord server server, it must have "administrator" rights in order to create Discord
+competitions and channel subscriptions. The given screenshots show which flags to check for that.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-permissions-1.png?raw=true" width="900" /><br/>
 _Bot Scope Flag_
