@@ -8,13 +8,13 @@ _(This section is subject to change and is not fully verified yet.)_
 When a Discord bot should be added to a server, a list of permission can be configured which allows the bot to access
 the different services of a server. The given screenshots are showing the flags to set for the VPin Studio bot.
 
-## Bot Permissions (for adding it to YOUR server)
+## Discord Permissions (for adding a bot to YOUR server)
 
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-permissions-1.png?raw=true" width="900" /><br/>
 _Bot Scope Flag_
 
-## Bot Permissions (for adding it to other players servers)
+## Discord Permissions (for adding a bot to other players servers)
 
 
 
