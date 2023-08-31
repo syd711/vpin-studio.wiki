@@ -71,7 +71,7 @@ of the competition. The data message contains:
 When other players want to join this competition, this data is read from the pinned message and offered in the **Join** dialog
 of the VPin Studion. The player who wants to join must select a matching table (ROM and maybe also a matching file size).
 After submitting the joining process, the local history is resetted and new highscores achieved for this table
-will be send to the discord channel, including a **UUID** (a unique identifier which identifies the competition) and is pinned to the channel.
+will be send to the discord channel are pinned to the channel.
 
 Every other VPin bot that is participating the competition will the pinned messages.
 This way, the current highscore can be calculated and is updated with every highscore submit ob a player.
