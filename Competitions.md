@@ -57,8 +57,8 @@ Read more about how to [reset and restore highscores](https://github.com/syd711/
 
 ## How Discord Competitions Work
 
-Discord competitions using messages to save competition data.
-When a Discord competition starts, all competition data is written as a base64 message with an additional image to sum up the information
+Discord competitions using pinned messages to save competition data. **That's why only one active competition per channel is allowed.**
+When a Discord competition starts, the competition data is written as a base64 message with an additional image to sum up the information
 of the competition. The data message contains:
 - competition name
 - table name
@@ -68,12 +68,12 @@ of the competition. The data message contains:
 - start date
 - end date
 
-When other players want to join this competition, this data is read from the message history and offered in the **Join** dialog
+When other players want to join this competition, this data is read from the pinned message and offered in the **Join** dialog
 of the VPin Studion. The player who wants to join must select a matching table (ROM and maybe also a matching file size).
 After submitting the joining process, the local history is resetted and new highscores achieved for this table
-will be send to the discord channel, including a **UUID** (a unique identifier which identifies the competition).
+will be send to the discord channel, including a **UUID** (a unique identifier which identifies the competition) and is pinned to the channel.
 
-Every other VPin bot that is participating the competition will read every message that contains the this UUID.
+Every other VPin bot that is participating the competition will the pinned messages.
 This way, the current highscore can be calculated and is updated with every highscore submit ob a player.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/discord-competitions.png?raw=true" width="800" />
