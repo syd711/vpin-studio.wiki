@@ -19,19 +19,23 @@ _Bot Scope Flag_
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/admin-permissions.png?raw=true" width="900" /><br/>
 _Bot Permission Flags_
 
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/adding-bot.png?raw=true" width="600" /><br/>
+_Adding Bot to Server Page_
+
+
 ## Discord Permissions (for adding a bot to other players servers)
 
 If you want to join with your cabinet/bot on other players Discord servers, **neither your bot should have administrator permission, nor
-the administrator should add the players bot with administration permissions.**
+the administrator should add the players bot with administration permissions.** Because every bot with administration rights can also create new competitions, subscriptions and post highscore messages to every channel. 
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-permissions-1.png?raw=true" width="900" /><br/>
 _Bot Scope Flag_
 
-Note that the "Manage Channels" permissions are only required for the player who starts a competition. For player bots who should only be able 
-to join a competition, the flag is not required. 
-
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-permissions-2.png?raw=true" width="900" /><br/>
 _Bot Permission Flags_
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/adding-player-bot.png?raw=true" width="600" /><br/>
+_Adding Bot to Server Page_
 
 ## Bot Setup
 
