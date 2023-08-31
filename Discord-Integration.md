@@ -2,12 +2,22 @@ Another core feature and focus of development of the VPin Studio is the integrat
 
 A complete guilde of how to setup the VPin Studio Discord bot can be found in the preferences of the VPin Studio.
 
-## Bot Permissions
-
 _(This section is subject to change and is not fully verified yet.)_
+
 
 When a Discord bot should be added to a server, a list of permission can be configured which allows the bot to access
 the different services of a server. The given screenshots are showing the flags to set for the VPin Studio bot.
+
+## Bot Permissions (for adding it to YOUR server)
+
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-permissions-1.png?raw=true" width="900" /><br/>
+_Bot Scope Flag_
+
+## Bot Permissions (for adding it to other players servers)
+
+
+
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-permissions-1.png?raw=true" width="900" /><br/>
 _Bot Scope Flag_
