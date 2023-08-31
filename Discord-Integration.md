@@ -14,6 +14,9 @@ the different services of a server. The given screenshots are showing the flags 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-permissions-1.png?raw=true" width="900" /><br/>
 _Bot Scope Flag_
 
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/admin-permissions.png?raw=true" width="900" /><br/>
+_Bot Permission Flags_
+
 ## Discord Permissions (for adding a bot to other players servers)
 
 
