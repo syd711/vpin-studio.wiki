@@ -34,7 +34,7 @@ _Bot Scope Flag_
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-permissions-2.png?raw=true" width="900" /><br/>
 _Bot Permission Flags_
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/adding-player-bot.png?raw=true" width="600" /><br/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/adding-player-bot2.png?raw=true" width="600" /><br/>
 _Adding Bot to Server Page_
 
 ## Bot Setup
