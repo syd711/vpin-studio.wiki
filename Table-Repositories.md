@@ -49,15 +49,6 @@ This way, the user knows what the file contains before executing the actual impo
 _Archive File Details_
 
 
-## Repository Settings
-
-The preferences of the VPin Studio supports the configuration of additional table repositories.
-These preferences can be found under **Table Management -> Repositories**.
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/repositories.png" width="600" />
-
-_Repository Settings_
-
 ## Backup Download
 
 HTTP based repositores support the browsing of backups that can be downloaded from a server (e.g. your NAS) into your 
@@ -68,7 +59,7 @@ local repository and also can be directly installed afterwards.
 _Backup HTTP Download_
 
 
-## BackupUpload
+## Backup Upload
 
 If you want to transfer backup files from one PC/VPin to another (e.g. prepage a table on your PC and transfer it to your VPin),
 you can use the upload function to upload backup files into the default repository. You can install the table afterwards
@@ -83,3 +74,14 @@ _Backup Upload_
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/install.png" width="600" />
 
 _Backup Restore_
+
+
+## HTTP Repositories
+
+
+The preferences of the VPin Studio supports the configuration of additional table repositories.
+These preferences can be found under **Table Management -> Repositories**.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/repositories.png" width="600" />
+
+_Repository Settings_
