@@ -93,6 +93,7 @@ But the settings allow to create new HTTP repositories which point to a folder o
 To fill the HTTP repository with your backups, you have to upload file from your local backup folder to the configured HTTP folder:
 
 - Open a tool to upload files to your HTTP server, e.g. **Total Commander** if your server works with FTP.
+- Open the folder "resources/archives/backups/Visual Pinball X" of your VPin Studio installation.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/backup-resources.png" width="400" />
 
