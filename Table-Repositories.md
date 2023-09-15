@@ -76,7 +76,7 @@ _Backup Upload_
 _Backup Restore_
 
 
-## HTTP Repositories
+## HTTP Repositories (Experimental)
 
 The preferences of the VPin Studio supports the configuration of additional table repositories.
 The idea of these repositories are, to provide backup locations for your tables on other servers or to prepare new table installations on another PC to install these on your cabinet later on.
