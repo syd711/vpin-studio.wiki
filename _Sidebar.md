@@ -61,10 +61,10 @@
 * [Backup Files](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-files)
   * [Manifest Data](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#manifest-data)
   * [Details](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#details)
-* [Repository Settings](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#repository-settings)
 * [Backup Download](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-download)
 * [Backup Upload](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-upload)
 * [Backup Restore](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-restore)
+* [HTTP Repository](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#http-repositories)
 
 
 ## [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager)
