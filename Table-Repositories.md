@@ -78,10 +78,31 @@ _Backup Restore_
 
 ## HTTP Repositories
 
-
 The preferences of the VPin Studio supports the configuration of additional table repositories.
-These preferences can be found under **Table Management -> Repositories**.
+The idea of these repositories are, to provide backup locations for your tables on other servers or to prepare new table installations on another PC to install these on your cabinet later on.
+
+These preferences for table repositories can be found under **Table Management -> Repositories**.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/repositories.png" width="600" />
 
 _Repository Settings_
+
+Note that inside the preferences, the cabinet's local repository cannot be customized. This repository must exist to create and restore backups. 
+But the settings allow to create new HTTP repositories which point to a folder on a HTTP server. This folder may be protected with basic HTTP authentication, but this is optional.
+
+To fill the HTTP repository with your backups, you have to upload file from your local backup folder to the configured HTTP folder:
+
+- Open a tool to upload files to your HTTP server, e.g. **Total Commander** if your server works with FTP.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/backup-resources.png" width="400" />
+
+- Select all **vpinzip** files and the **descriptor.json** for uploading. Ignore all other json files.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/ftp-upload.png" width="600" />
+
+When finished, you can select the HTTP repository view in the VPin Studio's and you will the the tables you have uploaded.
+You now can first download and then install every of these tables anytime again.
+
+
+
+
