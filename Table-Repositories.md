@@ -104,6 +104,8 @@ To fill the HTTP repository with your backups, you have to upload file from your
 When finished, you can select the HTTP repository view in the VPin Studio's and you will the the tables you have uploaded.
 You now can first download and then install every of these tables anytime again.
 
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/copy-from-repository.png" width="600" />
+
 
 
 
