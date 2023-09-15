@@ -90,7 +90,7 @@ _Repository Settings_
 Note that inside the preferences, the cabinet's local repository cannot be customized. This repository must exist to create and restore backups. 
 But the settings allow to create new HTTP repositories which point to a folder on a HTTP server. This folder may be protected with basic HTTP authentication, but this is optional.
 
-To fill the HTTP repository with your backups, you have to upload file from your local backup folder to the configured HTTP folder:
+To fill the HTTP repository with your backups, you have to upload your backups from your local backup folder to the configured HTTP server:
 
 - Open a tool to upload files to your HTTP server, e.g. **Total Commander** if your server works with FTP.
 - Open the folder "resources/archives/backups/Visual Pinball X" of your VPin Studio installation.
