@@ -127,6 +127,12 @@ The given overview shows the key features and roadmap of the VPin Studio
 
 ## Third Party Integrations
 
+### PinUP Virtual Pinball System
+
+https://www.nailbuster.com/wikipinup/doku.php?id=start
+
+<img src="https://www.nailbuster.com/wikipinup/lib/exe/fetch.php?media=wiki:logo.png" width="64"/> 
+
 ### Visual Pinball Backup Manager
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/vpbm-128.png?raw=true" width="64"/> 
