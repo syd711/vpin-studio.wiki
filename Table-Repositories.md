@@ -97,7 +97,7 @@ To fill the HTTP repository with your backups, you have to upload file from your
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/backup-resources.png" width="400" />
 
-- Select all **vpinzip** files and the **descriptor.json** for uploading. Ignore all other json files.
+- Select all **.vpinzip** and all **.json** files and the **descriptor.json** for uploading. Ignore all other json files.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/ftp-upload.png" width="600" />
 
@@ -106,6 +106,7 @@ You now can first download and then install every of these tables anytime again.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/copy-from-repository.png" width="600" />
 
+**IMPORTANT REMARKS**
 
-
-
+- The file **descriptor.json** contains the full list of tables to be displayed when the repository view for this folders is read. So if the files of the HTTP folder do not match with this file, edit the JSON data inside it manually.
+- You can only use the downloaded files the designated VPin installation. The VPBM archives only work with the configured target key, so you cannot distribute the archives to "random" installations.
