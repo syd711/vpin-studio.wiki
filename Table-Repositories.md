@@ -97,7 +97,7 @@ To fill the HTTP repository with your backups, you have to upload file from your
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/backup-resources.png" width="400" />
 
-- Select all **.vpinzip** and all **.json** files and the **descriptor.json** for uploading. Ignore all other json files.
+- Select all **.vpinzip** and all **.json** files and the **descriptor.json** for uploading.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/ftp-upload.png" width="600" />
 
