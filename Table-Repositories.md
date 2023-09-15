@@ -108,5 +108,5 @@ You now can first download and then install every of these tables anytime again.
 
 **IMPORTANT REMARKS**
 
-- The file **descriptor.json** contains the full list of tables to be displayed when the repository view for this folders is read. So if the files of the HTTP folder do not match with this file, adept the JSON data inside it manually.
+- The file **descriptor.json** contains the full list of tables to be displayed when the repository view for this folders is read. So if the files of the HTTP folder do not match with this file, adapt the JSON data inside it manually.
 - You can only use the downloaded files the designated VPin installation. The VPBM archives only work with the configured target key, so you cannot distribute the archives to "random" installations.
