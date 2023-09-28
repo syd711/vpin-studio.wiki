@@ -18,7 +18,7 @@ The Popper media section not only allows to preview the assets that are configur
 Hover on the various screen or the select the table overview "Table Manager" button to add and remove assets for all PinUP Popper screens.
 The asset manager is based on the PinUP Popper media assets thanks to the developer of PinUP Popper "nailbuster" (https://www.nailbuster.com)
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/asset-mananger.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/asset-manager.png?raw=true" width="600"/>
 
 _Table Asset Manager_
 
