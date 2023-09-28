@@ -8,7 +8,7 @@ In combination with the table validators, it quickly reveals if you missed to co
 Note that the simultaniously playback of different video is quite CPU consuming. If you are experiencing
 performance issues here, disable the preview for a smoother navigation.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png" width="800"/>
 
 _PinUP Popper Media_
 
