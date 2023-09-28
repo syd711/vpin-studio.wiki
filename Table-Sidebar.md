@@ -12,6 +12,16 @@ performance issues here, disable the preview for a smoother navigation.
 
 _PinUP Popper Media_
 
+### Asset Manager
+
+The Popper media section not only allows to preview the assets that are configured for a table, but also to manage them.
+Hover on the various screen or the select the table overview "Table Manager" button to add and remove assets for all PinUP Popper screens.
+The asset manager is based on the PinUP Popper media assets thanks to the developer of PinUP Popper "nailbuster" (https://www.nailbuster.com)
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/asset-mananger.png" width="600"/>
+
+_Table Asset Manager_
+
 If you don't use some screens or audio sections from Popper, you can ignore the validation of those
 in the preferences. Open the settings and go to section _**PinUP Popper Settings -> Screens**_ and disable the 
 section that should be ignored.
