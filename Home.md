@@ -74,6 +74,7 @@ The given overview shows the key features and roadmap of the VPin Studio
   - highscore backup, reset and restore
 
 #### Table Management
+  - PinUP Popper table asset management
   - table validators (PinUP Popper media validation, general config validation, ...)
   - POV export & editing
   - table script preview
@@ -82,14 +83,17 @@ The given overview shows the key features and roadmap of the VPin Studio
   - rom upload
   - directb2s upload
   - directb2s metadata extraction
+  - directb2s preview
   - PUP pack upload and error analysis
   - PinUP Popper table metadata editor
   - table backup and restore (including highscores)
-  - ALT sound upload, analysis and CSV editor
+  - ALT sound upload, analysis and alt sound (2) editor
   - ALT color upload
   - basic playlist management
   - Virtual Pinball Spreadsheet integration (https://virtual-pinball-spreadsheet.web.app/)
-  - VPBM integration
+  - Virtual Pinball Backup Manager (VPBM) integration
+  - PinVol support
+  - Pinemhi support
 
 #### User Management
   - build in user management
@@ -108,6 +112,7 @@ The given overview shows the key features and roadmap of the VPin Studio
 #### Competition Management
  - Offline Competitions (these are used for when multiple people using one VPin)
  - Online Competitions (see Discord integration)
+ - Table Subscription (see Discord integration)
 
 #### Dashboard Support
  - VPin dashboard support for UHD, WQHD and HD resolutions
@@ -124,6 +129,7 @@ The given overview shows the key features and roadmap of the VPin Studio
 #### Miscellaneous
 - Automatic shutdown support for VPins
 - PinUP Popper reset support
+- Integrated dashboard overlay to show your recent scores
 
 
 ## Third Party Integrations
