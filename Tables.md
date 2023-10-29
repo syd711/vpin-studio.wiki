@@ -56,7 +56,7 @@ the previously "Dismiss" messages.
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-validate.png]]
 
 
-## Table Version
+## Table Versions
 
 A VPX table has different sources regarding the version information. The version can be stored 
 - in the table information section inside the VPX file itself.
