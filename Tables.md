@@ -56,6 +56,34 @@ the previously "Dismiss" messages.
 [[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-validate.png]]
 
 
+## Table Version
+
+A VPX table has different sources regarding the version information. The version can be stored 
+- in the table information section inside the VPX file itself.
+- inside PinUP Popper, using the "Version" field.
+- through the linked VP-spreadsheet which also provides version field.
+- in the fielename (e.g. _Cirqus Voltaire (Bally 1997) VPW Mod v1.0.vpx_).
+
+The VPin Studio comes with a version check so that when a table has an update, an update indicator is shown at the front of the version:
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/version-update-icon.png]]
+
+The check uses the version number of the linked VP-spreadsheet table and compares it with the version number stored in PinUP Popper.
+*The version stored in the table information is completely ignored here since most table authors don't curate this field.*
+You version number of a VP-spreadsheet table is always part of the displayed name:
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/vps-version.png]]
+
+When this version does not match with the version stored in PinUP Popper (editable in the "PinUP Popper Table Settings" section),
+the update indicator is shown. You can "fix" the version by using the "Fix Version" button, which overwrites the PinUP Popper version with the on of the VP-spreadsheed.
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pup-version.png]]
+
+
+
+
+
+
 
 ## Table Script Inspection
 
