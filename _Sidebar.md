@@ -40,6 +40,7 @@
 
 * [Table Scans](https://github.com/syd711/vpin-studio/wiki/Tables#table-scans)
 * [Table Validations](https://github.com/syd711/vpin-studio/wiki/Tables#table-validations)
+* [Table Versions](https://github.com/syd711/vpin-studio/wiki/Tables#table-versions)
 * [Table Script Inspection](https://github.com/syd711/vpin-studio/wiki/Tables#table-script-inspection)
 * [Table Backup](https://github.com/syd711/vpin-studio/wiki/Tables#table-backup)
 * [Tables Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar)
