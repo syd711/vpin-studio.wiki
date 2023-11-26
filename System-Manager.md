@@ -7,7 +7,7 @@ If the section shows question marks, you installation does not match with the la
 
 Use the "Refresh Version Information" button to fetch the latest artifacts and check your installation.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/overview.png" width="800" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/overview.png" width="800" />
 
 ## Component Tabs
 
@@ -17,19 +17,19 @@ Github artifacts from the component can be compared to your local installation. 
 **It's recommended to simulate updates first! Check if the folders are matching and which files are overwritten.**
 
 ### Visual Pinball
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/vpx.png" width="800" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/vpx.png" width="800" />
 
 ### VPin MAME
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/mame.png" width="800" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/mame.png" width="800" />
 
 ### B2S Server
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/b2s.png" width="800" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/b2s.png" width="800" />
 
 ### Freezy
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/freezy.png" width="800" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/freezy.png" width="800" />
 
 ### FlexDMD
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/flexdmd.png" width="800" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/flexdmd.png" width="800" />
 
 ### Serum
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/serum.png" width="800" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/serum.png" width="800" />
