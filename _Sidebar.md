@@ -45,7 +45,7 @@
 * [Table Backup](https://github.com/syd711/vpin-studio/wiki/Tables#table-backup)
 * [Tables Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar)
   * [PinUP Popper Media](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#media-view)
-  * [PinUP Popper Table Data](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#audio-settings)
+  * [PinUP Popper Table Settings](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#audio-settings)
   * [Backglass](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#directb2s)  
   * [PUP Pack](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#pup-pack)  
   * [ALT Sound](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#alt-sound)  
