@@ -17,4 +17,4 @@ open indicating the maintenance mode. When entered, all VPX and PinUP processes 
 Whe the maintenance mode is ended, Popper will be restarted automatically.
 
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/resources/maintenance.jpg?raw=true" width="800" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/resources/maintenance.jpg?raw=true" width="400" />
