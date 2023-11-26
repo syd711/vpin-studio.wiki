@@ -75,6 +75,10 @@
 * [Table Archiving](https://github.com/syd711/vpin-studio/wiki/Table-Manager#table-archiving)
 -->
 
+## [Analytics](https://github.com/syd711/vpin-studio/wiki/Analytics)
+
+## [System Manager](https://github.com/syd711/vpin-studio/wiki/System-Manager)
+
 ## [Players](https://github.com/syd711/vpin-studio/wiki/Players)
 
 * [Build-In Players](https://github.com/syd711/vpin-studio/wiki/Players#build-in-users)
