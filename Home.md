@@ -126,10 +126,18 @@ The given overview shows the key features and roadmap of the VPin Studio
   - editor support for styling highscore cards
   - directb2s background image support
 
+
+### System Manager
+  - Overview about all required software components and their versions.
+  - Update check and installer for all components.
+
+### Analytics Dashboard
+  - See which tables have been played how long and how often.
+
 #### Miscellaneous
-- Automatic shutdown support for VPins
-- PinUP Popper reset support
-- Integrated dashboard overlay to show your recent scores
+  - Automatic shutdown support for VPins
+  - PinUP Popper reset support
+  - Integrated dashboard overlay to show your recent scores
 
 
 ## Third Party Integrations
