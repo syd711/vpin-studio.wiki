@@ -1,21 +1,35 @@
+The VPin Studio's "System Manager" gives you an overview about the different software components that are usually used on VPin.
 
 ## Overview 
+
+The overview page shows a summary of all components and their installed and a available versions.
+If the section shows question marks, you installation does not match with the latest artifacts available on Github.
+
+Use the "Refresh Version Information" button to fetch the latest artifacts and check your installation.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/overview.png" width="800" />
 
-## Visual Pinball
+## Component Tabs
+
+The component tabs sharing the same functionalities. The most important feature is that the latest
+Github artifacts from the component can be compared to your local installation. Additionally, you can simulate or execute updates.
+
+**It's recommended to simulate updates first! Check if the folders are matching and which files are overwritten.**
+
+### Visual Pinball
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/vpx.png" width="800" />
 
-## VPin MAME
+### VPin MAME
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/mame.png" width="800" />
 
-## B2S Server
+### B2S Server
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/b2s.png" width="800" />
 
-## Freezy
+### Freezy
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/freezy.png" width="800" />
 
-## FlexDMD
+### FlexDMD
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/flexdmd.png" width="800" />
 
-## Serum
+### Serum
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/alx/serum.png" width="800" />
