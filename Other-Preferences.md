@@ -21,7 +21,7 @@ The keybinding can be customized here.
 You can choose from different designs for your overlay. The designs differ in the widgets that are displayed.
 Additionally, you can choose a design with an embedded external URL. This can be used e.g. to embed a iscored.info dashboard.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/overlay-designs.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/overlay-designs.png" width="700" />
 
 ## Reset Settings
 
