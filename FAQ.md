@@ -21,3 +21,12 @@ The image is located in the resources folder of the VPin Studio Server: "resourc
 
 You can exchange the image with another one as long as the name is the same.
 You can choose a higher or lower resolution too, the image will be scaled accordingly.
+
+
+### Why do I have to install my server everytime?
+
+You don't! Most likely either the startup of the server has not been finished or it has not been started at all.
+The "installation" of the server is nothing else than the generation of a .bat file in the auto-start folder of the user,
+e.g. **C:/Users/<YOUR_USER>/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Startup/**.
+
+Check if this path and the username matches with your system. Execute the .bat file in the folder to see if the server starts.
