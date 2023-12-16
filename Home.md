@@ -169,7 +169,7 @@ Documentation: http://www.pinemhi.com/
 
 ### Virtual Pinball Spreadsheet
 
-<img src="https://virtual-pinball-spreadsheet.web.app/assets/vps%20logo.a05dfbbc.png" />
+<img src="https://virtual-pinball-spreadsheet.web.app/assets/vps%20logo.a05dfbbc.png" width="64" />
 
 https://virtual-pinball-spreadsheet.web.app/
 
