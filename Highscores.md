@@ -1,4 +1,6 @@
 Dealing with highscores is one of the core features of the VPin Studio.
+If you want to learn more about Visual Pinball Tables and highscores take a look on this video: https://www.youtube.com/watch?v=Nv5CwiXmnEQ&t=9s&ab_channel=VPinStudio
+
 This section describes when and how new highscores are detected and processed.
 Let's start with with an overview what highscore types are available for VPin tables:
 
