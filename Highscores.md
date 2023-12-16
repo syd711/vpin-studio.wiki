@@ -16,6 +16,9 @@ when looking for a highscore update.
 The name of the EM highscore file is editable in the tables metadata section.
 Please correct it manually if the name isn't resolved properly.
 
+**For PinUP Popper >=1.5 users: You can save the name of the text file in the PinUP Popper table field "Alt. ROM Name".
+This way the name keeps being persisted, even if the table is scanned again, since this is the fallback used when the text file is looked up.**
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/em-name.png" width="600" />
 
 _EM Highscore Filename_
