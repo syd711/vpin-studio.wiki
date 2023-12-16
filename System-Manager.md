@@ -30,6 +30,3 @@ Github artifacts from the component can be compared to your local installation. 
 
 ### FlexDMD
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/flexdmd.png" width="800" />
-
-### Serum
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/serum.png" width="800" />
