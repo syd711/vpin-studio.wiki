@@ -8,23 +8,6 @@ Note that this shutdown countdown is resetted for every HTTP request that is don
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/auto-shutdown.png" width="600" />
 
-## Automatic Startup
-
-In case you having troubles setting up the auto-start of the Vpin-Server, follow the these steps.
-
-- Open the auto-start folder the cabinet is using.
-- Create a new file called **vpin-studio-server.bat**
-- Add the following code into the file and correct the path if your installation differes from this example:
-
-```
-cd /D C:\vPinball\VPin-Studio\.
-server.bat
-```
-
-
-
-
-
 ## Overlay Preferences
 
 The overlay dashboard can be shown on startup of the VPin for via an additional button.
