@@ -35,9 +35,9 @@ Check if this path and the username matches with your system. Execute the .bat f
 
 ## There is no .bat file in the auto start folder!
 
-In case you having troubles setting up the auto-start of the Vpin-Server, follow the these steps.
+In case you having troubles setting up the auto-start of the Vpin-Server, follow these steps.
 
-- Open the auto-start folder the cabinet is using.
+- Open the auto-start folder the cabinet user.
 - Create a new file called **vpin-studio-server.bat**
 - Add the following code into the file and correct the path if your installation differes from this example:
 
