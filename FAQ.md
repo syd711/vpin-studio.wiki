@@ -3,7 +3,7 @@
 - [I got encoding problems on my highscore cards!](https://github.com/syd711/vpin-studio/wiki/FAQ#i-got-encoding-problems-on-my-highscore-cards)
 - [How to change the background image for the maintenance mode?](https://github.com/syd711/vpin-studio/wiki/FAQ#how-to-change-the-background-image-for-the-maintenance-mode)
 - [Why do I have to install my server everytime?](https://github.com/syd711/vpin-studio/wiki/FAQ#why-do-i-have-to-install-my-server-everytime)
-- [There is not .bat file in the auto start folder!](https://github.com/syd711/vpin-studio/wiki/FAQ#there-is-not-bat-file-in-the-auto-start-folder)
+- [There is not .bat file in the auto start folder!](https://github.com/syd711/vpin-studio/wiki/FAQ#there-is-no-bat-file-in-the-auto-start-folder)
 
 ### I got encoding problems on my highscore cards!
 
@@ -33,7 +33,7 @@ e.g. **C:/Users/<YOUR_USER>/AppData/Roaming/Microsoft/Windows/Start Menu/Program
 
 Check if this path and the username matches with your system. Execute the .bat file in the folder to see if the server starts.
 
-## There is not .bat file in the auto start folder!
+## There is no .bat file in the auto start folder!
 
 In case you having troubles setting up the auto-start of the Vpin-Server, follow the these steps.
 
