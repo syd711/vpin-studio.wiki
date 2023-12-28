@@ -7,8 +7,8 @@ _The VPin Studio Dashboard_
 
 ## Dashboard Customization
 
-At this point, the customization of the dashboard is not possible.
-Please write a ticket if you have ideas how to improve the dashboard.
+While the dashboard itself cannot be customized, you can select from a list of predefined layouts in the preferences.
+Depending on the features you are using, different widgets are shown for each layout.
 
 ## Latest Highscore Widget
 
