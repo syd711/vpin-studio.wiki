@@ -32,7 +32,7 @@ The "installation" of the server is nothing else than the generation of a .bat f
 e.g. **C:/Users/<YOUR_USER>/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Startup/**.
 
 Check if this path and the username matches with your system. Execute the .bat file in the folder to see if the server starts.
-In addition to get rid of the "Install" button, edit the file `resources/system.properties` and update the actual autostart folder there.
+In addition to get rid of the "Install" button in the launcher, edit the file `resources/system.properties` and update the actual autostart folder there.
 
 ## There is no .bat file in the auto start folder!
 
@@ -46,4 +46,4 @@ In case you having troubles setting up the auto-start of the Vpin-Server, follow
 cd /D C:\vPinball\VPin-Studio\.
 server.bat
 ```
-- To get rid of the "Install" button, edit the file `resources/system.properties` and update the actual autostart folder there.
+- To get rid of the "Install" button in the launcher, edit the file `resources/system.properties` and update the actual autostart folder there.
