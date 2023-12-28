@@ -1,7 +1,5 @@
 The dashboard gives you a brief summary about the "status" of your VPin.
-It includes the active competitions, player ranking and and latest scores.
-**The dashboard layout shown on startup of the Studio does not match with the one**
-**shown as overlay.**
+It includes the active competitions, player ranking and and latest scores, depending on the layout selected in the preferences.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/vpin-dashboard.png?raw=true" width="600" />
 
