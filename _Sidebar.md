@@ -8,6 +8,8 @@
 * [Features](https://github.com/syd711/vpin-studio/wiki#features)
 * [Third Party Integrations](https://github.com/syd711/vpin-studio/wiki#third-party-integrations)
 
+## [Troubleshooting](https://github.com/syd711/vpin-studio/wiki/Troubleshooting)
+
 ## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
 
 * [Remote Connections](https://github.com/syd711/vpin-studio/wiki/Connection-Manager#remote-connections)
@@ -102,5 +104,3 @@
 * [Overlay Preferences](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#overlay-preferences)
 * [Overlay Designs](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#overlay-designs)
 * [Reset Settings](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#reset-settings)
-
-## [Troubleshooting](https://github.com/syd711/vpin-studio/wiki/Troubleshooting)
