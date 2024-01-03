@@ -4,6 +4,7 @@
 - [How to change the background image for the maintenance mode?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-to-change-the-background-image-for-the-maintenance-mode)
 - [Why do I have to install my server everytime?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#why-do-i-have-to-install-my-server-everytime)
 - [There is not .bat file in the auto start folder!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#there-is-no-bat-file-in-the-auto-start-folder)
+- [The Server resolved the wrong VPX emulator!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#i-have-multiple-vpx-emulators-but-studio-uses-the-wrong-one)
 
 ### I got encoding problems on my highscore cards!
 
