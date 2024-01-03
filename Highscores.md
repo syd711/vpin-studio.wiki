@@ -56,6 +56,11 @@ Additionally, the "old" highscore is versioned.
 Everytime a new highscore has been created, a new highscore version entry is recorded in the database.
 This highscore history is used to create highscore graphs to see the progress of highscores and competitions.
 
+## Highscore Filtering
+
+Usually only a few people or maybe only you are playing on your cabinet. If you don't want to see any highscores from the existing ROM default highscores, create a local player in the player section and make sure that the highscore filtering is enabled in the settings.
+This way, you only see your the scores of your users on Discord notifications and the dashboard.
+
 ## Highscore Reset and Backup
 
 The VPin Studio allows to reset highscores and even requires it for [online competitions on Discord](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#multiplayer-competitions).
