@@ -47,3 +47,7 @@ cd /D C:\vPinball\VPin-Studio\.
 server.bat
 ```
 - To get rid of the "Install" button in the launcher, edit the file `resources/system.properties` and update the actual autostart folder there.
+
+## I have multiple VPX emulators, but Studio uses the wrong one!
+
+Some users run mulitple VPX emulators, e.g. for VR. You can tell the VPin Studio Server to use another VPX emulator by adding the keyword "default" to the description.
