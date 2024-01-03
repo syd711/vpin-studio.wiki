@@ -20,6 +20,7 @@
 * [Highscore Types](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-types)
 * [Highscore Resolving](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-resolving)
 * [Highscore Versioning](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-versioning)
+* [Highscore Filtering](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-filtering)
 * [Highscore Reset and Backup](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-reset-and-backup)
 
 ## [Discord Integration](https://github.com/syd711/vpin-studio/wiki/Discord-Integration)
