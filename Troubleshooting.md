@@ -37,7 +37,7 @@ e.g. **C:/Users/<YOUR_USER>/AppData/Roaming/Microsoft/Windows/Start Menu/Program
 Check if this path and the username matches with your system. Execute the .bat file in the folder to see if the server starts.
 In addition to get rid of the "Install" button in the launcher, edit the file `resources/system.properties` and update the actual autostart folder there.
 
-## There is no .bat file in the auto start folder!
+### There is no .bat file in the auto start folder!
 
 In case you having troubles setting up the auto-start of the Vpin-Server, follow these steps.
 
@@ -51,11 +51,11 @@ server.bat
 ```
 - To get rid of the "Install" button in the launcher, edit the file `resources/system.properties` and update the actual autostart folder there.
 
-## I have multiple VPX emulators, but Studio uses the wrong one!
+### I have multiple VPX emulators, but Studio uses the wrong one!
 
 Some users run mulitple VPX emulators, e.g. for VR. You can tell the VPin Studio Server to use another VPX emulator by adding the keyword "default" to the description.
 
-## Updating the VPin Studio does not work!
+### Updating the VPin Studio does not work!
 
 If the update process does not work for some reason, go to https://github.com/syd711/vpin-studio/releases and download the **VPin-Studio.zip** and **VPin-Studio-Server.zip** files from the lastest release. 
 Extract both zip filese inside the installation folder of the VPin Studio and overwrite the existing files.
