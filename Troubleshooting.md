@@ -59,7 +59,7 @@ Some users run mulitple VPX emulators, e.g. for VR. You can tell the VPin Studio
 ### Updating the VPin Studio does not work!
 
 If the update process does not work for some reason, go to https://github.com/syd711/vpin-studio/releases and download the **VPin-Studio.zip** and **VPin-Studio-Server.zip** files from the lastest release. 
-Extract both zip filese inside the installation folder of the VPin Studio and overwrite the existing files.
+Extract both zip filese inside the installation folder of the VPin Studio and overwrite the existing files. You can just double-click the **VPin-Studio-Server.exe** to start the service.
 
 **An update only consists of these two .exe files!**. 
 So whenever you need to update the client or the server, you only need to replace the .exe file.
