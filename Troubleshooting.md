@@ -53,3 +53,9 @@ server.bat
 ## I have multiple VPX emulators, but Studio uses the wrong one!
 
 Some users run mulitple VPX emulators, e.g. for VR. You can tell the VPin Studio Server to use another VPX emulator by adding the keyword "default" to the description.
+
+## Updating the VPin Studio does not work!
+
+If the update process does not work for some reason, go to https://github.com/syd711/vpin-studio/releases and download the **VPin-Studio.zip** and **VPin-Studio-Server.zip** file and extract both zip filese inside the installation folder of the VPin Studio.
+This will replace the existing .exe files.
+**An update only consists of these two .exe files!**. So whenever you need to update the client or the server, you only need to replace the .exe file.
