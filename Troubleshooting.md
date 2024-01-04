@@ -6,6 +6,7 @@
 - [There is not .bat file in the auto start folder!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#there-is-no-bat-file-in-the-auto-start-folder)
 - [I have multiple VPX emulators, but Studio uses the wrong one!
 ](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#i-have-multiple-vpx-emulators-but-studio-uses-the-wrong-one)
+- [Updating the Studio does not work!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#updating-the-vpin-studio-does-not-work)
 
 ### I got encoding problems on my highscore cards!
 
