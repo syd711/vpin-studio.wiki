@@ -7,6 +7,7 @@
 - [I have multiple VPX emulators, but Studio uses the wrong one!
 ](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#i-have-multiple-vpx-emulators-but-studio-uses-the-wrong-one)
 - [Updating the Studio does not work!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#updating-the-vpin-studio-does-not-work)
+- [How can I backup my VPin Studio installation?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-can-i-backup-my-vpin-studio-installation)
 
 ### I got encoding problems on my highscore cards!
 
