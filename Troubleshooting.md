@@ -66,4 +66,5 @@ So whenever you need to update the client or the server, you only need to replac
 
 ### How can I backup my VPin Studio installation?
 
-VPin Studio uses an sqlite database for storing all data and settings (the same database PinUP Popper is using). So all data is stored in the file **./resources/vpin-studio.db**. You only have to keep this file as a backup of your system and can replace if you restored or recreated your VPin system. It will match with the PinUP Popper backup if that has been restored the same way.
+VPin Studio uses an sqlite database for storing all data and settings (the same database PinUP Popper is using). So all data is stored in the file **./resources/vpin-studio.db**. 
+You only have to keep this file as a backup of your system and can replace it, if you restored or recreated your VPin system. It will match with the PinUP Popper backup if that has been restored the same way.
