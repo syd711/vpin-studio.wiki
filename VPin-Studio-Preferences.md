@@ -1,6 +1,12 @@
 ## UI Settings
 
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/name-and-avatar.png" width="600" />
+
 ## Server Settings
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/server-settings.png" width="600" />
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/server-options.png" width="600" />
 
 ## Overlay & Pause Menu Settings
 
