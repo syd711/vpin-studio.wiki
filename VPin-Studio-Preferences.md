@@ -28,7 +28,17 @@ Additionally, you can choose a design with an embedded external URL. This can be
 
 ### Pause Menu
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/pause-menu/menu1.png" width="700" />
+The pause menu is a custom menu that is used to pause VPX and show additional information about the table that is currently played.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/pause-menu/menu1.png" width="400" />
+
+The menu item are created using the existing assets from the "help", "other2" and "info" folders of PinUP Popper.
+Note that **all** assets from these folders are loaded and provided as individual menu items in the menu.
+These assets can be images or videos. The menu will show or play them once the menu is selected.
+
+Additionally, the Virtual-Pinball-Spreadsheet is used to look up available tutorials for the table and provide YouTube menu entries for them. 
+
+<img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/preferences/pause-menu.png" width="700" />
 
 ## Repositories
 
