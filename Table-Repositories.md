@@ -81,7 +81,8 @@ _Backup Restore_
 The preferences of the VPin Studio supports the configuration of additional table repositories.
 The idea of these repositories are, to provide backup locations for your tables on other servers or to prepare new table installations on another PCs to install these on your cabinet later on.
 
-The preferences for table repositories can be found under **Table Management -> Repositories**.
+The preferences for table repositories can be found in the preferences section: 
+[Table Repository Settings](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#repositories)
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/repositories.png" width="600" />
 
