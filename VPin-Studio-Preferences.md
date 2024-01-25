@@ -12,7 +12,7 @@ Note that this shutdown countdown is resetted for every HTTP request that is don
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/auto-shutdown.png" width="600" />
 
-
+### Server Options
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/server-options.png" width="600" />
 
 ## Overlay & Pause Menu Settings
