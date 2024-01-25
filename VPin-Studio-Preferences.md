@@ -26,3 +26,5 @@ Additionally, you can choose a design with an embedded external URL. This can be
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/overlay-designs.png" width="700" />
 
 ## Repositories
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/repositories.png" width="600" />
