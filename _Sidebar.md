@@ -102,5 +102,5 @@
 ## [Preferences](https://github.com/syd711/vpin-studio/wiki/Preferences)
 
 * [VPin Studio Preferences](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences)
-* [3rd Party Settings](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences)
+* [3rd Party Preferences](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences)
 * [PinUP Popper Preferences](https://github.com/syd711/vpin-studio/wiki/PinUP-Popper-Preferences)
