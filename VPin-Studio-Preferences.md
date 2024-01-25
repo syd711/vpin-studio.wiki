@@ -40,6 +40,9 @@ Additionally, the Virtual-Pinball-Spreadsheet is used to look up available tutor
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/preferences/pause-menu.png" width="700" />
 
+Note that it is recommended to have Chrome installed on the VPin in order for the YouTube videos to be played.
+You can use the internal browser instead but there is currently the issue, that the loading spinner of YouTube won't disappear in this browser.
+
 ## Repositories
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/repositories.png" width="600" />
