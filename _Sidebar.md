@@ -103,6 +103,6 @@
 
 * [UI Settings](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#overlay-preferences)
 * [Server Settings](https://github.com/syd711/vpin-studio/wiki/Preferences#server-settings)
-* [Overlay and Pause Menu](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#overlay-designs)
+* [Overlay and Pause Menu](https://github.com/syd711/vpin-studio/wiki/Overlay-&-Pause-Menu)
 * [3rd Party Settings](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences)
 * [PinUP Popper Preferences](https://github.com/syd711/vpin-studio/wiki/PinUP-Popper-Preferences)
