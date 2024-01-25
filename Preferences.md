@@ -11,10 +11,3 @@ Note that this shutdown countdown is resetted for every HTTP request that is don
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/auto-shutdown.png" width="600" />
 
 
-## Reset Settings
-
-We've all been there: a table crashed and we have to restart VPX and/or Popper somehow.
-With this shortcut, all these processes are killed and PinUP Popper is restarted.
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/popper-reset.png" width="600" />
-
