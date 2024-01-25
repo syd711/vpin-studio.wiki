@@ -101,7 +101,7 @@
 
 ## [Preferences](https://github.com/syd711/vpin-studio/wiki/Preferences)
 
-* [Automatic Shutdown](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#automatic-shutdown)
+* [Server Settings](https://github.com/syd711/vpin-studio/wiki/Preferences#server-settings)
 * [Overlay Preferences](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#overlay-preferences)
 * [Overlay Designs](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#overlay-designs)
 * [Reset Settings](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#reset-settings)
