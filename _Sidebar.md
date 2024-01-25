@@ -99,7 +99,7 @@
 
 ## [Highscore Cards](https://github.com/syd711/vpin-studio/wiki/Highscore-Cards)
 
-## [Other Preferences](https://github.com/syd711/vpin-studio/wiki/Other-Preferences)
+## [Preferences](https://github.com/syd711/vpin-studio/wiki/Preferences)
 
 * [Automatic Shutdown](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#automatic-shutdown)
 * [Overlay Preferences](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#overlay-preferences)
