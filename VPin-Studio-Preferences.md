@@ -4,8 +4,6 @@
 
 ## Server Settings
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/server-settings.png" width="600" />
-
 ### Automatic Shutdown
 
 The automatic shutdown option is a useful tool when you want to make sure that your VPin isn't turned on and idle for too long.
