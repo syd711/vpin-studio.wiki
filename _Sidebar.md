@@ -102,6 +102,6 @@
 ## [Preferences](https://github.com/syd711/vpin-studio/wiki/Preferences)
 
 * [Server Settings](https://github.com/syd711/vpin-studio/wiki/Preferences#server-settings)
-* [Overlay Preferences](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#overlay-preferences)
-* [Overlay Designs](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#overlay-designs)
-* [Reset Settings](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#reset-settings)
+* [UI Settings](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#overlay-preferences)
+* [Overlay and Pause Menu](https://github.com/syd711/vpin-studio/wiki/Other-Preferences#overlay-designs)
+* [3rd Party Settings](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences)
