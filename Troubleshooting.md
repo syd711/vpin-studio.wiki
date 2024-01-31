@@ -14,6 +14,8 @@
 
 The reason for this is the media preview. Depending on the assets configured for a table, it will start several video playbacks in parallel which causes the high CPU load. To avoid this, use the "preview" checkbox in the header of this section and only use the preview when applicable. 
 
+As an alternative, you can also use preview icon which appears on hover for the selected Popper screen.
+
 ### I got encoding problems on my highscore cards!
 
 Users have reported whitespace problems for their generated highscore cards.
