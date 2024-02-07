@@ -75,3 +75,13 @@ So whenever you need to update the client or the server, you only need to replac
 
 VPin Studio uses an sqlite database for storing all data and settings (the same database PinUP Popper is using). So all data is stored in the file **./resources/vpin-studio.db**. 
 You only have to keep this file as a backup of your system and can replace it, if you restored or recreated your VPin system. It will match with the PinUP Popper backup if that has been restored the same way.
+
+### Why are my tables/emulators not detected?
+
+Unlike described in the PinUP Popper UI, you have to configure all fields for VPX emulators so that they are picked up by the Studio Server.
+This includes:
+- Games Folder
+- Media Folder
+- Roms Folder
+
+After changing/settings these, make sure that you restart the server (you can terminate the Server using the system tray). 
