@@ -78,6 +78,11 @@ The files are automatically extracted and renamed to the correct folder.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-color-view.png" width="600"/>
 
+### DMD 
+
+A lot of modern tables are shipped with their own DMDs. This section is used to upload corresponding archives
+and shows some metadata about the files.
+
 
 ### Point Of View (POV)
 
