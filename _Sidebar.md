@@ -53,6 +53,7 @@
   * [PUP Pack](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#pup-pack)  
   * [ALT Sound](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#alt-sound)  
   * [ALT Color](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#alt-color)  
+  * [DMD](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#dmd)
   * [Point of View (POV)](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#point-of-view-pov)
   * [Highscores](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#highscores)
   * [Script Details](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#script-details)  
