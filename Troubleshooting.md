@@ -77,6 +77,12 @@ So whenever you need to update the client or the server, you only need to replac
 VPin Studio uses an sqlite database for storing all data and settings (the same database PinUP Popper is using). So all data is stored in the file **./resources/vpin-studio.db**. 
 You only have to keep this file as a backup of your system and can replace it, if you restored or recreated your VPin system. It will match with the PinUP Popper backup if that has been restored the same way.
 
+### The Server is causing high CPU usage by Windows Defender
+If you notice a high CPU usage on the cabinet start, I may be caused the the vpin-studio-server.exe scanned by the Windows Defender.
+You can exclude the file or installation folder by following these instructions:
+
+https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26#:~:text=Go%20to%20Start%20%3E%20Settings%20%3E%20Update,%2C%20file%20types%2C%20or%20process.
+
 ### Why are my tables/emulators not detected?
 
 Unlike described in the PinUP Popper UI, you have to configure all fields for VPX emulators so that they are picked up by the Studio Server.
