@@ -2,6 +2,8 @@
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/name-and-avatar.png" width="600" />
 
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/ui-options.png" width="600" />
+
 ## Server Settings
 
 ### Automatic Shutdown
