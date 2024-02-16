@@ -44,6 +44,7 @@
 * [Table Scans](https://github.com/syd711/vpin-studio/wiki/Tables#table-scans)
 * [Table Uploads](https://github.com/syd711/vpin-studio/wiki/Tables#table-uploads)
 * [Table Validations](https://github.com/syd711/vpin-studio/wiki/Tables#table-validations)
+* [Table Data Manager](https://github.com/syd711/vpin-studio/wiki/Tables#table-data-manager)
 * [Table Versions](https://github.com/syd711/vpin-studio/wiki/Tables#table-versions)
 * [Table Script Inspection](https://github.com/syd711/vpin-studio/wiki/Tables#table-script-inspection)
 * [Table Backup](https://github.com/syd711/vpin-studio/wiki/Tables#table-backup)
