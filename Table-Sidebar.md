@@ -126,15 +126,6 @@ More information about highscores can be found in the section [Highscores](https
 
 _Table Highscore Details_
 
-
-
-### Script Details
-
-The section allows to adjust volumes via the PinUP Popper table volume control and miscellaneous other stuff.
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pinup-popper-view.png" width="600"/>
-
-
 ### VPin Mame
 
 The VPin Mame section allows to change Mame specific configurtation flags for every game.
