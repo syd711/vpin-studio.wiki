@@ -46,8 +46,6 @@ _Validation Issue Example_
 
 _**Note that the validators are likely to change in the future. Feel free to suggest additional ones here!**_
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/validation-states.png]]
-
 _Table Validation State_
 
 The validation state can be resetted by pressing the "Validate" button. This will reset
