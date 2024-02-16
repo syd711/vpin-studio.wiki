@@ -79,7 +79,7 @@
 * [Table Archiving](https://github.com/syd711/vpin-studio/wiki/Table-Manager#table-archiving)
 -->
 
-## [Analytics](https://github.com/syd711/vpin-studio/wiki/Analytics)
+## [Table Statistics](https://github.com/syd711/vpin-studio/wiki/Table-Statistics)
 
 ## [System Manager](https://github.com/syd711/vpin-studio/wiki/System-Manager)
 
