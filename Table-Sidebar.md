@@ -35,10 +35,8 @@ are disabled automatically.
 
 ### Script Details
 
-The script details section shows several information extracted from the VPX table script.
-The important information to take from here is the name of the ROM. If the (correct) ROM name couldn't be extracted
-from the script by the VPin Studio Server, it has to be corrected here. Otherwise the highscore extraction
-and other features won't work.
+The script details section shows several information about the VPX file and the included meta-data.
+You can also peak into the table script here, but can't change it (yet).
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/metadata-view.png" width="600"/>
 
