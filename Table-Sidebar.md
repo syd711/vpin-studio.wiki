@@ -81,6 +81,8 @@ The files are automatically extracted and renamed to the correct folder.
 A lot of modern tables are shipped with their own DMDs. This section is used to upload corresponding archives
 and shows some metadata about the files.
 
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/dmd-view.png" width="600"/>
+
 
 ### Point Of View (POV)
 
