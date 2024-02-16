@@ -29,7 +29,16 @@ The action supports multi-selection, so you can re-scan multiple tables at once.
 
 _Table Scan Button_
 
+## Table Uploads
 
+The Studio supports various uploads types so that you can upload all assets required for a table administrate remote.
+The available upload types can be selected from the table's overview toolbar.
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/upload-buttons.png]]
+
+The table upload itself comes with a set of options and allows to replace existing tables with a newer one.
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/uploads.png]]
 
 ## Table Validations
 
