@@ -45,9 +45,8 @@ The table upload itself comes with a set of options and allows to replace existi
 The Table Data Manager is the center where all table meta-data sources are gathered.
 I helps you to setup every table correctly so that the highscores can be extracted (if supported).
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-manager.png]]
-
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-manager2.png]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-manager.png" width="400" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-manager2.png" width="400" />
 
 ## Table Validations
 
