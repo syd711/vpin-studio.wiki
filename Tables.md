@@ -38,15 +38,15 @@ The available upload types can be selected from the table's overview toolbar.
 
 The table upload itself comes with a set of options and allows to replace existing tables with a newer one.
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/tables/uploads.png]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/uploads.png" width="300" />
 
 ## Table Data Manager
 
 The Table Data Manager is the center where all table meta-data sources are gathered.
 I helps you to setup every table correctly so that the highscores can be extracted (if supported).
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-manager.png" width="400" />
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-manager2.png" width="400" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-manager.png" width="500" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-manager2.png" width="500" />
 
 ## Table Validations
 
