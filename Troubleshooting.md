@@ -78,6 +78,12 @@ So whenever you need to update the client or the server, you only need to replac
 VPin Studio uses an sqlite database for storing all data and settings (the same database PinUP Popper is using). So all data is stored in the file **./resources/vpin-studio.db**. 
 You only have to keep this file as a backup of your system and can replace it, if you restored or recreated your VPin system. It will match with the PinUP Popper backup if that has been restored the same way.
 
+Additionally, you can create backups from the database in the "Server Settings". The back up file will be written into the folder "resources/backups" of the server, where also the highscore backups are located. You should consider to backup these too.
+
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/backups.png]]
+
+
+
 ### The Server is causing high CPU usage by Windows Defender
 If you notice a high CPU usage on the cabinet start, I may be caused the the vpin-studio-server.exe scanned by the Windows Defender.
 You can exclude the file or installation folder by following these instructions:
