@@ -100,3 +100,9 @@ This includes:
 
 After changing/settings these, make sure that you restart the server (you can terminate the Server using the system tray). 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/tray.png" width="400" />
+
+## Why do my transparent highscore cards have a black background?
+
+When showing the highscore cards via Popper, make sure that you have enabled the transparency in Popper:
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/popper-transparency.png" width="400" />
