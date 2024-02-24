@@ -81,7 +81,7 @@ You only have to keep this file as a backup of your system and can replace it, i
 
 Additionally, you can create backups from the database in the **Server Settings**. The back up file will be written into the folder **resources/backups** of the server, where also the highscore backups are located. You should consider to backup these too.
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/backups.png]]
+[[https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/backup.png]]
 
 
 
