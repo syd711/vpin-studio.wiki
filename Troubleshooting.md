@@ -104,6 +104,8 @@ After changing/settings these, make sure that you restart the server (you can te
 
 ## Why do my transparent highscore cards have a black background?
 
-When showing the highscore cards via Popper, make sure that you have enabled the transparency in Popper:
+When showing the highscore cards via Popper, make sure that you have enabled the transparency in Popper.
+Open the "PinUP Popper Setup". Switch to tab "Popper Setup" and select "Screens/Theme".
+The screen settings for the menu are shown by default. You can toggle the transparency checkboxes there:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/popper-transparency.png" width="400" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/popper-transparency.png" width="600" />
