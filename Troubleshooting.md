@@ -108,4 +108,4 @@ When showing the highscore cards via Popper, make sure that you have enabled the
 Open the "PinUP Popper Setup". Switch to tab "Popper Setup" and select "Screens/Theme".
 The screen settings for the menu are shown by default. You can toggle the transparency checkboxes there:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/popper-transparency.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/popper-transparency.png" width="800" />
