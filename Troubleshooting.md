@@ -109,3 +109,13 @@ Open the "PinUP Popper Setup". Switch to tab "Popper Setup" and select "Screens/
 The screen settings for the menu are shown by default. You can toggle the transparency checkboxes there:
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/popper-transparency.png" width="800" />
+
+## How can I added select a screenshot in VPX?
+
+Open a table and select the table details.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/vpx-screenshot-1.png" width="600" />
+
+In the screenshots combo-box, search for an asset that seems to be the playfield.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/vpx-screenshot-2.png" width="600" />
