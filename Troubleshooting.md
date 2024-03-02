@@ -110,12 +110,12 @@ The screen settings for the menu are shown by default. You can toggle the transp
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/popper-transparency.png" width="800" />
 
-## How can I added select a screenshot in VPX?
+## How can I select a screenshot in VPX?
 
 Open a table and select the table details.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/vpx-screenshot-1.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/vpx-screenshot-1.png" width="500" />
 
 In the screenshots combo-box, search for an asset that seems to be the playfield.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/vpx-screenshot-2.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/vpx-screenshot-2.png" width="650" />
