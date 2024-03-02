@@ -12,6 +12,7 @@
 - [The server is causing high cpu-usage by Windows Defender!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#the-server-is-causing-high-cpu-usage-by-windows-defender)
 - [Why are my tables/emulators are not detected?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#why-are-my-tablesemulators-not-detected)
 - [Why do my transparent highscore cards have a black background?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#why-do-my-transparent-highscore-cards-have-a-black-background)
+- [How can I select a screenshot in VPX?]https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-can-i-select-a-screenshot-in-vpx
 
 ### Why does the Studio use so much CPU?
 
