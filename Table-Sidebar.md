@@ -28,15 +28,17 @@ section that should be ignored.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/screen-preferences.png" width="600"/>
 
-### Backglass Manager
-
-<img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/tables/backglass-manager.png" width="600"/>
-
-
 _PinUP Popper Screen Preferences_
 
 If the screens are disabled, the corresponding media validators in the validator preferences section
 are disabled automatically.
+
+
+### Backglass Manager
+
+<img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/tables/backglass-manager.png" width="600"/>
+_Backglass Manager_
+
 
 ### Script Details
 
