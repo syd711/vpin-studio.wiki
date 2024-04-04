@@ -36,7 +36,7 @@ are disabled automatically.
 
 ### Backglass Manager
 
-<img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/tables/backglass-manager.png" width="600"/>
+<img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/tables/backglass-manager.png" width="800"/>
 _Backglass Manager_
 
 
