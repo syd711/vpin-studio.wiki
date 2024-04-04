@@ -4,7 +4,6 @@
 - [I got encoding problems on my highscore cards!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#i-got-encoding-problems-on-my-highscore-cards)
 - [How to change the background image for the maintenance mode?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-to-change-the-background-image-for-the-maintenance-mode)
 - [Why do I have to install my server everytime?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#why-do-i-have-to-install-my-server-everytime)
-- [There is not .bat file in the auto start folder!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#there-is-no-bat-file-in-the-auto-start-folder)
 - [I have multiple VPX emulators, but Studio uses the wrong one!
 ](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#i-have-multiple-vpx-emulators-but-studio-uses-the-wrong-one)
 - [Updating the Studio does not work!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#updating-the-vpin-studio-does-not-work)
@@ -48,20 +47,6 @@ e.g. **C:/Users/<YOUR_USER>/AppData/Roaming/Microsoft/Windows/Start Menu/Program
 
 Check if this path and the username matches with your system. Execute the .bat file in the folder to see if the server starts.
 In addition to get rid of the "Install" button in the launcher, edit the file `resources/system.properties` and update the actual autostart folder there.
-
-### There is no .bat file in the auto start folder!
-
-In case you having troubles setting up the auto-start of the Vpin-Server, follow these steps.
-
-- Open the auto-start folder the cabinet user.
-- Create a new file called **vpin-studio-server.bat**
-- Add the following code into the file and correct the path if your installation differes from this example:
-
-```
-cd /D C:\vPinball\VPin-Studio\.
-server.bat
-```
-- To get rid of the "Install" button in the launcher, edit the file `resources/system.properties` and update the actual autostart folder there.
 
 ### I have multiple VPX emulators, but Studio uses the wrong one!
 
