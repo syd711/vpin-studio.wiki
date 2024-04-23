@@ -49,12 +49,19 @@ This way, the user knows what the file contains before executing the actual impo
 _Archive File Details_
 
 
-## Backup Download
+## Bundle Download
 
 HTTP based repositores support the browsing of backups that can be downloaded from a server (e.g. your NAS) into your 
 local repository and also can be directly installed afterwards.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/download.png" width="600" />
+You can selected multiple table archives and "bundle" them into one archive. 
+You can upload this bundle to your webserver later on.
+
+**Note that throught the _Export Host Id_ the table archives are bound to a table.**
+
+You can not distribute tables to other people this way!
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/download.png" width="800" />
 
 _Backup HTTP Download_
 
