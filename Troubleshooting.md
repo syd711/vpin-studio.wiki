@@ -19,6 +19,8 @@ The reason for this is the media preview. Depending on the assets configured for
 
 As an alternative, you can also use preview icon which appears on hover for the selected Popper screen.
 
+**Note that through issues with the Java Media Framework which I'm using for playing videos, the CPU usage remains high even after disabling the preview. The only workaround right now is to restart the Studio.**
+
 ### I got encoding problems on my highscore cards!
 
 Users have reported whitespace problems for their generated highscore cards.
