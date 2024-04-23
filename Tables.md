@@ -62,7 +62,6 @@ When the auto-fill action of the Table Data Manager is used, the following field
 - Designed By
 - Manufacturer
 - Game Type
-- Notes (both)
 - Details
 
 **Additionally those fields over overwritten which are mapped in the "Server Settings" section.**
