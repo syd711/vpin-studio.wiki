@@ -5,7 +5,7 @@ It helps you gain more more insights into the tables configuration and tweak it.
 
 The media view shows the summary of your PinUP Popper media configuration of the selected table.
 In combination with the table validators, it quickly reveals if you missed to configure for some tables.
-Note that the simultaniously playback of different video is quite CPU consuming. If you are experiencing
+**Note that the simultaniously playback of different video is quite CPU consuming.** If you are experiencing
 performance issues here, disable the preview for a smoother navigation.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png" width="600"/>
