@@ -18,8 +18,12 @@ Download the latest installer from the [releases section](https://github.com/syd
 In general, the VPin Studio has a client/server architecture,
 supporting the configuration of multiple VPins with one client.
 That's why every release comes with two different installers:
-- **Full Installer**: this installer must always be installed on the actual VPin and contains the server and the client UI.
-- **Client Installer**: this installer only contains the UI client which let's you connect from any other Windows PC to your VPin.
+- **Full Installer**: This installer must always be installed on the actual VPin and contains the server and the client UI.
+- **Client Installer**: This installer only contains the UI client which let's you connect from any other Windows PC to your VPin.
+- **VPin-Studio-Client-Linux-x64.zip**: This archive contains a VPin Studio client runnable on Linux systems.
+- **VPin-Studio-Client-OSX-arm-x64.zip**:  This archive contains a VPin Studio client runnable on OSX (ARM based) systems.
+
+**The other artifacts are only required for updates.**
 
 ## Getting Started
 
