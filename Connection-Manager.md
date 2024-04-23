@@ -14,7 +14,9 @@ The connections are stored automatically, so that you can re-connect with one cl
 
 The maintenance mode can only be used when the VPin Studio is used from remote. If enabled, a full screen window will
 open indicating the maintenance mode. When entered, all VPX and PinUP processes will be terminated.
-Whe the maintenance mode is ended, Popper will be restarted automatically.
+
+When the maintenance mode is ended, Popper will be restarted automatically.
+You can disable this setting in the "Server Preferences" section.
 
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/resources/maintenance.jpg?raw=true" width="400" />
