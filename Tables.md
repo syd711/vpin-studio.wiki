@@ -120,12 +120,12 @@ the update indicator is shown. You can "fix" the version uploading the matching 
 
 
 
-## Table Script Inspection
+## Table Script Editor
 
-The table inspection is a small utility to take a look on the table script of every table.
-The action triggers the export of the VPX table script into a temporary file and shows it to the user.
+The table script editor allows you to customize the VB script of a VPX table from remote.
 This somes in handy if for some reason the ROM name resolving fails and you want to look up the actual name.
-Note that this inspection only allows to view the table script and does not modify the table in any way!
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/script-editor.png" width="800" />
 
 ## Table Backup
 
