@@ -39,7 +39,7 @@ There select the highscores and confirm the deletion. This will not delete the a
 
 Additionally, make sure that the Popper screen you are using from Popper does refresh.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/score-refresh.png" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/score-refresh.png" width="500" />
 
 
 ### How to change the background image for the maintenance mode?
