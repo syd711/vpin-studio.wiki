@@ -35,7 +35,7 @@ In the table overview, sort the tables by the highscore type, select all **nvram
 This will not delete the actual scores from the table, but the previously recorded entries and will make sure, that new 
 highscores are detected properly.
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/delete-scores.png]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/delete-scores.png" width="400" />
 
 
 ### How to change the background image for the maintenance mode?
