@@ -41,6 +41,8 @@ Additionally, make sure that the Popper screen you are using from Popper does re
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/score-refresh.png" width="500" />
 
+**The highscore cards are re-generated ~6 seconds after table exit and Popper will not refresh the score screen after that! You have to re-select the table after this time for this.**
+
 
 ### How to change the background image for the maintenance mode?
 
