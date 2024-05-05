@@ -31,9 +31,9 @@ See also: https://forums.gameex.com/forums/topic/26335-scores-files-text-from-pi
 
 **Important**
 If you ran into this issue, you have to delete all highscores that have been recorded for **nvram** based tables.
-In the table overview, sort the tables by the highscore type, select all **nvram** based tables and press the **Delete** button.
+In the table overview, sort the tables by the highscore type, select all **nvram** based tables and press the **Delete** button from the toolbar or context menu.
 
-There select the highscores and confirm the deletion. This will not delete the actual scores from the table, but the previously recorded entries and will make sure, that new highscores are detected properly.
+In the **Delete Dialog** select the **Highscores** and confirm the deletion. This will not delete the actual scores from the table, but the previously recorded entries and will make sure, that new highscores are detected properly.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/delete-scores.png" width="400" />
 
