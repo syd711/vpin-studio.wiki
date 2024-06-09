@@ -89,6 +89,7 @@ Additionally, you can create backups from the database in the **Server Settings*
 
 ### The Server is causing high CPU usage by Windows Defender
 If you notice a high CPU usage on the cabinet start, I may be caused the the vpin-studio-server.exe scanned by the Windows Defender.
+**This may also block updates!!!**
 You can exclude the file or installation folder by following these instructions:
 
 https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26#:~:text=Go%20to%20Start%20%3E%20Settings%20%3E%20Update,%2C%20file%20types%2C%20or%20process.
