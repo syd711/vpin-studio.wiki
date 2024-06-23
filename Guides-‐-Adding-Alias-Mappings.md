@@ -1,8 +1,3 @@
-This section contains several guides helping you with common problems and tasks.
-
-## Adding Alias Mappings
-
-
 Configuring a VPinMAME alias for a VPX (Visual Pinball X) table involves a few steps to ensure that the alias is recognized and works correctly. Here's a step-by-step guide to help you set this up:
 
 ## Step 1: Identify and change the ROM
