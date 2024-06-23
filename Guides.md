@@ -31,5 +31,11 @@ Save the changes and cloes the editor.
 
 ## Step 3: Test the Table
 
+Just to be sure all changes have been detected properly, ru a table scan to read the updated alias mapping and the updated table script.
+In the VPinMAME section, you should see the updated alias mapping:
+
+![image](https://github.com/syd711/vpin-studio/assets/1169826/5dd2ee74-dab8-4e0a-ace2-5607030e34b0)
+
+
 Reload the table overview and run the table: Start the table in VisualPinballX and check if the ROM initializes correctly using the alias.
 Check also if the optional PUPPack is still resolved correctly.
