@@ -39,3 +39,6 @@ In the VPinMAME section, you should see the updated alias mapping:
 
 Reload the table overview and run the table: Start the table in VisualPinballX and check if the ROM initializes correctly using the alias.
 Check also if the optional PUPPack is still resolved correctly.
+
+![image](https://github.com/syd711/vpin-studio/assets/1169826/f30eefbd-994a-4b0f-bb8d-f4999d909659)
+
