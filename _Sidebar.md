@@ -10,7 +10,7 @@
 
 ## [Troubleshooting](https://github.com/syd711/vpin-studio/wiki/Troubleshooting)
 
-## [Guides](https://github.com/syd711/vpin-studio/wiki/Guidess)
+## [Guides](https://github.com/syd711/vpin-studio/wiki/Guides)
 
 ## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
 
