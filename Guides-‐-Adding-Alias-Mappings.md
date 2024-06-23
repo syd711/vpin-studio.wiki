@@ -16,7 +16,7 @@ VPinMAME uses an alias file to map ROMs to aliases. This file is named __VPMAlia
 
 ![image](https://github.com/syd711/vpin-studio/assets/1169826/77e557a0-68fb-4160-abfc-eee45a6794e5)
 
-Add the alias: You need to add a line to create an alias for your ROM. The format is __<ALOAS>,<ROM>__ where alias is the name you want to use, and ROM is the actual ROM file name.
+Add the alias: You need to add a line to create an alias for your ROM. The format is __ALIAS,ROM__ where alias is the name you want to use, and ROM is the actual ROM file name.
 
 For example, if your ROM file is named __acd_170hc__ and you want to create an alias __acd_170hcPUP__, you would add the following line:
 
