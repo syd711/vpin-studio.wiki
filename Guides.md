@@ -27,7 +27,7 @@ For example, if your ROM file is named __acd_170hc__ and you want to create an a
 
 __acd_170hcPUP,acd_170hcPUP__
 
-Save the changes and cloes the editor.
+Save the changes and close the editor.
 
 ## Step 3: Test the Table
 
