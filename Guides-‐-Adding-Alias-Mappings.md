@@ -11,8 +11,8 @@ In this example, we set the alias for the AC/DC table to __acd_170hcPUP__.
 ![image](https://github.com/syd711/vpin-studio/assets/1169826/f9a96c06-b4ca-4af6-98ce-e25f440bdb31)
 
 
-## Step 2: Create or Edit the Alias File
-VPinMAME uses an alias file to map ROMs to aliases. This file is usually named VPMAlias.txt. Edit the file via the editor in the VPinMAME section:
+## Step 2: Edit the Alias File
+VPinMAME uses an alias file to map ROMs to aliases. This file is named __VPMAlias.txt__. Edit the file via the editor in the VPinMAME section:
 
 ![image](https://github.com/syd711/vpin-studio/assets/1169826/77e557a0-68fb-4160-abfc-eee45a6794e5)
 
