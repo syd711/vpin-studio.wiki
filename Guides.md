@@ -2,70 +2,34 @@ This section contains several guides helping you with common problems and tasks.
 
 ## Adding Alias Mappings
 
-TODO chatgpt generated, needs rework
 
 Configuring a VPinMAME alias for a VPX (Visual Pinball X) table involves a few steps to ensure that the alias is recognized and works correctly. Here's a step-by-step guide to help you set this up:
 
-## Step 1: Identify the ROM
-First, identify the ROM file associated with the VPX table. This ROM file is typically named something like game.rom and is used by VPinMAME to emulate the game's hardware.
+## Step 1: Identify and change the ROM
+First, identify the ROM file associated with the VPX table. This ROM file is typically named something like "cGameName" in the VPX script and is used by VPinMAME to emulate the game's hardware.
+Use the script editor and replace the "cGameName" value with the desired alias.
+
+![image](https://github.com/syd711/vpin-studio/assets/1169826/37c42547-780b-4246-9a74-c709088bc2a7)
+
+In this example, we set the alias for the AC/DC table to __acd_170hcPUP__.
+
+![image](https://github.com/syd711/vpin-studio/assets/1169826/f9a96c06-b4ca-4af6-98ce-e25f440bdb31)
+
 
 ## Step 2: Create or Edit the Alias File
-VPinMAME uses an alias file to map ROMs to aliases. This file is usually named vpinmame.ini or similar. Here's how to create or edit it:
+VPinMAME uses an alias file to map ROMs to aliases. This file is usually named VPMAlias.txt. Edit the file via the editor in the VPinMAME section:
 
-Locate the vpinmame.ini file: This file is usually located in the VPinMAME directory, which is typically something like C:\Visual Pinball\VPinMAME.
+![image](https://github.com/syd711/vpin-studio/assets/1169826/77e557a0-68fb-4160-abfc-eee45a6794e5)
 
-Open the vpinmame.ini file: Use a text editor like Notepad to open the file.
+Add the alias: You need to add a line to create an alias for your ROM. The format is __<ALOAS>,<ROM>__ where alias is the name you want to use, and ROM is the actual ROM file name.
 
-Add the alias: You need to add a line in the [Alias] section to create an alias for your ROM. The format is alias=ROM, where alias is the name you want to use, and ROM is the actual ROM file name.
+For example, if your ROM file is named __acd_170hc__ and you want to create an alias __acd_170hcPUP__, you would add the following line:
 
-For example, if your ROM file is named game.rom and you want to create an alias myalias, you would add the following line:
+__acd_170hcPUP,acd_170hcPUP__
 
-ini
-Copy code
-[Alias]
-myalias=game
-If the [Alias] section does not exist, you can create it by adding [Alias] at the end of the file and then adding your alias underneath it.
+Save the changes and cloes the editor.
 
-## Step 3: Configure the VPX Table
-Now, you need to configure your VPX table to use the alias you created:
+## Step 3: Test the Table
 
-Open Visual Pinball X (VPX).
-
-Load your table: Open the table you want to configure.
-
-Open Table Script: Go to Script from the Table menu or press F11 to open the table's script.
-
-Find the ROM initialization line: Look for a line in the script where the ROM is initialized, typically using a line like this:
-
-vbscript
-Copy code
-GameName = "originalromname"
-Replace with alias: Replace originalromname with your alias. Using our previous example, it would look like this:
-
-vbscript
-Copy code
-GameName = "myalias"
-Save the table: Save the script and then save the table.
-
-## Step 4: Test the Table
-Run the table: Start the table in Visual Pinball X and check if the ROM initializes correctly using the alias.
-
-Check for errors: If there are any errors, ensure that the alias is correctly configured in the vpinmame.ini file and that the table script is correctly referencing the alias.
-
-## Example
-Here’s a complete example assuming:
-
-The ROM file is spidermn.rom
-You want to create an alias spiderman
-Step 2: Edit vpinmame.ini
-
-ini
-Copy code
-[Alias]
-spiderman=spidermn
-Step 3: Edit VPX Table Script
-
-vbscript
-Copy code
-GameName = "spiderman"
-By following these steps, you should be able to configure a VPinMAME alias for a VPX table successfully. This alias allows you to manage ROMs and table configurations more flexibly, especially when dealing with multiple versions or custom setups.
+Reload the table overview and run the table: Start the table in VisualPinballX and check if the ROM initializes correctly using the alias.
+Check also if the optional PUPPack is still resolved correctly.
