@@ -1,0 +1,1 @@
+[https://github.com/syd711/vpin-studio/wiki/Guides-%E2%80%90-Adding-Alias-Mappings] Adding Alias Mappings
