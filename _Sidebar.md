@@ -10,6 +10,8 @@
 
 ## [Troubleshooting](https://github.com/syd711/vpin-studio/wiki/Troubleshooting)
 
+## [Guides](https://github.com/syd711/vpin-studio/wiki/Guidess)
+
 ## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
 
 * [Remote Connections](https://github.com/syd711/vpin-studio/wiki/Connection-Manager#remote-connections)
