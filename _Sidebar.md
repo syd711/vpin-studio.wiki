@@ -12,6 +12,8 @@
 
 ## [Guides](https://github.com/syd711/vpin-studio/wiki/Guides)
 
+* [Adding Alias Mappings](https://github.com/syd711/vpin-studio/wiki/Guides-%E2%80%90-Adding-Alias-Mappings)
+
 ## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
 
 * [Remote Connections](https://github.com/syd711/vpin-studio/wiki/Connection-Manager#remote-connections)
