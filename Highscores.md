@@ -2,7 +2,7 @@ Dealing with highscores is one of the core features of the VPin Studio.
 If you want to learn more about Visual Pinball Tables and highscores take a look on this video: https://www.youtube.com/watch?v=Nv5CwiXmnEQ&t=9s&ab_channel=VPinStudio
 
 This section describes when and how new highscores are detected and processed.
-Let's start with with an overview what highscore types are available for VPin tables:
+Let's start with an overview what highscore types are available for VPin tables:
 
 ## Highscore Types
 
@@ -21,7 +21,7 @@ Please correct it manually if the name isn't resolved properly.
 **For PinUP Popper >=1.5 users: You can save the name of the text file in the PinUP Popper table field "Alt. ROM Name".
 This way the name keeps being persisted, even if the table is scanned again, since this is the fallback used when the text file is looked up.**
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/em-name.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/em-name.png?raw=true" width="600" />
 
 _EM Highscore Filename_
 
@@ -61,7 +61,7 @@ This highscore history is used to create highscore graphs to see the progress of
 Usually only a few people or maybe only you are playing on your cabinet. If you don't want to see any highscores from the existing ROM default highscores, create a local player in the player section and make sure that the highscore filtering is enabled in the settings.
 This way, you only see your the scores of your users on Discord notifications and the dashboard.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/highscore-filter.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/highscore-filter.png?raw=true" width="600" />
 
 ## Highscore Reset and Backup
 
