@@ -54,7 +54,7 @@ Once the bot/the bot token has been setup properly, the bot will come online on 
 to when your VPin has been started. You can now send bot commands by sending **slash commands** as a private message to the bot.
 Start with with the **/commands** command to get an overview of supported commands.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/commands.png" width="900" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/commands.png?raw=true" width="900" />
 
 _Discord Bot Commands_
 
@@ -72,7 +72,7 @@ Additionally, you can also disable bot commands completely:
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/commands-disabled.png?raw=true" width="900" />
 
-## Notifications
+## Discord Notifications
 
 Not only is the Discord bot used to receive commands and give details about tables and players. It also emits notifications for [competitions](https://github.com/syd711/vpin-studio/wiki/Competitions) and newly created highscores.
 
@@ -80,7 +80,7 @@ Not only is the Discord bot used to receive commands and give details about tabl
 
 The default channel for new notifications can be configured in the preferences **Bot Settings**:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/default-channel.png" width="900" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/default-channel.png?raw=true" width="900" />
 
 _Default Channel Selection_
 

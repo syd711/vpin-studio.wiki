@@ -1,24 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="b07e945d-0a03-4372-bf4f-9fbb9e81c88a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/jpa-buddy.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vpin-studio.wiki.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/dashboard1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/discord-sample.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/highscore-cards.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/images/webhook-competition-start.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/players-discord.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/region-settings.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tables-validation.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tables1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/vpin-dashboard.png" afterDir="false" />
+    <list default="true" id="b07e945d-0a03-4372-bf4f-9fbb9e81c88a" name="Changes" comment="doc">
+      <change afterPath="$PROJECT_DIR$/Mania-Tournaments.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Mania.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/iScored.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Connection-Manager.md" beforeDir="false" afterPath="$PROJECT_DIR$/Connection-Manager.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dashboard.md" beforeDir="false" afterPath="$PROJECT_DIR$/Dashboard.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Discord-Integration.md" beforeDir="false" afterPath="$PROJECT_DIR$/Discord-Integration.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Highscore-Cards.md" beforeDir="false" afterPath="$PROJECT_DIR$/Highscore-Cards.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Highscores.md" beforeDir="false" afterPath="$PROJECT_DIR$/Highscores.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PinUP-Popper-Preferences.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Players.md" beforeDir="false" afterPath="$PROJECT_DIR$/Players.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/System-Manager.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-Manager.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Table-Manager.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Table-Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Sidebar.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Table-Statistics.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Statistics.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tables.md" beforeDir="false" afterPath="$PROJECT_DIR$/Tables.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Troubleshooting.md" beforeDir="false" afterPath="$PROJECT_DIR$/Troubleshooting.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/VPin-Studio-Preferences.md" beforeDir="false" afterPath="$PROJECT_DIR$/VPin-Studio-Preferences.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dashboard1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/webhook-competition-start.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tables1.png" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,22 +43,29 @@
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
-        <option name="mavenHome" value="C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2020.2.3\plugins\maven\lib\maven3" />
+        <option name="customMavenHome" value="C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2020.2.3\plugins\maven\lib\maven3" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
       </MavenGeneralSettings>
     </option>
   </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
   <component name="ProjectId" id="2MyRCmQ0223C5tZEtbZvPlCwRyb" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "last_opened_file_path": "E:/Development/workspace/vpin-studio.wiki"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/workspace/vpin-studio.wiki&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="E:\Development\workspace\vpin-studio.wiki" />
@@ -67,6 +83,15 @@
       <option name="presentableId" value="Default" />
       <updated>1678737710752</updated>
     </task>
+    <task id="LOCAL-00001" summary="doc">
+      <option name="closed" value="true" />
+      <created>1720936880694</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1720936880694</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -79,5 +104,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="doc" />
+    <option name="LAST_COMMIT_MESSAGE" value="doc" />
   </component>
 </project>

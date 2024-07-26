@@ -1,42 +1,39 @@
+> **The term "frontend" in this section is used for PinUP Popper or PinballX**. Some of the sections mentioned here may not be visible due to your frontend selection.
+
 The table overviews left sidebar sums up the different aspects of the selected table.
-It helps you gain more more insights into the tables configuration and tweak it.
+It helps you gain more insights into the tables configuration and tweak it.
 
-### PinUP Popper Media
+### Table Media
 
-The media view shows the summary of your PinUP Popper media configuration of the selected table.
+The media view shows the summary of your table media configuration of the selected table.
 In combination with the table validators, it quickly reveals if you missed to configure for some tables.
 **Note that the simultaniously playback of different video is quite CPU consuming.** If you are experiencing
 performance issues here, disable the preview for a smoother navigation.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/media-view.png?raw=true" width="600"/>
 
-_PinUP Popper Media_
+_Table Media_
 
 ### Asset Manager
 
-The Popper media section not only allows to preview the assets that are configured for a table, but also to manage them.
-Hover on the various screen or the select the table overview "Table Manager" button to add and remove assets for all PinUP Popper screens.
-The asset manager is based on the PinUP Popper media assets thanks to the developer of PinUP Popper "nailbuster" (https://www.nailbuster.com)
+The **Table Media** section not only allows to preview the assets that are configured for a table, but also to manage them.
+Hover on the various screen or the select the table overview "Table Manager" button to add and remove assets for all frontend screens.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/asset-manager.png?raw=true" width="800"/>
 
 _Table Asset Manager_
 
-If you don't use some screens or audio sections from Popper, you can ignore the validation of those
-in the preferences. Open the settings and go to section _**PinUP Popper Settings -> Screens**_ and disable the 
+If you don't use some screens or audio sections from the frontend, you can ignore the validation of those
+in the preferences. Open the settings and go to section _**Validators -> Screen Validators**_ and disable the 
 section that should be ignored.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/screen-preferences.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/screen-preferences.png?raw=true" width="600"/>
 
-_PinUP Popper Screen Preferences_
-
-If the screens are disabled, the corresponding media validators in the validator preferences section
-are disabled automatically.
-
+_Screen Validator Preferences_
 
 ### Backglass Manager
 
-<img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/tables/backglass-manager.png" width="800"/>
+<img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/tables/backglass-manager.png?raw=true" width="800"/>
 
 _Backglass Manager_
 
@@ -44,16 +41,17 @@ _Backglass Manager_
 ### Script Details
 
 The script details section shows several information about the VPX file and the included meta-data.
-You can also peak into the table script here, but can't change it (yet).
+You can also remote(!) edit the vpx table script, by clicking the "Edit Script" button. 
+Make sure that you have associated the file ending **.vbs** with the editor of your choice.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/metadata-view.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/metadata-view.png?raw=true" width="600"/>
 
 ### DirectB2S
 
 The section gives a preview for the available directb2s file and the metadata that is stored in the file.
 Additionally, you can upload a new one or replace the existing one using the upload dialog.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/directb2s-view.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/directb2s-view.png?raw=true" width="600"/>
 
 
 ### PUP Pack
@@ -62,19 +60,19 @@ The PUP Pack section shows the metadata about the PUP pup if available for the s
 Beside the upload option, the VPin Studio tries to resolve PUP pack options automatically. These are a available 
 for a lot of PUP packs, so it makes the configuration easier.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pup-pack-view.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pup-pack-view.png?raw=true" width="600"/>
 
 ### ALT Sound
 
 The ALT sound section shows metadata information about the installed ALT sound package, if available.
 The ALT sound can be enabled/disabled there, so you don't have to start VPX to change the flag for MAME for this.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-view.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-view.png?raw=true" width="600"/>
 
 Additionally, the VPin Studio comes with a ALT sound CSV editor. You mainly can adjust the "duck" and "gain" values there 
 to adjust the volume of the table's sound effects.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-editor.png" width="800"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-editor.png?raw=true" width="800"/>
 
 ### ALT Color
 
@@ -82,14 +80,21 @@ The ALT Color section shows if the table has a colored DMD and if the files and 
 correctly. The upload option the supports all availabe formats and allows to upload the raw files or zip archives.
 The files are automatically extracted and renamed to the correct folder.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-color-view.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-color-view.png?raw=true" width="600"/>
 
 ### DMD 
 
 A lot of modern tables are shipped with their own DMDs. This section is used to upload corresponding archives
 and shows some metadata about the files.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/dmd-view.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/dmd-view.png?raw=true" width="600"/>
+
+### Table .ini File 
+
+VPX stores table settings into a .ini file, matching the name of the .vpx filename.
+The VPin Studio supports editing these files for existing values.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/ini-view.png?raw=true" width="600"/>
 
 
 ### Point Of View (POV)
@@ -100,7 +105,7 @@ for some of the settings that are supported by POV files.
 
 If no POV file is found for a table, the VPin Studio offers a button to extract the POV file:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-1.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-1.png?raw=true" width="600"/>
 
 _POV File Extraction Button_
 
@@ -108,7 +113,7 @@ Once the extraction has been finished, multiple editors are shown to configure P
 The details of these fields are not part of this wiki. Please consult the usual forums for questions
 regarding POV.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-2.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/pov-view-2.png?raw=true" width="600"/>
 
 _POV Settings Editor_
 
@@ -130,7 +135,7 @@ More information of how to backup and restore tables can be found in the section
 
 More information about highscores can be found in the section [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores).
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/highscores-view.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/highscores-view.png?raw=true" width="600"/>
 
 _Table Highscore Details_
 
@@ -140,7 +145,7 @@ The VPin Mame section allows to change Mame specific configurtation flags for ev
 The attributes are matching with the one when you press F1 during the gameplay in VPX.
 Here, you can enable ROM coloring and sound with the necessity of starting each table.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/vpin-mame-view.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/vpin-mame-view.png?raw=true" width="600"/>
 
 ### Virtual Pinball Spreadsheet
 
@@ -149,20 +154,5 @@ https://virtual-pinball-spreadsheet.web.app/.
 The matching database entry is resolved automatically, but you may have to adjust or search for the correct table and table version yourself.
 You can also filter the resources that are already available for the selected table.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/vps-view.png" width="600"/>
-
-### Default Background
-
-The "Default Background" section shows the background image that is used when a highscore card
-is generated for the table or when a competition image is generated.
-The default image is resolved in this order:
-
-* Check if the table is using a _directb2s_ file. If the file is available, extract the background image from it.
-* If not _directb2s_ file is found, the video or image of Popper's media configuration is taken from screen "Backglass". The VPin Studio Server extracts an image from the video if one is available there.
-* If none of the previous media is found, the PUP pack of the table (if available) is analyzed. If a default video for the backglass can be determined, an image is extracted from this video. (Because this can result in rather unexpected results, this is the last option).
-
-Alternatively, the upload action can be used to set a default image manually.
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/default-background-view.png" width="600"/>
-
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/vps-view.png?raw=true" width="600"/>
 

@@ -8,6 +8,7 @@ The VPin Studio is a toolbox for Visual Pinball tables. It provides various feat
 - table archiving
 - Discord integration
 - highscore card generation
+- competitions
 
 
 ## Download & Installation
@@ -15,10 +16,10 @@ The VPin Studio is a toolbox for Visual Pinball tables. It provides various feat
 Download the latest installer from the [releases section](https://github.com/syd711/vpin-studio/releases). 
 
 In general, the VPin Studio has a client/server architecture,
-supporting the configuration of multiple VPins with one client.
+supporting the administration of multiple VPins with one VPin Studio client.
 That's why every release comes with two different installers:
 - **Full Installer**: This installer must always be installed on the actual VPin and contains the server and the client UI.
-- **Client Installer**: This installer only contains the UI client which let's you connect from any other Windows PC to your VPin.
+- **Client Installer**: This installer only contains the UI client which lets you connect from any other Windows PC to your VPin.
 - **VPin-Studio-Client-Linux-x64.zip**: This archive contains a VPin Studio client runnable on Linux systems.
 - **VPin-Studio-Client-OSX-arm-x64.zip**:  This archive contains a VPin Studio client runnable on OSX (ARM based) systems.
 
@@ -32,119 +33,41 @@ Visit the YouTube channel: https://www.youtube.com/@vpin-studio/videos
 
 ### Automated Updates
 The VPin Studio comes with an automated updates.
-The Studio will indicate that a new update is available by showing a green download button on the header toolbar:
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/update-btn.png?raw=true" width="400" />
-
-_Update Button_
+The Studio will indicate that a new update is available by showing a download button on the header toolbar:
 
 ### Manual Updates
 
-If you cabinet is not connected to the internet and you only want to use the offline features, you can simply perform
-the update manually:
+If for some reason the update process failed, you can easily update the server or client manually:
 
-- Terminate the VPin Studio Server. This can easily done by right-clicking the Windows tray icon of the VPin Studio Server:
+- Terminate the VPin Studio Server. This can easily be done by right-clicking the Windows tray icon of the VPin Studio Server:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/tray.png" width="400" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/tray.png?raw=true" width="400" />
 
 _The VPin Studio Server Tray_
 
-- Download all zip files (*VPin-Studio.zip* and *VPin-Studio-Server.zip*) from the [releases](https://github.com/syd711/vpin-studio/releases) page of this repository.
+- Download the corresponding zip file for the client or server (*VPin-Studio.zip* and *VPin-Studio-Server.zip*) from the [releases](https://github.com/syd711/vpin-studio/releases) page of this repository.
 
-- Unzip the two zip files and restart the server.
+- Unzip the zip file and restart the client or server.
 
 ## Donate 
 
-Creating and maintaing the VPin Studio takes a lot of time and resources. Please consider donating through ko-fi.com to support the development.
+Creating and maintaining the VPin Studio takes a lot of time and resources. Please consider donating through ko-fi.com to support the development.
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O4O1XEB5F)
 
 ## Discord
 
-You have feedback or want to report a bug? Join the VPin Studio Discord server:
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/discord.jpg?raw=true" width="150" />
+
 https://discord.gg/AMPwvAZHvy
+
+You have feedback or want to report a bug? Join the VPin Studio Discord server!
 
 ## Bug Tracking 
 
 Please do not hesitate to report bugs of feature requests on Github.
 https://github.com/syd711/vpin-studio/issues
-
-## Features
-
-The given overview shows the key features and roadmap of the VPin Studio
-
-
-#### Highscores
-  - extraction and versioning of different highscores
-  - highscore card generator (including style editing)
-  - highscore backup, reset and restore
-
-#### Table Management
-  - PinUP Popper table asset management
-  - table validators (PinUP Popper media validation, general config validation, ...)
-  - POV export & editing
-  - table script preview
-  - table volume control
-  - table upload
-  - rom upload
-  - directb2s upload
-  - directb2s metadata extraction
-  - directb2s preview
-  - PUP pack upload and error analysis
-  - PinUP Popper table metadata editor
-  - table backup and restore (including highscores)
-  - ALT sound upload, analysis and alt sound (2) editor
-  - ALT color upload
-  - basic playlist management
-  - Virtual Pinball Spreadsheet integration (https://virtual-pinball-spreadsheet.web.app/)
-  - Virtual Pinball Backup Manager (VPBM) integration
-  - PinVol support
-  - Pinemhi support
-
-#### User Management
-  - build in user management
-  - Discord user management
-
-#### Discord Integration
-  - Discord channel to VPin mapping (1:1 connection) (when a group of people using 1x VPin for "offline" competitions)
-  - Discord channel to VPin**s** mapping (1:n connection) (when different VPin owners want to compete against each other on one Discord server)
-  - Discord user name to highscore mapping
-  - BOT support:
-    - request table highscore
-    - request player archievements
-    - request player rankings
-    - request active competition
-    
-#### Competition Management
- - Offline Competitions (these are used for when multiple people using one VPin)
- - Online Competitions (see Discord integration)
- - Table Subscription (see Discord integration)
-
-#### Dashboard Support
- - VPin dashboard support for UHD, WQHD and HD resolutions
- - "Recent Scores Widget": shows the latest _n_ highscores that have been created with player name info
- - "Active Online Competition Widget": shows the status of the active online competition 
- - "Active Offline Competition Widget": shows the status of the active offline competition 
- - "Player Ranking Widget": shows a leader board of all players
-
-#### Highscore Card Generation
-  - updates highscore cards on table-exit with the latest highscore
-  - editor support for styling highscore cards
-  - directb2s background image support
-
-
-### System Manager
-  - Overview about all required software components and their versions.
-  - Update check and installer for all components.
-
-### Analytics Dashboard
-  - See which tables have been played how long and how often.
-
-#### Miscellaneous
-  - Automatic shutdown support for VPins
-  - PinUP Popper reset support
-  - Integrated dashboard overlay to show your recent scores
-
+You can also get in contact using the Discord server above.
 
 ## Third Party Integrations
 
@@ -171,6 +94,12 @@ Documentation: https://github.com/mmattner/vPinBackupManagerApp/wiki
 Download: http://www.pinemhi.com/
 
 Documentation: http://www.pinemhi.com/
+
+### iScored
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/iscored.png?raw=true" width="150" />
+
+https://www.iscored.info/
 
 
 ### Virtual Pinball Spreadsheet

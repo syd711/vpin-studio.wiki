@@ -3,7 +3,6 @@
 - [Why does my Studio use so much CPU?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#why-does-the-studio-use-so-much-cpu)
 - [I got encoding problems on my highscore cards!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#i-got-encoding-problems-on-my-highscore-cards)
 - [How to change the background image for the maintenance mode?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-to-change-the-background-image-for-the-maintenance-mode)
-- [Why do I have to install my server everytime?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#why-do-i-have-to-install-my-server-everytime)
 - [I have multiple VPX emulators, but Studio uses the wrong one!
 ](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#i-have-multiple-vpx-emulators-but-studio-uses-the-wrong-one)
 - [Updating the Studio does not work!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#updating-the-vpin-studio-does-not-work)
@@ -41,28 +40,12 @@ Additionally, make sure that the Popper screen you are using from Popper does re
 **The highscore cards are re-generated ~6 seconds after table exit and Popper will not refresh the score screen after that! You have to re-select the table after this time for this.**
 
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/score-refresh.png" width="500" />
-
-
-
 ### How to change the background image for the maintenance mode?
 
 The image is located in the resources folder of the VPin Studio Server: "resources/maintenance.jpg"
-
-<img src="https://github.com/syd711/vpin-studio/assets/1169826/45207015-b422-4299-9122-c7a441ddab8f" width="400" />
-
 You can exchange the image with another one as long as the name is the same.
 You can choose a higher or lower resolution too, the image will be scaled accordingly.
 
-
-### Why do I have to install my server everytime?
-
-You don't! Most likely either the startup of the server has not been finished or it has not been started at all.
-The "installation" of the server is nothing else than the generation of a .bat file in the auto-start folder of the user,
-e.g. **C:/Users/<YOUR_USER>/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Startup/**.
-
-Check if this path and the username matches with your system. Execute the .bat file in the folder to see if the server starts.
-In addition to get rid of the "Install" button in the launcher, edit the file `resources/system.properties` and update the actual autostart folder there.
 
 ### I have multiple VPX emulators, but Studio uses the wrong one!
 
@@ -88,7 +71,7 @@ Additionally, you can create backups from the database in the **Server Settings*
 
 
 ### The Server is causing high CPU usage by Windows Defender
-If you notice a high CPU usage on the cabinet start, I may be caused the the vpin-studio-server.exe scanned by the Windows Defender.
+If you notice a high CPU usage on the cabinet start, I may be caused the **vpin-studio-server.exe** scanned by the Windows Defender.
 **This may also block updates!!!**
 You can exclude the file or installation folder by following these instructions:
 

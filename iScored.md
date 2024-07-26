@@ -1,0 +1,55 @@
+The iScored integration of the VPin Studio allows you to automatically submit highscores to the game room of your 
+or your friends' iScored account.
+
+## iScored Table Lineup
+
+In oder to use iScored, the administrator of a competition first has to set up the line up of tables
+inside the iScored administration view:
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/iscored/lineup.png?raw=true" width="800" />
+
+The configuration of the lineup itself is pretty easy and well documented in iscored.info.
+The important part here are the **tags**. 
+
+**An iScored table is linked with your cabinet VPX table though the Virtual Pinball Spreadsheet mapping.**
+
+To configure this mapping, you have to copy the VPS link of a table into the **tags** field of the iScored table.
+You find the copy button for this URL in various parts of the VPin Studio.
+
+> Do not copy the original VPS URL from the browser. Only the VPin-Studio URLs do contain the table **version** information.
+
+**Table Asset Manager**
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/iscored/vps-copy.png?raw=true" width="600" />
+
+**VPS Section**
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/iscored/vps-copy-section.png?raw=true" width="600" />
+
+**VPS Table Overview Details**
+
+In case you have the table not installed yet, you can also copy the link from the VPS table overview:
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/iscored/vps-copy-overview.png?raw=true" width="800" />
+
+## iScored Options
+
+In order to allow the score submissions, make sure that the game room is public and public score entries are allowed.
+Also remember the public URL of the game room.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/iscored/iscored-prefs.png?raw=true" width="800" />
+
+
+## VPin Studio Setup
+
+You can now use the public game room URL for **iScored subscriptions** and **tournaments**.
+Open the dialog to create a competition and paste the iScored game room URL into the game room URL field.
+The tables will be loaded and you can join or start a new subscription of tournament.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/iscored/subscription-dialog.png?raw=true" width="800" />
+
+
+## Disabling Tables
+
+If you want temporarily disable the score submission to iScord for a specific table, you can add the tag ***vps:disabled**
+to the list of tags in the lineup section of iScored. The VPin Studio will ignore score submissions when this flag is set.

@@ -1,31 +1,72 @@
-The dashboard gives you a brief summary about the "status" of your VPin.
+The VPin-Studio comes with an overlay app that can be bound to a key and invoked
+anytime the frontend is running.
+
+The overlay app or dashboard gives you a brief summary about the "status" of your VPin.
 It includes the active competitions, player ranking and and latest scores, depending on the layout selected in the preferences.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/vpin-dashboard.png?raw=true" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/vpin-dashboard.png?raw=true" width="700" />
 
 _The VPin Studio Dashboard_
+
+## Overlay App
+
+The dashboard can not only be bound to a key, but also be started as a separate game out of the frontend.
+For PinUP Popper, you have to perform the following steps for this.
+
+1. Open the Windows explorer and visit the installation folder of the VPin-Studio server.
+2. Right click the **VPin-Studio-App.exe** file and create a symbolic link.
+
+    <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/overlay-app-link.png?raw=true" width="400" />
+
+3. Copy the newly created link file into the game directory that is configured for you **PC Games** emulator. Make sure that the **PC Games** emulator is enabledi in Popper and also check if the symbolic link has the correct file suffix.
+4. Import the symoblic link as game into PinUP Popper
+
+   <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/overlay-import.png?raw=true" width="700" />
+
+5. Open **Games Manager** in PinUP Popper and filter for **PC Games**. **The important configuration you have to set here is settings the field "Custom Launch Param" to "VPin Studio Overlay" !!!**. PinUP Popper uses this parameter so that the app is properly terminated when the ESC key is pressed. 
+
+   <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/overlay-game.png?raw=true" width="700" />
+   
+
+You can now add the game to a playlist (e.g. **Home**) and launch the PinUP menu.
+Configure the app in the media manager by adding proper wheel icon.
+You can download the following icon for this:
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/vpin-studio-ui/src/main/resources/de/mephisto/vpin/ui/logo-500.png?raw=true" width="200" />
+
+When done, your Popper game select should contain an entry like this and you can start and exit the dashboard overlay.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/dashboard-popper-app.png?raw=true" width="800" />
+
+
 
 ## Dashboard Customization
 
 While the dashboard itself cannot be customized, you can select from a list of predefined layouts in the preferences.
 Depending on the features you are using, different widgets are shown for each layout.
 
-## Latest Highscore Widget
+## Dashboard Widgets
+
+### External Page
+
+Embedding external pages into the dashboard is usedfull when you use a software like iScored.
+You can embed your iScored scoreboard then and show it together with the dashbaord.
+
+### Latest Highscore Widget
 
 The latest highscores widget shows the recently created highscore, sorted by date.
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/latest-scores-widget.png]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/latest-scores-widget.png?raw=true" width="700" />
 
 _Latest Highscore Widget_
 
 
-
-## Player Ranking Widget
+### Player Ranking Widget
 
 The player ranking widget calculates the players rank, depending on how namy first, second
 and third places the player has achieved. 
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/player-ranks-widget.png|alt=]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/player-ranks-widget.png?raw=true" width="700" />
 
 _Player Ranking Widget_
 
@@ -34,12 +75,12 @@ Additionally, the amount of competitions won by the player can also be taken int
 
 These points can be customized in the Settings: **_Players Prefernces -> Ranking_**
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/players/player-score-points.png | alt= | width=100]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/players/player-score-points.png?raw=true" width="500" />
 
 _Player Ranking Points_
 
 
-## Offline / Online Competition Widget
+### Offline / Online Competition Widget
 
 The dashboard shows two type of competition widgets: offline competition and Discord (online) competition.
 The widgets shows all mandatory information about an active competition such as the name, start- and end-date and
@@ -47,10 +88,10 @@ the current highscore.
 
 When the widget is used on for the VPin overlay, the widgets shows an additionial row with the first place and some other additional data:
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/offline-competitions-widget-full.png]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/offline-competitions-widget-full.png?raw=true" width="700" />
 _Competition Widget Full View_
 
 When used inside the VPin Studio, a compact view is used (the lower part is not visible):
 
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/offline-competitions-widget.png]]
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/offline-competitions-widget.png?raw=true" width="700" />
 _Competition Widget Compact View_
