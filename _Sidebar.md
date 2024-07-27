@@ -77,10 +77,10 @@
 
 ## [iScored Integration](https://github.com/syd711/vpin-studio/wiki/iScored)
 
-## [VPin Mania](https://github.com/syd711/vpin-studio/wiki/Mania.md)
+## [VPin Mania](https://github.com/syd711/vpin-studio/wiki/Mania)
 
-* [VPin Mania Dashboards](https://github.com/syd711/vpin-studio/wiki/Mania.md)
-* [VPin Mania Tournaments](https://github.com/syd711/vpin-studio/wiki/Mania-Tournaments.md)
+* [VPin Mania Dashboards](https://github.com/syd711/vpin-studio/wiki/Mania)
+* [VPin Mania Tournaments](https://github.com/syd711/vpin-studio/wiki/Mania-Tournaments)
 
 ## [Dashboard / Overlay App](https://github.com/syd711/vpin-studio/wiki/Dashboard)
 
