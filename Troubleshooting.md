@@ -28,13 +28,16 @@ See also: https://forums.gameex.com/forums/topic/26335-scores-files-text-from-pi
 
 ![](./region-settings.png)
 
-**Important**
-If you ran into this issue, you have to delete all highscores that have been recorded for **nvram** based tables.
-In the table overview, sort the tables by the highscore type, select all **nvram** based tables and press the **Delete** button from the toolbar or context menu.
+**Similar to this**
 
 It seems to a common problem that the number separator for the French locale is a whitespace, not "not a real one", because it is some unicode character. I'm trying to handle this as good as possible and have added some fixes here, but the most secure fix for the Studio Server is this one:
 
 Edit the file **VPin-Studio-Server.l4j.ini** that is located in the installation directory of the VPin-Studio Server and set another locale there manually. The example there is set to en/US, but you can also switch to en/GB or de/DE.  Right now this value is relevant for the default date formats and number format (comma vs. dot).
+
+
+**Important**
+If you ran into this issue, you have to delete all highscores that have been recorded for **nvram** based tables.
+In the table overview, sort the tables by the highscore type, select all **nvram** based tables and press the **Delete** button from the toolbar or context menu.
 
 In the **Delete Dialog** select the **Highscores** and confirm the deletion. This will not delete the actual scores from the table, but the previously recorded entries and will make sure, that new highscores are detected properly.
 
