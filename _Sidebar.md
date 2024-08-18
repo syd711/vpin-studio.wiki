@@ -88,7 +88,6 @@
 * [Latest Highscore Widget](https://github.com/syd711/vpin-studio/wiki/Dashboard#latest-highscores-widget)
 * [Player Ranking Widget](https://github.com/syd711/vpin-studio/wiki/Dashboard#player-ranking-widget)
 * [Competition Widgets](https://github.com/syd711/vpin-studio/wiki/Dashboard#offline--online-competition-widget)
-
 * [Build-In Players](https://github.com/syd711/vpin-studio/wiki/Players#build-in-users)
 * [Discord Players](https://github.com/syd711/vpin-studio/wiki/Players#discord-users)
 * [Player Highscores](https://github.com/syd711/vpin-studio/wiki/Players#player-highscores)
