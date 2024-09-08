@@ -16,11 +16,11 @@ the frontend (Popper/PinballX) that is configured for it.
 | ------------------ | ----------------| --------------------------------|
 | source      | *studio*/*frontend* | By default, both datasources are used. The Studio data contains additional metadata about the table, which the **frontend** source represents the data stored in the frontend database for tables. |
 | ignoreList    |  |  Optional comma separated list of fields that should not be exported. You can trigger a bulk export to get the list of all available fields. |
-| delimiter |  |    The delimiter used for the CSV export, defaults to ';' |
-| quote |  |    The character used to quote for the CSV export, defaults to '"' |
-| escape |  |    The character used to escape characters for the CSV export, defaults to '\\' |
-| emulatorId |   | If applied, only games for the given emulator will be exported | 
-| gameId |   | If applied, only the game with the given id will be exported |
+| delimiter |  |    The delimiter used for the CSV export, defaults to ';'. |
+| quote |  |    The character used to quote for the CSV export, defaults to '"'. |
+| escape |  |    The character used to escape characters for the CSV export, defaults to '\\'. |
+| emulatorId |   | If applied, only games for the given emulator will be exported. | 
+| gameId |   | If applied, only the game with the given id will be exported. |
 
 
 
@@ -47,11 +47,11 @@ Exports available highscore data.
 
 | Parameter          | Value           | Description                     |
 | ------------------ | ----------------| --------------------------------|
-| delimiter |  |    The delimiter used for the CSV export, defaults to ';' |
-| quote |  |    The character used to quote for the CSV export, defaults to '"' |
-| escape |  |    The character used to escape characters for the CSV export, defaults to '\\' |
-| emulatorId |   | If applied, only games for the given emulator will be exported | 
-| gameId |   | If applied, only the game with the given id will be exported |
+| delimiter |  |    The delimiter used for the CSV export, defaults to ';'. |
+| quote |  |    The character used to quote for the CSV export, defaults to '"'. |
+| escape |  |    The character used to escape characters for the CSV export, defaults to '\\'. |
+| emulatorId |   | If applied, only games for the given emulator will be exported. | 
+| gameId |   | If applied, only the game with the given id will be exported. |
 
 ### Examples
 - Download all highscore data for emulator with id '1': http://localhost:8089/api/v1/export/highscores?emulatorId=1
@@ -72,10 +72,10 @@ Exports backglass data.
 
 | Parameter          | Value           | Description                     |
 | ------------------ | ----------------| --------------------------------|
-| delimiter |  |    The delimiter used for the CSV export, defaults to ';' |
-| quote |  |    The character used to quote for the CSV export, defaults to '"' |
-| escape |  |    The character used to escape characters for the CSV export, defaults to '\\' |
-| emulatorId |   | If applied, only games for the given emulator will be exported | 
-| gameId |   | If applied, only the game with the given id will be exported |
+| delimiter |  |    The delimiter used for the CSV export, defaults to ';.' |
+| quote |  |    The character used to quote for the CSV export, defaults to '"'. |
+| escape |  |    The character used to escape characters for the CSV export, defaults to '\\'. |
+| emulatorId |   | If applied, only games for the given emulator will be exported. | 
+| gameId |   | If applied, only the game with the given id will be exported. |
 
 ### Examples
