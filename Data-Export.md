@@ -6,8 +6,8 @@ The data export is used to download all table data collected by the VPin Studio 
 the frontend (Popper/PinballX) that is configured for it.
 
 ### Endpoints: 
-#### - http://localhost:8089/api/v1/export/plain (text output) 
-#### - http://localhost:8089/api/v1/export (file download)
+#### - http://localhost:8089/api/v1/export/data/plain (text output) 
+#### - http://localhost:8089/api/v1/export/data (file download)
 
 
 
@@ -26,8 +26,8 @@ the frontend (Popper/PinballX) that is configured for it.
 
 ### Examples
 
-- Download all data for emulator with id '4': http://localhost:8089/api/v1/export?emulatorId=4
-- Download all data for game with id '3' and '4': http://localhost:8089/api/v1/export?gameId=3,4
-- Download frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export?source=frontend&gameId=3,17
-- Show frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export/plain?source=frontend&gameId=3,17
-- Show frontend data for game with id '3' and '17' with delimiter '*': http://localhost:8089/api/v1/export/plain?source=frontend&gameId=3,17&delimiter=*
+- Download all data for emulator with id '4': http://localhost:8089/api/v1/export/data?emulatorId=4
+- Download all data for game with id '3' and '4': http://localhost:8089/api/v1/export/data?gameId=3,4
+- Download frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export/data?source=frontend&gameId=3,17
+- Show frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export/data/plain?source=frontend&gameId=3,17
+- Show frontend data for game with id '3' and '17' with delimiter '*': http://localhost:8089/api/v1/export/data/plain?source=frontend&gameId=3,17&delimiter=*
