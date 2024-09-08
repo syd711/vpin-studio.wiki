@@ -2,14 +2,32 @@ The Studio server provides a headless (without UI) endpoint to export the variou
 
 ## Data Export
 
-### Endpoint: http://localhost:8089/api/v1/export/plain
+The data export is used to download all table data collected by the VPin Studio and 
+the frontend (Popper/PinballX) that is configured for it.
 
-| Parameter | Value | Description  |
-| ------------- | -------------| -----|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+### Endpoints: 
+#### - http://localhost:8089/api/v1/export/plain (text output) 
+#### - http://localhost:8089/api/v1/export (file download)
+
+
+
+
+| Parameter          | Value           | Description                     |
+| ------------------ | ----------------| --------------------------------|
+| source      | *studio*/*frontend* | By default, both datasources are used. The Studio data contains additional metadata about the table, which the **frontend** source represents the data stored in the frontend database for tables. |
+| ignoreList    |  |  Optional comma separated list of fields that should not be exported. You can trigger a bulk export to get the list of all available fields. |
+| delimiter |  |    The delimiter used for the CSV export, defaults to ';' |
+| quote |  |    The character used to quote for the CSV export, defaults to '"' |
+| escape |  |    The character used to escape characters for the CSV export, defaults to '\\' |
+| emulatorId |   | If applied, only games for the given emulator will be exported | 
+| gameId |   | If applied, only the game with the given id will be exported |
+
 
 
 ### Examples
 
+- Download all data for emulator with id '4': http://localhost:8089/api/v1/export?emulatorId=4
+- Download all data for game with id '3' and '4': http://localhost:8089/api/v1/export?gameId=3,4
+- Download frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export?source=frontend&gameId=3,17
+- Show frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export/plain?source=frontend&gameId=3,17
+- Show frontend data for game with id '3' and '17' with delimiter '*': http://localhost:8089/api/v1/export/plain?source=frontend&gameId=3,17&delimiter=*
