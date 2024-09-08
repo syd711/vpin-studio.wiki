@@ -1,6 +1,6 @@
 The Studio server provides a headless (without UI) endpoint to export the various data that has been stored.
 
-## Data Export
+## Tables Export
 
 The data export is used to download all table data collected by the VPin Studio and 
 the frontend (Popper/PinballX) that is configured for it.
@@ -31,3 +31,23 @@ the frontend (Popper/PinballX) that is configured for it.
 - Download frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export/tables?source=frontend&gameId=3,17
 - Show frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17
 - Show frontend data for game with id '3' and '17' with delimiter '\*': http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17&delimiter=*
+
+
+## Highscores Export
+
+Exports available highscore data.
+
+### Endpoints: 
+#### - http://localhost:8089/api/v1/export/highscores/plain (text output) 
+#### - http://localhost:8089/api/v1/export/highscores(file download)
+
+
+
+
+| Parameter          | Value           | Description                     |
+| ------------------ | ----------------| --------------------------------|
+| source      | *studio*/*frontend* | By default, both datasources are used. The Studio data contains additional metadata about the table, which the 
+
+
+
+### Examples
