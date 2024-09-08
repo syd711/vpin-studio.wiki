@@ -30,7 +30,7 @@ the frontend (Popper/PinballX) that is configured for it.
 - Download all data for game with id '3' and '4': http://localhost:8089/api/v1/export/tables?gameId=3,4
 - Download frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export/tables?source=frontend&gameId=3,17
 - Show frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17
-- Show frontend data for game with id '3' and '17' with delimiter '\*': http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17&delimiter=*
+- Show frontend data for game with id '3' and '17' with delimiter '\*': http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17&delimiter=,
 
 
 ***
@@ -57,7 +57,7 @@ Exports available highscore data.
 - Download all highscore data for emulator with id '1': http://localhost:8089/api/v1/export/highscores?emulatorId=1
 - Download all highscore data for game with id '3' and '4': http://localhost:8089/api/v1/export/highscores?gameId=3,4
 - Show highscore data for game with id '3' and '17': http://localhost:8089/api/v1/export/highscores/plain?gameId=3,17
-- Show highscore data for game with id '3' and '17' with delimiter '\*': http://localhost:8089/api/v1/export/highscores/plain?gameId=3,17&delimiter=*
+- Show highscore data for game with id '3' and '17' with delimiter '\*': http://localhost:8089/api/v1/export/highscores/plain?gameId=3,17&delimiter=,
 
 ***
 
