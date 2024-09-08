@@ -7,7 +7,7 @@ the frontend (Popper/PinballX) that is configured for it.
 
 ### Endpoints: 
 - http://localhost:8089/api/v1/export/tables/plain (text output) 
-- http://localhost:8089/api/v1/export/tables(file download)
+- http://localhost:8089/api/v1/export/tables (file download)
 
 
 
@@ -43,7 +43,7 @@ Exports available highscore data.
 
 ### Endpoints: 
 - http://localhost:8089/api/v1/export/highscores/plain (text output) 
-- http://localhost:8089/api/v1/export/highscores(file download)
+- http://localhost:8089/api/v1/export/highscores (file download)
 
 | Parameter          | Value           | Description                     |
 | ------------------ | ----------------| --------------------------------|
@@ -68,7 +68,7 @@ Exports backglass data.
 
 ### Endpoints: 
 - http://localhost:8089/api/v1/export/backglasses/plain (text output) 
-- http://localhost:8089/api/v1/export/backglasses(file download)
+- http://localhost:8089/api/v1/export/backglasses (file download)
 
 | Parameter          | Value           | Description                     |
 | ------------------ | ----------------| --------------------------------|
