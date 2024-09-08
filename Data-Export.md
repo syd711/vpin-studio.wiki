@@ -33,6 +33,8 @@ the frontend (Popper/PinballX) that is configured for it.
 - Show frontend data for game with id '3' and '17' with delimiter '\*': http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17&delimiter=*
 
 
+
+
 ## Highscores Export
 
 Exports available highscore data.
@@ -41,13 +43,25 @@ Exports available highscore data.
 #### - http://localhost:8089/api/v1/export/highscores/plain (text output) 
 #### - http://localhost:8089/api/v1/export/highscores(file download)
 
-
-
-
 | Parameter          | Value           | Description                     |
 | ------------------ | ----------------| --------------------------------|
 | source      | *studio*/*frontend* | By default, both datasources are used. The Studio data contains additional metadata about the table, which the 
 
+### Examples
 
+
+
+
+## Backglass Export
+
+Exports backglass data.
+
+### Endpoints: 
+#### - http://localhost:8089/api/v1/export/backglasses/plain (text output) 
+#### - http://localhost:8089/api/v1/export/backglasses(file download)
+
+| Parameter          | Value           | Description                     |
+| ------------------ | ----------------| --------------------------------|
+| source      | *studio*/*frontend* | By default, both datasources are used. The Studio data contains additional metadata about the table, which the 
 
 ### Examples
