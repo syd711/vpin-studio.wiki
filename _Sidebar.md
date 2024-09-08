@@ -112,7 +112,7 @@
   * [Repositories](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#repositories)
 * [3rd Party Preferences](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences)
 
-* [Data Export](https://github.com/syd711/vpin-studio/wiki/Data-Export)
-  * [Tables Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#tables-export)
-  * [Highscores Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#highscores-export)
-  * [Backglasses Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#backglass-export)
+## [Data Export](https://github.com/syd711/vpin-studio/wiki/Data-Export)
+* [Tables Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#tables-export)
+* [Highscores Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#highscores-export)
+* [Backglasses Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#backglass-export)
