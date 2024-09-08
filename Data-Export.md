@@ -45,7 +45,11 @@ Exports available highscore data.
 
 | Parameter          | Value           | Description                     |
 | ------------------ | ----------------| --------------------------------|
-| source      | *studio*/*frontend* | By default, both datasources are used. The Studio data contains additional metadata about the table, which the 
+| delimiter |  |    The delimiter used for the CSV export, defaults to ';' |
+| quote |  |    The character used to quote for the CSV export, defaults to '"' |
+| escape |  |    The character used to escape characters for the CSV export, defaults to '\\' |
+| emulatorId |   | If applied, only games for the given emulator will be exported | 
+| gameId |   | If applied, only the game with the given id will be exported |
 
 ### Examples
 
@@ -62,6 +66,10 @@ Exports backglass data.
 
 | Parameter          | Value           | Description                     |
 | ------------------ | ----------------| --------------------------------|
-| source      | *studio*/*frontend* | By default, both datasources are used. The Studio data contains additional metadata about the table, which the 
+| delimiter |  |    The delimiter used for the CSV export, defaults to ';' |
+| quote |  |    The character used to quote for the CSV export, defaults to '"' |
+| escape |  |    The character used to escape characters for the CSV export, defaults to '\\' |
+| emulatorId |   | If applied, only games for the given emulator will be exported | 
+| gameId |   | If applied, only the game with the given id will be exported |
 
 ### Examples
