@@ -83,3 +83,28 @@ Exports backglass data.
 - Download all backglass data for game with id '3' and '4': http://localhost:8089/api/v1/export/backglasses?gameId=3,4
 - Show backglass data for game with id '3' and '17': http://localhost:8089/api/v1/export/backglasses/plain?gameId=3,17
 - Show backglass data for game with id '3' and '17' with delimiter '\*': [http://localhost:8089/api/v1/export/backglasses/plain?gameId=3,17&delimiter=,](http://localhost:8089/api/v1/export/highscores/plain?gameId=3,17&delimiter=,)
+
+***
+
+
+## Media Data Export
+
+Exports the frontend media data of the selected tables.
+
+### Endpoints: 
+- http://localhost:8089/api/v1/export/media/plain (text output) 
+- http://localhost:8089/api/v1/export/media (file download)
+
+| Parameter          | Value           | Description                     |
+| ------------------ | ----------------| --------------------------------|
+| delimiter |  |    The delimiter used for the CSV export, defaults to ';.' |
+| quote |  |    The character used to quote for the CSV export, defaults to '"'. |
+| escape |  |    The character used to escape characters for the CSV export, defaults to '\\'. |
+| emulatorId |   | If applied, only games for the given emulator will be exported. | 
+| gameId |   | If applied, only the game with the given id will be exported. |
+
+### Examples
+- Download all media data for emulator with id '1': http://localhost:8089/api/v1/export/media?emulatorId=1
+- Download all media data for game with id '3' and '4': http://localhost:8089/api/v1/export/media?gameId=3,4
+- Show media data for game with id '3' and '17': http://localhost:8089/api/v1/export/media/plain?gameId=3,17
+- Show media data for game with id '3' and '17' with delimiter '\*': [http://localhost:8089/api/v1/export/media/plain?gameId=3,17&delimiter=,](http://localhost:8089/api/v1/export/highscores/plain?gameId=3,17&delimiter=,)
