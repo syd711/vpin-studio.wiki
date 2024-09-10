@@ -79,3 +79,7 @@ Exports backglass data.
 | gameId |   | If applied, only the game with the given id will be exported. |
 
 ### Examples
+- Download all backglass data for emulator with id '1': http://localhost:8089/api/v1/export/backglasses?emulatorId=1
+- Download all backglass data for game with id '3' and '4': http://localhost:8089/api/v1/export/backglasses?gameId=3,4
+- Show backglass data for game with id '3' and '17': http://localhost:8089/api/v1/export/backglasses/plain?gameId=3,17
+- Show backglass data for game with id '3' and '17' with delimiter '\*': [http://localhost:8089/api/v1/export/backglasses/plain?gameId=3,17&delimiter=,](http://localhost:8089/api/v1/export/highscores/plain?gameId=3,17&delimiter=,)
