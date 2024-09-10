@@ -1,4 +1,5 @@
 The Studio server provides a headless (without UI) endpoint to export the various data that has been stored.
+Please contact me on my Discord (https://discord.gg/AMPwvAZHvy) for change and feature requests.
 
 ## Tables Export
 
