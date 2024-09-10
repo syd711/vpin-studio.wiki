@@ -112,3 +112,13 @@ Open a table and select the table details.
 In the screenshots combo-box, search for an asset that seems to be the playfield.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/vpx-screenshot-2.png" width="650" />
+
+
+## I can't remote connect to my cabinet!
+
+In the installation file, check the file vpin-studio-server.log. Search for a message like:
+10-09 19:04:41.803 INFO  [main]d.m.v.s.i.InputEventService - Server Address: DESKTOP-PV49J1G/192.168.178.129
+Check if the IP matches.
+
+Also, disable the firewall on you cabinet in case this one blocks the incoming requests.
+**The server runs on port 8089, this one must be open.**
