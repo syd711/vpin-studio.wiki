@@ -119,6 +119,7 @@ In the screenshots combo-box, search for an asset that seems to be the playfield
 
 In the installation file, check the file vpin-studio-server.log. Search for a message like:
 > 10-09 19:04:41.803 INFO  [main]d.m.v.s.i.InputEventService - Server Address: DESKTOP-PV49J1G/192.168.178.129
+
 Check if the IP matches.
 
 Also, disable the firewall on you cabinet in case this one blocks the incoming requests.
