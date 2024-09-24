@@ -51,7 +51,7 @@ The tables will be loaded and you can join or start a new subscription of tourna
 
 ## Disabling Tables
 
-If you want temporarily disable the score submission to iScord for a specific table, you can add the tag ***vps:disabled**
+If you want temporarily disable the score submission to iScord for a specific table, you can add the tag **vps:disabled**
 to the list of tags in the lineup section of iScored. The VPin Studio will ignore score submissions when this flag is set.
 
 
