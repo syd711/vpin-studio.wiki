@@ -43,7 +43,7 @@
   * [VPin Mame](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#vpin-mame)  
   * [Virtual Pinball Spreadsheet](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#virtual-pinball-spreadsheet)  
   
-### [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories)
+### [Table Backups](https://github.com/syd711/vpin-studio/wiki/Table-Repositories)
 
 * [Backup Files](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-files)
   * [Manifest Data](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#manifest-data)
