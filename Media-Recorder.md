@@ -5,6 +5,9 @@ The Studio comes with two different recording modes.
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/recorder.png" width="800" />
 
+<img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/recorder-dialog.png" width="500" />
+
 ## In-Game Recorder
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/in-game-setting.png" width="400" />
+
