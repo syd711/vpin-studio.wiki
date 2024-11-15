@@ -46,8 +46,8 @@
 
 ### [Media Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder)
 
-* [Table Recorder] (https://github.com/syd711/vpin-studio/wiki/Media-Recorder#recording-tables)
-* [In-Game Recorder] (https://github.com/syd711/vpin-studio/wiki/Media-Recorder#in-game-recorder)
+* [Table Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder#recording-tables)
+* [In-Game Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder#in-game-recorder)
   
 ### [Table Backups](https://github.com/syd711/vpin-studio/wiki/Table-Repositories)
 
