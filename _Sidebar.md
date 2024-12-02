@@ -13,6 +13,7 @@
 ## [Guides](https://github.com/syd711/vpin-studio/wiki/Guides)
 
 * [Adding Alias Mappings](https://github.com/syd711/vpin-studio/wiki/Guides-%E2%80%90-Adding-Alias-Mappings)
+* [Enable Wake-On-LAN](https://github.com/syd711/vpin-studio/wiki/Wake-On-Lan-Support)
 
 ## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
 
