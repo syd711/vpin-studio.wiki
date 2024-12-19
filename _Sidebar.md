@@ -124,3 +124,5 @@
 * [Tables Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#tables-export)
 * [Highscores Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#highscores-export)
 * [Backglasses Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#backglass-export)
+
+## [Hooks](https://github.com/syd711/vpin-studio/wiki/Hooks)
