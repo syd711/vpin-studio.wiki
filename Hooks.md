@@ -1,5 +1,5 @@
 The VPin Studio allows to execute customs scripts from any client.
-You can add these "hooks" by adding .exe or .bat files into the server installation directory **resources/hooks*.
+You can add these "hooks" by adding .exe or .bat files into the server installation directory **resources/hooks**.
 The list of files is picked up and added to the preferences split button of the Studio client.
 
 
