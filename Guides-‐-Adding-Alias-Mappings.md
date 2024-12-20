@@ -20,7 +20,7 @@ Add the alias: You need to add a line to create an alias for your ROM. The forma
 
 For example, if your ROM file is named __acd_170hc__ and you want to create an alias __acd_170hcPUP__, you would add the following line:
 
-__acd_170hcPUP,acd_170hcPUP__
+__acd_170hc,acd_170hcPUP__
 
 Save the changes and close the editor.
 
