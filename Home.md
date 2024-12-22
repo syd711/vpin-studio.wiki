@@ -25,6 +25,23 @@ That's why every release comes with two different installers:
 
 **The other artifacts are only required for updates.**
 
+
+## Installation macOS
+
+As there is not auto-installer for macOS yet, here are the manual installation steps to follow:
+
+- Download and extract the VPin Studio client for macOS.
+- You need to run the **VPin-Studio-macosx_aarch64.sh script**. There are two ways to do it:
+  - Launch **Terminal** and input `cd pinball/VPin-Studio-Client-macosx_aarch64` (or whatever directory you put it in) 
+  - Then `sh VPin-Studio-macosx_aarch64.sh`
+
+- Launch **Terminal** and execute `cd pinball/VPin-Studio-Client-macosx_aarch64` (or whatever directory you put it in)
+- Then run `chmod +x VPin-Studio-macosx_aarch64.sh` (this will make the script executable)
+
+Now you should be able to double click the `VPin-Studio-macosx_aarch64.sh` script in **Finder** and launch it.
+
+(Thanks to Gorgatron!)
+
 ## Getting Started
 
 Visit the YouTube channel: https://www.youtube.com/@vpin-studio/videos
