@@ -12,6 +12,7 @@
 - [Why do my transparent highscore cards have a black background?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#why-do-my-transparent-highscore-cards-have-a-black-background)
 - [How can I select a screenshot in VPX?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-can-i-select-a-screenshot-in-vpx)
 - [I can't remote connect to my cabinet!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#i-cant-remote-connect-to-my-cabinet)
+- [My controller and keyboard inputs are not detected!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#my-controller-and-keyboard-inputs-are-not-detected)
 
 ### Why does the Studio use so much CPU?
 
