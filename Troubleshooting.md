@@ -127,7 +127,7 @@ Also, disable the firewall on you cabinet in case this one blocks the incoming r
 
 ## My controller and keyboard inputs are not detected!
 
-The server uses it's own library to detect keyboard and controller events.
+The server uses its own library to detect keyboard and controller events.
 For this, an additional .dll file is automatically copied into into the runtime environment of the server.
 Because of permission problems, this action may failed.
 Download the file https://github.com/syd711/vpin-studio/blob/main/resources/jvm/jinput-dx8_64.dll and copy it into
