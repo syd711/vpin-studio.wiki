@@ -162,4 +162,5 @@ at the end of the game exit script.
 ## The Visual Pinball Backup Manager(VPBM) does not find a .net installation
 
 Download and install this version of the .net framework:
+
 https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.16-windows-x64-installer?cid=getdotnetcore
