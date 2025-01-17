@@ -17,7 +17,7 @@ You can also upload your own avatar which will be cropped to the required dimens
 The **VPin Default Player** checkbox is used for tables that log only anonymous highscores.
 For these tables, the name of the default player is used, e.g. for Discord notifications.
 
-## Discord Users
+## Discord Players
 
 The more preferable solution is using a Discord server for your competitions and player mappings.
 The VPin Studio has a detailed documentation how to setup a Discord bot and players.
