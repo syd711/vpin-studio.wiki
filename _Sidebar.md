@@ -46,6 +46,8 @@
   * [VPin Mame](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#vpin-mame)  
   * [Virtual Pinball Spreadsheet](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#virtual-pinball-spreadsheet)  
 
+### [Table Statistics](https://github.com/syd711/vpin-studio/wiki/Table-Statistics)
+
 ### [Media Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder)
 
 * [Table Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder#recording-tables)
@@ -60,9 +62,6 @@
 * [Backup Upload](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-upload)
 * [Backup Restore](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-restore)
 * [HTTP Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#http-repositories-experimental)
-
-
-### [Table Statistics](https://github.com/syd711/vpin-studio/wiki/Table-Statistics)
 
 ## [System Manager](https://github.com/syd711/vpin-studio/wiki/System-Manager)
 * [Overview Tab](https://github.com/syd711/vpin-studio/wiki/System-Manager#overview)
