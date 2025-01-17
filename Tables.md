@@ -114,6 +114,9 @@ the update indicator is shown. You can "fix" the version uploading the matching 
 
 The table script editor allows you to customize the VB script of a VPX table from remote.
 This somes in handy if for some reason the ROM name resolving fails and you want to look up the actual name.
+You can either use the internal editor to edit the script or use the system default.
+**Note that by default, Windows will simply try to execute .vbs files, so you have to manually set the default application that should be used by Window to open .vbs files!**.
+Personally, I prefer **Visual Studio** for VBS file editing, but you can simply choose Notepad++ or any other editor of your choice and operating system.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/script-editor.png?raw=true" width="800" />
 
