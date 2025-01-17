@@ -133,3 +133,11 @@ http://mjrnet.org/pinscape/PinVol.html
 ## VPX Tools
 
 https://github.com/francisdb/vpxtool
+
+## DOFLinx
+
+https://github.com/DOFLinx/DOFLinx
+
+## PUP Pack Screen Tweaker
+
+https://github.com/matiou11/PupPackScreenTweaker
