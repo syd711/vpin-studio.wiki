@@ -1,4 +1,4 @@
-> **The term "frontend" in this section is used for PinUP Popper or PinballX**. 
+> **The term "frontend" in this section is used for PinUP Popper, PinballX for PinballY**. 
 
 
 Dealing with highscores is one of the core features of the VPin Studio.
