@@ -134,3 +134,26 @@ Because of permission problems, this action may failed.
 Download the file https://github.com/syd711/vpin-studio/blob/main/resources/jvm/jinput-dx8_64.dll and copy it into
 the **win32/java/bin** folder of the VPin Studio server. 
 Restart the server and the inputs should work afterwards.
+
+## Why is the Pause Menu not shown?
+
+First, make sure that the pause menu is bound to a key mapping.
+Go to the preferences and configure the key bindings in the controller preferences.
+You need to do this **on the cabinet**, not remote.
+
+<img src="https://raw.githubusercontent.com/syd711/vpin-studio/refs/heads/main/documentation/preferences/controller-bindings.png" alt="" />
+
+Once the keybinding is set, the pause menu should show up when the corresponding button is pressed **during a game**.
+Note that **for the GL version of VPX the menu comes up with a delay**. This is caused by VPX GL which eagerly tries to keep the window focus.
+In order for the pause menu to work, the game start and end events must be send to the VPin Studio Server.
+This is achieved via a customization in the game launch and exit scripts of the frontend.
+The server should adapt these scripts **automatically**. If this has no happened, make sure to add the line
+
+**curl -X POST --data-urlencode "system=" http://localhost:8089/service/frontendLaunch**
+
+at the end of the emulators launch script and 
+
+**curl -X POST --data-urlencode "table=%~1" http://localhost:8089/service/gameExit**
+
+at the end of the game exit script.
+
