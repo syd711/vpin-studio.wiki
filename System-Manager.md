@@ -16,7 +16,11 @@ Github artifacts from the component can be compared to your local installation. 
 
 **It's recommended to simulate updates first! Check if the folders are matching and which files are overwritten.**
 
-> If the installation button is disabled, check the button tooltip. Some updates can only be performend on the cabinet!
+**If the installation button is disabled, check the button tooltip. Some updates can only be performend on the cabinet!**
+
+Below a list of screenshot for the different components are shown.
+Depending on the component, green system buttons are shown that open tools from these components.
+So they are only enabled, when you work on the cabinet, not remote.
 
 ### Visual Pinball
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/vpx.png?raw=true" width="800" />
