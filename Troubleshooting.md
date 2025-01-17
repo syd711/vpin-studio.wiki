@@ -14,7 +14,7 @@
 - [I can't remote connect to my cabinet!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#i-cant-remote-connect-to-my-cabinet)
 - [My controller and keyboard inputs are not detected!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#my-controller-and-keyboard-inputs-are-not-detected)
 - [Why is the Pause Menu not shown?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#why-is-the-pause-menu-not-shown)
-- [](The Visual Pinball Backup Manager(VPBM) does not find a .net installation)
+- [The Visual Pinball Backup Manager (VPBM) does not find a .net installation](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#the-visual-pinball-backup-managervpbm-does-not-find-a-net-installation)
 
 ### Why does the Studio use so much CPU?
 
