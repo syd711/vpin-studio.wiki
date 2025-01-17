@@ -122,10 +122,17 @@
   * [Overlay and Pause Menu](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#overlay--pause-menu-settings)
   * [Repositories](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#repositories)
 * [3rd Party Preferences](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences)
+  * [Backglass Server](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#backglass-server)
+  * [Direct Output Framework](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#direct-output-framework)
+  * [DOFLinx](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#doflinx)
+  * [PinEMHi](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#pinemhi)
+  * [PinVOL](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#pinvol)
+  * [PinMAME](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#vpin-mame)
 
 ## [Data Export](https://github.com/syd711/vpin-studio/wiki/Data-Export)
 * [Tables Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#tables-export)
 * [Highscores Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#highscores-export)
 * [Backglasses Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#backglass-export)
+* [Visual Pinball Backup Manager](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#visual-pinball-backup-manager)
 
 ## [Hooks](https://github.com/syd711/vpin-studio/wiki/Hooks)
