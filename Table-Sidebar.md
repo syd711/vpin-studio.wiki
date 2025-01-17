@@ -1,4 +1,4 @@
-> **The term "frontend" in this section is used for PinUP Popper or PinballX**. Some of the sections mentioned here may not be visible due to your frontend selection.
+> **The term "frontend" in this section is used for PinUP Popper, PinballX and PinballY**. Some of the sections mentioned here may not be visible due to your frontend selection.
 
 The table overviews left sidebar sums up the different aspects of the selected table.
 It helps you gain more insights into the tables configuration and tweak it.
