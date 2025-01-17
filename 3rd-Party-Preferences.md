@@ -6,6 +6,9 @@
 ## Direct Output Framework
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/3rd/dof.png?raw=true" width="600" />
 
+## DOFLinx
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/3rd/doflinx.png?raw=true" width="600" />
+
 ## PinEMHi
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/3rd/pinemhi.png?raw=true" width="600" />
 
