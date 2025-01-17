@@ -91,6 +91,7 @@
 
 * [VPin Mania Dashboards](https://github.com/syd711/vpin-studio/wiki/Mania)
 * [VPin Mania Tournaments](https://github.com/syd711/vpin-studio/wiki/Mania-Tournaments)
+* [Friends Menu](https://github.com/syd711/vpin-studio/wiki/Friends-Menu)
 
 ## [Dashboard / Overlay App](https://github.com/syd711/vpin-studio/wiki/Dashboard)
 
