@@ -145,6 +145,9 @@ The VPin Mame section allows to change Mame specific configurtation flags for ev
 The attributes are matching with the one when you press F1 during the gameplay in VPX.
 Here, you can enable ROM coloring and sound with the necessity of starting each table.
 
+You should also take a look on the 3rd party preferences section in the preferences which contains a VPin MAME section.
+The preferences page there allows you to define the global defaults for the MAME settings of all tables.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/vpin-mame-view.png?raw=true" width="600"/>
 
 ### Virtual Pinball Spreadsheet
