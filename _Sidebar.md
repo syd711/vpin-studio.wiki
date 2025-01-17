@@ -65,6 +65,8 @@
 ### [Table Statistics](https://github.com/syd711/vpin-studio/wiki/Table-Statistics)
 
 ## [System Manager](https://github.com/syd711/vpin-studio/wiki/System-Manager)
+* [Overview Tab](https://github.com/syd711/vpin-studio/wiki/System-Manager#overview)
+* [Component Tabs](https://github.com/syd711/vpin-studio/wiki/System-Manager#component-tabs)
 
 ## [Players](https://github.com/syd711/vpin-studio/wiki/Players)
 * [Build-In Players](https://github.com/syd711/vpin-studio/wiki/Players#build-in-players)
