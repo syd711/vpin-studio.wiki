@@ -67,7 +67,8 @@
 ## [System Manager](https://github.com/syd711/vpin-studio/wiki/System-Manager)
 
 ## [Players](https://github.com/syd711/vpin-studio/wiki/Players)
-* [Build-In Players](https://github.com/syd711/vpin-studio/wiki/Players#build-in-users)
+* [Build-In Players](https://github.com/syd711/vpin-studio/wiki/Players#build-in-players)
+* [Discord Players](https://github.com/syd711/vpin-studio/wiki/Players#discord-players)
 
 ## [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores)
 
