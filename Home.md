@@ -130,14 +130,14 @@ https://virtual-pinball-spreadsheet.web.app/
 
 http://mjrnet.org/pinscape/PinVol.html
 
-## VPX Tools
+### VPX Tools
 
 https://github.com/francisdb/vpxtool
 
-## DOFLinx
+### DOFLinx
 
 https://github.com/DOFLinx/DOFLinx
 
-## PUP Pack Screen Tweaker
+### PUP Pack Screen Tweaker
 
 https://github.com/matiou11/PupPackScreenTweaker
