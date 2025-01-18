@@ -93,6 +93,10 @@
 * [VPin Mania Dashboards](https://github.com/syd711/vpin-studio/wiki/Mania)
 * [VPin Mania Tournaments](https://github.com/syd711/vpin-studio/wiki/Mania-Tournaments)
 * [Friends Menu / Cabinet Linking](https://github.com/syd711/vpin-studio/wiki/Friends-Menu)
+  * [Cabinet Registration](https://github.com/syd711/vpin-studio/wiki/Friends-Menu#cabient-registration)
+  * [How to invite friends](https://github.com/syd711/vpin-studio/wiki/Friends-Menu#how-to-invite-friends)
+
+  
 
 ## [Dashboard / Overlay App](https://github.com/syd711/vpin-studio/wiki/Dashboard)
 
