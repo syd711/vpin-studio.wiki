@@ -8,7 +8,7 @@ To start the VPin Studio Server on a different port, execute the folling steps *
 
 - kill the VPin Studio Server via the tray icon.
 - In the VPin Studio installation folder, open the file **VPin-Studio-Server.l4j.ini**.
-- Add the line **-Dserver.port=80**-
+- Add the line **-Dserver.port=80**.
 - Save the file and double click the **VPin-Studio-Server.exe**. It should start in a console window. The console should stay open and not auto-close itself.
 
 ## Change the Client Port
