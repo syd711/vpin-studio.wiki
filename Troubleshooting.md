@@ -128,6 +128,9 @@ Check if the IP matches.
 Also, disable the firewall on you cabinet in case this one blocks the incoming requests.
 **The server runs on port 8089, this one must be open.**
 
+An additional issue some user experienced is that a Window update may have switched some firewall settings.
+Go into the Windows firewall settings and allow the port on the **private** network. It might be set to the public network only.
+
 ## My controller and keyboard inputs are not detected!
 
 The server uses its own library to detect keyboard and controller events.
