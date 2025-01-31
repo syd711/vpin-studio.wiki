@@ -14,3 +14,8 @@ To start the VPin Studio Server on a different port, execute the folling steps *
 ## Change the Client Port
 
 To change the default port the client is using, define a new environement variable **studio.server.port** which has the value of the new port to use.
+
+## Check the Emulator Start/Exit Scripts
+
+The VPin Studio Server generated **curl** curls into the start and exit scripts of the frontend.
+After the restart of the VPin Studio Server, re-check these script and remove deprecated or duplicated calls manually.
