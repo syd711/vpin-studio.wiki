@@ -15,6 +15,7 @@
 * [Adding Alias Mappings](https://github.com/syd711/vpin-studio/wiki/Guides-%E2%80%90-Adding-Alias-Mappings)
 * [Enable Wake-On-LAN](https://github.com/syd711/vpin-studio/wiki/Wake-On-Lan-Support)
 * [The Controller.stop Function](https://github.com/syd711/vpin-studio/wiki/Highscores-are-not-written---Controller.stop-Function)
+* [Change the Default Port of the VPin Studio Server](https://github.com/syd711/vpin-studio/wiki/Configure-a-different-port)
 
 ## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
 
