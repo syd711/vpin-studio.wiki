@@ -16,6 +16,7 @@
 * [Enable Wake-On-LAN](https://github.com/syd711/vpin-studio/wiki/Wake-On-Lan-Support)
 * [The Controller.stop Function](https://github.com/syd711/vpin-studio/wiki/Highscores-are-not-written---Controller.stop-Function)
 * [Change the Default Port of the VPin Studio Server](https://github.com/syd711/vpin-studio/wiki/Configure-a-different-port)
+* [DMD Positioning on Frontend](https://github.com/syd711/vpin-studio/wiki/DMD-Positioning-on-Frontend-full-DMD-videos)
 
 ## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
 
