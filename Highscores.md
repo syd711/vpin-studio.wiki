@@ -83,9 +83,7 @@ Right now there is no way to support the highscore extraction for these tables.
 
 ## Highscore Updates
 
-The actual highscore resolving takes place when a Game is exited from the frontend, e.g. PinUP Popper.
-The VPin Studio uses emulators "Table Exit" script to invoke a REST call to the VPin Studio Server.
-The call includes the name of the table that has been exited and triggers the highscore extraction
+When a game is exited from the frontend (PinUP Popper, PinballX or PinballY), a [so called REST calls to VPin Studio](#frontend-rest-calls-to-vpin-studio) will execute to update the highscore of the table. The call includes the name of the table that has been exited and triggers the highscore extraction
 with a delay of a few seconds (to avoid concurrent write access to highscore files).
 After the highscore has been extracted, the current score is stored into the database.
 If the player has created a new highscore, the current score is compared with the one in the database
@@ -114,3 +112,14 @@ Of course, no one wants to loose their highscores, that's why the VPin Studio ba
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/backups.png?raw=true" width="600" />
 
 You can find the backed up highscore files in the **resources** folder of your VPin-Studio server installation.
+
+## Frontend REST calls to VPin Studio
+There are three REST calls from the frontends to VPin Studio:
+* When the frontend is started ("frontendLaunch")
+* When a VP/FP game is started ("gameLaunch")
+* When a VP/FP game is exited ("gameExit")
+
+Each frontend has it's own way of calling these:
+* PinUP Popper: The "Startup script", and the "Launch script" and "Close script" for VP/FP emulators
+* PinballX: The "Startup program", and the "Launch Before" and "Launch After" sections for Visual Pinball
+* PinballY: The "Startup command", and the "Run Before (2)" and "Run after (1)" fields for Visual Pinball Systems
