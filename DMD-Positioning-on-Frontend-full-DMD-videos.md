@@ -3,7 +3,7 @@ To position DMD on Full DMD videos of the frontend (Popper, pinballX or pinballY
 ![image](https://github.com/user-attachments/assets/80e10777-0400-480a-b314-594ba9d19e16)
 
 - The B2S DMD image must be hidden in backglass manager.
-PLease note that if your backglass does not contain a B2S DMD, you can skip this point.
+Please note that if your backglass does not contain a B2S DMD, you can skip this point.
 ![image](https://github.com/user-attachments/assets/4e8c3347-b0ad-4e1a-8155-01bddc82d165)
 
 - As the full video is displayed by the frontend, you have to tell the frontend to keep that screen opened when opening VPX.
