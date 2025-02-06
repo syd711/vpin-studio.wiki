@@ -21,7 +21,8 @@ That's why every release comes with two different installers:
 - **Full Installer**: This installer must always be installed on the actual VPin and contains the server and the client UI.
 - **Client Installer**: This installer only contains the UI client which lets you connect from any other Windows PC to your VPin.
 - **VPin-Studio-Client-Linux-x64.zip**: This archive contains a VPin Studio client runnable on Linux systems.
-- **VPin-Studio-Client-OSX-arm-x64.zip**:  This archive contains a VPin Studio client runnable on OSX (ARM based) systems.
+- **VPin-Studio-Client-MacOS-arm64.dmg**:  This archive contains a VPin Studio client runnable on MacOS (ARM based) systems.
+- **VPin-Studio-Client-MacOS-x64.dmg**:  This archive contains a VPin Studio client runnable on MacOS (Intel) systems.
 
 **The other artifacts are only required for updates.**
 
