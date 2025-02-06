@@ -27,20 +27,15 @@ That's why every release comes with two different installers:
 
 
 ## Installation macOS
+VPin Studio now can be downloaded as a .dmg file for Mac. To install the application open the .dmg file and drag the Vpin-Studio application file to your Applications folder.  
+<img width="518" alt="DMG Install" src="https://github.com/user-attachments/assets/0e82351b-f890-47ce-ae27-76a8ed445764" />
 
-As there is not auto-installer for macOS yet, here are the manual installation steps to follow:
+In your Applications folder, double-click on the Vpin-Studio application. You'll be prompted with a warning that Vpin-Studio could not be opened. Click Done.
+<img width="262" alt="Mac Install warning" src="https://github.com/user-attachments/assets/18579c7f-dbf2-41cd-8188-8005a049ca2a" />
 
-- Download and extract the VPin Studio client for macOS.
-- You need to run the **VPin-Studio-macosx_aarch64.sh script**. There are two ways to do it:
-  - Launch **Terminal** and input `cd pinball/VPin-Studio-Client-macosx_aarch64` (or whatever directory you put it in) 
-  - Then `sh VPin-Studio-macosx_aarch64.sh`
+Navigate to Privacy & Security in your System Settings. Your screen may look different from the one below depending on the version of MacOS you are using. You should see an option to "Open Anyway" for the Vpin-Studio application. Click "Open Anyway". If the application doesn't immediately open, go back to the Application folder and re-launch it.
+<img width="695" alt="Open Anyway" src="https://github.com/user-attachments/assets/9a1c298a-6dc5-4b27-bee9-928ea44b7e22" />
 
-- Launch **Terminal** and execute `cd pinball/VPin-Studio-Client-macosx_aarch64` (or whatever directory you put it in)
-- Then run `chmod +x VPin-Studio-macosx_aarch64.sh` (this will make the script executable)
-
-Now you should be able to double click the `VPin-Studio-macosx_aarch64.sh` script in **Finder** and launch it.
-
-(Thanks to Gorgatron!)
 
 ## Getting Started
 
