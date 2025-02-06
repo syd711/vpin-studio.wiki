@@ -33,9 +33,16 @@ VPin Studio now can be downloaded as a .dmg file for Mac. To install the applica
 In your Applications folder, double-click on the Vpin-Studio application. You'll be prompted with a warning that Vpin-Studio could not be opened. Click Done.
 <img width="262" alt="Mac Install warning" src="https://github.com/user-attachments/assets/18579c7f-dbf2-41cd-8188-8005a049ca2a" />
 
-Navigate to Privacy & Security in your System Settings. Your screen may look different from the one below depending on the version of MacOS you are using. You should see an option to "Open Anyway" for the Vpin-Studio application. Click "Open Anyway". If the application doesn't immediately open, go back to the Application folder and re-launch it.
+Navigate to Privacy & Security in your System Settings. Your screen may look different from the one below depending on the version of MacOS you are using. You should see an option to "Open Anyway" for the Vpin-Studio application. Click "Open Anyway". 
 <img width="695" alt="Open Anyway" src="https://github.com/user-attachments/assets/9a1c298a-6dc5-4b27-bee9-928ea44b7e22" />
 
+You'll then be prompted to make sure this is what you want to do. Click "Open Anyway" again. 
+<img width="264" alt="Mac Open Anyway" src="https://github.com/user-attachments/assets/7a03eb99-5e66-443f-b80c-418d600432e2" />
+
+Enter your password.
+<img width="261" alt="Mac Enter Password" src="https://github.com/user-attachments/assets/8d02a4da-22a5-4937-9bbf-a75dd14685f2" />
+
+If the application doesn't immediately open, go back to the Application folder and re-launch it.
 
 ## Getting Started
 
