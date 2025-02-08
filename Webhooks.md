@@ -71,7 +71,7 @@ Note that the highscore webhook is only called for update events.
 
 ## Public API Endpoints
 
-Since only ids are passed to the webhooks, these need "return channel" to retrieve the actual data.
+Since only ids are passed to the webhooks, these need a "return call" to retrieve the actual data.
 The list below shows the endpoints that can be used to retrieve the actual data for the events that have been fired.
 
 
