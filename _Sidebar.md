@@ -141,6 +141,9 @@
 * [Backglasses Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#backglass-export)
 
 ## [Webhooks](https://github.com/syd711/vpin-studio/wiki/Webhooks)
+* [Registration via UI](https://github.com/syd711/vpin-studio/wiki/Webhooks#webhook-registration-ui)
+* [Programmatic Registration](https://github.com/syd711/vpin-studio/wiki/Webhooks#webhook-registration-programmatically)
+* [Public API Endpoints](https://github.com/syd711/vpin-studio/wiki/Webhooks#public-api-endpoints)
 
 ## [Hooks](https://github.com/syd711/vpin-studio/wiki/Hooks)
 
