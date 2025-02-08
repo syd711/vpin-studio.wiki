@@ -73,3 +73,13 @@ Note that the highscore webhook is only called for update events.
 
 Since only ids are passed to the webhooks, these need "return channel" to retrieve the actual data.
 The list below shows the endpoints that can be used to retrieve the actual data for the events that have been fired.
+
+
+| URL                                             | Request Method   | Description                     | Status |
+| ----------------------------------------------- | -----------------| --------------------------------| ------ |
+| http://localhost:8089/api/v1/games              | GET              | Gets the list of all games registered at the frontend.  | TBD: payload too large |
+| http://localhost:8089/api/v1/games/{id   }      | GET              | Gets the game with the given id.| TBD: playload too large |
+| http://localhost:8089/api/v1/players            | GET              | Gets the list of all players. | |
+| http://localhost:8089/api/v1/players/{id}       | GET              | Gets the player with the given id.| |
+| http://localhost:8089/api/v1/games/scores/{id}  | GET              | Gets the latest highscore for the game with the given id.| |
+
