@@ -23,7 +23,11 @@ The list below shows the endpoint webhooks can be registered for.
 ## Webhook Registration (Programmatically)
 
 In addition to the manual setup, webhooks can also be registered via a REST call to the Studio server.
-The example below shows an example of the JSON that needs to be passed to the REST endpoint **http://_Vpin Studio Server Host_:8089/api/v1/webhooks** via a POST call:
+The example below shows an example of the JSON that needs to be passed to the REST endpoint 
+
+**http://_HOST_:8089/api/v1/webhooks** 
+
+via a POST call:
 
 ```
 {
