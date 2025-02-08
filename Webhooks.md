@@ -23,7 +23,7 @@ The list below shows the endpoint webhooks can be registered for.
 ## Webhook Registration (Programmatically)
 
 In addition to the manual setup, webhooks can also be registered via a REST call to the Studio server.
-The example below shows an example of the JSON that needs to be passed to the REST endpoint **http://<Vpin Studio Server Host>:8089/api/v1/webhooks** via a POST call:
+The example below shows an example of the JSON that needs to be passed to the REST endpoint **http://_Vpin Studio Server Host_:8089/api/v1/webhooks** via a POST call:
 
 ```
 {
@@ -69,3 +69,7 @@ The example below shows an example of the JSON that needs to be passed to the RE
 Note that the highscore webhook is only called for update events.
 
 
+## Public API Endpoints
+
+Since only ids are passed to the webhooks, these need "return channel" to retrieve the actual data.
+The list below shows the endpoints that can be used to retrieve the actual data for the events that have been fired.
