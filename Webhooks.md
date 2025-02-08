@@ -21,7 +21,12 @@ The list below shows the endpoint webhooks can be registered for.
 
 ## Webhook Registration (UI)
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/webhooks.png?raw=true" width="600" />
+Webhooks can be registered via the UI by opening the corresponding preferences.
+**Note that the webhook sets passed via REST API are also shown here.**
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/webhooks.png?raw=true" width="700" />
+
+The preference manage different sets of webhooks, including the optional static parameters.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/webhooks-dialog.png?raw=true" width="600" />
 
