@@ -140,4 +140,8 @@
 * [Highscores Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#highscores-export)
 * [Backglasses Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#backglass-export)
 
+## [Webhooks](https://github.com/syd711/vpin-studio/wiki/Webhooks)
+
 ## [Hooks](https://github.com/syd711/vpin-studio/wiki/Hooks)
+
+
