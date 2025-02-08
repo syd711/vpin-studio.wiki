@@ -5,6 +5,7 @@ This page shows which webhook events are available and how you can register them
 ## Webhook Events
 
 The list below shows the endpoint webhooks can be registered for.
+**Note that currently only unauthorized HTTP calls are provided.**
 
 
 | Endpoint           | Event   | Request Method  | Description                     |
