@@ -20,11 +20,15 @@ The list below shows the endpoint webhooks can be registered for.
 
 ## Webhook Registration (UI)
 
-## Webhook Registration (Programatically)
+## Webhook Registration (Programmatically)
+
+In addition to the manual setup, webhooks can also be registered via a REST call to the Studio server.
+The example below shows an example of the JSON that needs to be passed to the REST endpoint **http://<Vpin Studio Server Host>:8089/api/v1/webhooks** via a POST call:
 
 ```
 {
     "name": "my webhooks",
+    "uuid": "1234567890",
     "enabled": true,
     "scores": {
         "endpoint": "http://localhost:8080/webhook/addScore",
@@ -32,7 +36,7 @@ The list below shows the endpoint webhooks can be registered for.
             "roomID": 1, 
             "customKey": "customValue"
         },
-        "subscribe": ["delete", "create"]
+        "subscribe": ["update"]
     },
     "games": {
         "endpoint": "http://localhost:8080/webhook/games",
@@ -51,3 +55,17 @@ The list below shows the endpoint webhooks can be registered for.
     }
 } 
 ```
+
+### Field Details
+
+| Field(s)           | Description                     |
+| ------------------ | --------------------------------|
+| name               | The name of the webhook set, select a meaningful name here since the result is also editable in the UI. |
+| uuid               | The unique id of the webhook. If a set with the given id exists, it will be overwritten. |
+| endpoint           | The webhook URL to be called |
+| parameters         | An optional map of fix parameters. This will be passed to all PUT and POST requests. |
+| subscribe          | The possible event types to register the webhook for: update, delete and create |
+
+Note that the highscore webhook is only called for update events.
+
+
