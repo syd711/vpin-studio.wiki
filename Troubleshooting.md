@@ -149,8 +149,13 @@ You need to do this **on the cabinet**, not remote.
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/refs/heads/main/documentation/preferences/controller-bindings.png" width="600" alt="" />
 
 Once the keybinding is set, the pause menu should show up when the corresponding button is pressed **during a game**.
-Note that **for the GL version of VPX the menu comes up with a delay**. This is caused by VPX GL which eagerly tries to keep the window focus.
-In order for the pause menu to work, the game start and end events must be send to the VPin Studio Server.
+**Do not bind the pause menu to key 'P': VPX is using 'P' for pause too, so this would result in a double 'P' key event and therefore the game won't be paused / the pause menu won't show.
+
+
+**Note that for the GL version of VPX the menu comes up with a delay**. 
+This is caused by VPX GL which eagerly tries to keep the window focus.
+
+**In order for the pause menu to work, the game start and end events must be send to the VPin Studio Server.**
 This is achieved via a customization of the game launch and exit scripts of the frontend.
 The server should adapt these scripts **automatically**. If this has not happened, make sure to add the line
 
