@@ -152,7 +152,7 @@ Once the keybinding is set, the pause menu should show up when the corresponding
 
 **Do not bind the pause menu to key 'P'**: VPX is using 'P' for pause too, so this would result in a double 'P' key event and therefore the game won't be paused / the pause menu won't show.
 
-**The pause menu won't work in combination with VPX's `EnableTrueFullscreen`.** So you have have this line you your emulator start script:
+**The pause menu won't work in combination with VPX's `EnableTrueFullScreen`.** So you have have this line you your emulator start script:
 ```SET FSMODE=EnableTrueFullScreen``` 
 you need to replace with with
 ```SET FSMODE=DisableTrueFullScreen```
