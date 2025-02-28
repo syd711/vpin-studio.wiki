@@ -7,12 +7,9 @@ In order to support features like the **Pause Menu**, the **Event Log** or the *
 
 This section explains how these the frontend communicates these events to the VPin Studio server and how the server is using these.
 
-**_curl_ Commands**
 
+> **_curl_ Commands**:
 In general, all events of the frontend are communicated to the VPin Studio server via **curl** commands. **curl** is a command line tool which executes http calls. Since the VPin Studio server is nothing else than a HTTP server, this tool (which is part of every Windows installation) is used to notify the server about status updates of tables or the frontend.
-
-Let's take a close look on each event:
-
 
 ## Frontend Launch Event
 
