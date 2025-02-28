@@ -23,10 +23,13 @@ The VPin Studio server automatically adds a **curl** call into the **StartUP** s
 
 If the VPin Studio server is launched **after** the frontend, it checks if a corresponding process already exists and notifies the listeners for this event, e.g. shows the dashboard.
 
+## Table Launch/Exit Events
 
-the game start and end events must be send to the VPin Studio Server.**
-This is achieved via a customization of the game launch and exit scripts of the frontend.
-The server should adapt these scripts **automatically**. If this has not happened, make sure to add the line
+#### Usage: These events are required to start the writing of the **Event Log** and to handle the **Pause Menu**. The **exit event** is also used to trigger the automatic highscore generation a few seconds after the table has been exited.
+
+#### Details
+
+To communicate the table launch and exit events to the VPin Studio server, the game launch and exit scripts of the frontend are **automatically** written. If this has not happened, make sure to add the line
 
 ```
 curl -X POST --data-urlencode "table=[GAMEFULLNAME]" --data-urlencode "emu=[DIREMU]" http://localhost:8089/service/gameLaunch
@@ -38,4 +41,7 @@ at the end of the emulators launch script and
 curl -X POST --data-urlencode "table=[GAMEFULLNAME]" --data-urlencode "emu=[DIREMU]" http://localhost:8089/service/gameExit
 ```
 
-at the end of the game exit script.
+at the end of the game exit script. The result should look like the screenshot below.
+
+![image](https://github.com/user-attachments/assets/d68ced30-056a-4ef2-bc10-718f806d4d93)
+
