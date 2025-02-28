@@ -48,7 +48,7 @@ at the end of the game exit script. The result should look like the screenshot b
 
 ## Troubleshooting
 
-If your pause menu or the automatic highscore card generation does not work, please revisit the emulator script changes are shown above.
+If your pause menu or the automatic highscore card generation does not work, please revisit the emulator script changes that are shown above.
 Both **curl** calls must be part of the scripts in order for these features to work.
 
 Also make sure that the **curl** command can actuall be executed. E.g. it may happen that another command before the exit curl command call block the execution of the remaining exit script. You can try to move the curl call up in the script in that case.
