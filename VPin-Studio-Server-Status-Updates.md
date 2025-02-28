@@ -13,11 +13,15 @@ In general, all events of the frontend are communicated to the VPin Studio serve
 
 ## Frontend Launch Event
 
-#### Usage: 
+#### Usage: The event is used to show the dashboard overlay if the user has configured the dashboard to be shown on startup.
 
-The frontend launch event is generated via 
+#### Details
+
+The VPin Studio server automatically adds a **curl** call into the **StartUP** script of PinUP Popper or other frontend, so the server knows when the frontend has been started. You can lookup this call e.g. in the **Global Settings** of PinUP Popper.
 
 <img src="https://github.com/user-attachments/assets/03bf706b-e679-43c4-ab06-ff7e14445034" width="800" />
+
+If the VPin Studio server is launched **after** the frontend, it checks if a corresponding process already exists and notifies the listeners for this event, e.g. shows the dashboard.
 
 
 the game start and end events must be send to the VPin Studio Server.**
