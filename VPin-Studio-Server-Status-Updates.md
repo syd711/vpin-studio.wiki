@@ -45,3 +45,8 @@ at the end of the game exit script. The result should look like the screenshot b
 
 ![image](https://github.com/user-attachments/assets/d68ced30-056a-4ef2-bc10-718f806d4d93)
 
+
+## Troubleshooting
+
+
+
