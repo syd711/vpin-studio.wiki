@@ -165,11 +165,15 @@ This is caused by VPX GL which eagerly tries to keep the window focus.
 This is achieved via a customization of the game launch and exit scripts of the frontend.
 The server should adapt these scripts **automatically**. If this has not happened, make sure to add the line
 
-**curl -X POST --data-urlencode "system=" http://localhost:8089/service/gameLaunch**
+```
+curl -X POST --data-urlencode "system=" http://localhost:8089/service/gameLaunch
+```
 
 at the end of the emulators launch script and 
 
-**curl -X POST --data-urlencode "table=%~1" http://localhost:8089/service/gameExit**
+```
+curl -X POST --data-urlencode "table=%~1" http://localhost:8089/service/gameExit
+```
 
 at the end of the game exit script.
 
