@@ -25,7 +25,7 @@ If the VPin Studio server is launched **after** the frontend, it checks if a cor
 
 ## Table Launch/Exit Events
 
-#### Usage: These events are required to start and finish the writing of the table's **Event Log**. These events are also used to remember the active table so that the **Pause Menu** knows for which table to be opened. The **exit event** is also used to trigger the automatic highscore generation a few seconds after the table has been exited.
+#### Usage: These events are required to start and finish the writing of the table's **Event Log**. These events are also used to remember the active table so that the **Pause Menu** knows for which table to be opened. The **exit event** is also used to trigger the automatic highscore generation (a few seconds after the table has been exited) and to trigger notifications.
 
 #### Details
 
