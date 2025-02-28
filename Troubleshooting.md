@@ -166,13 +166,13 @@ This is achieved via a customization of the game launch and exit scripts of the 
 The server should adapt these scripts **automatically**. If this has not happened, make sure to add the line
 
 ```
-curl -X POST --data-urlencode "system=" http://localhost:8089/service/gameLaunch
+curl -X POST --data-urlencode "table=[GAMEFULLNAME]" --data-urlencode "emu=[DIREMU]" http://localhost:8089/service/gameLaunch
 ```
 
 at the end of the emulators launch script and 
 
 ```
-curl -X POST --data-urlencode "table=%~1" http://localhost:8089/service/gameExit
+curl -X POST --data-urlencode "table=[GAMEFULLNAME]" --data-urlencode "emu=[DIREMU]" http://localhost:8089/service/gameExit
 ```
 
 at the end of the game exit script.
