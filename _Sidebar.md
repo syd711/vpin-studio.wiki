@@ -17,6 +17,7 @@
 * [The Controller.stop Function](https://github.com/syd711/vpin-studio/wiki/Highscores-are-not-written---Controller.stop-Function)
 * [Change the Default Port of the VPin Studio Server](https://github.com/syd711/vpin-studio/wiki/Configure-a-different-port)
 * [DMD Positioning on Frontend full DMD videos](https://github.com/syd711/vpin-studio/wiki/DMD-Positioning-on-Frontend-full-DMD-videos)
+* [VPin Studio Game Status](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Game-Status)
 
 ## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
 
