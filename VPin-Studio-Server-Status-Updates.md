@@ -60,13 +60,13 @@ The "Run program on startup" section under "Startup settings" is configured as f
 The "Launch before" and "Launch after" sections under "Visual Pinball" are configured as follows:
 
 Launch Before section:
-- Enable launch before: Yes
+- Enable Launch Before: Yes
 - Launch Before Path: \<VPin studio path\>/resources/scripts
 - Launch Before Executable: emulator-launch.bat
 - Launch Before Parameters: "[TABLEPATH]\\[TABLEFILE]"
 
 Launch after section:
-- Enable launch before: Yes
+- Enable Launch After: Yes
 - Launch Before Path: \<VPin studio path\>/resources/scripts
 - Launch Before Executable: emulator-exit.bat
 - Launch Before Parameters: "[TABLEPATH]\\[TABLEFILE]"
@@ -98,4 +98,4 @@ The "Run after (1)" line should contain:
 Note that in `emu=<system name>`, <system name> is replaced by the exact text from the "System name" field at the top of the system screen 
 
 ### Troubleshooting
-If your pause menu or the automatic highscore card generation does not work, remove any text from the "Run before (2)" and "Run after (1)" fields of all Visual Pinball systems and these will be automatically added again by VPin Studio Server.
+If there is any text in the "Run before (2)" or "Run after (1)" field not added by VPin Studio, the fields will not be updated automaticly. If your pause menu or the automatic highscore card generation does not work, remove any text from the "Run before (2)" and "Run after (1)" fields of all Visual Pinball systems and these will be automatically added again by VPin Studio Server.
