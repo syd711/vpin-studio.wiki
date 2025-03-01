@@ -11,12 +11,12 @@ The **Table launch** and **Table exit** events are required to start and finish 
 
 > **curl commands**: **curl** is a command line tool which executes http calls. Since the VPin Studio server is nothing else than a HTTP server, this tool (which is part of every Windows installation) is used to notify the server about status updates of tables or the frontend.
 
-Each frontend has it's own way of executing these curl commands:
+VPin Studio automatically adds the curl commands to the frontend. Each frontend has it's own way of executing these curl commands:
 * PinUP Popper: The "Startup script", and the "Launch script" and "Close script" for VP/FP emulators
 * PinballX: The "Startup program", and the "Launch Before" and "Launch After" sections for Visual Pinball
 * PinballY: The "Startup command", and the "Run Before (2)" and "Run after (1)" fields for Visual Pinball Systems
 
-The specific locations where these curl commands are added are explained below for each frontend.
+The specific locations where these curl commands are added are explained in more detail below.
 
 ## PinUp Popper
 
@@ -51,3 +51,30 @@ If your pause menu or the automatic highscore card generation does not work, ple
 Both **curl** calls must be part of the scripts in order for these features to work.
 
 Also make sure that the **curl** command can actually be executed. E.g. it may happen that another command before the exit curl command call block the execution of the remaining exit script. You can try to move the curl call up in the script in that case.
+
+## PinballY
+
+### Frontend launch/Exit Events
+
+At this time, these events are not supported by PinballY (this will be addressed in a future update)
+
+### Table Launch/Exit Events
+
+<img src="https://github.com/user-attachments/assets/0ed0f03f-24f1-4b19-a690-680b01ec14d2" width="600">
+
+To communicate the table launch and exit events to the VPin Studio server, the "Run before (2)" and "Run after (1)" fields of Visual Pinball systems in PinballY are **automatically** written. The "Run before (2)" line should contain:
+
+```
+[NOWAIT HIDE]curl -X POST http://localhost:8089/service/gameLaunch --data-urlencode "table=[TABLEPATH]\[TABLEFILE]" --data-urlencode "emu=*system name*" & :: Added by VPin Studio
+```
+
+The "Run after (1)" line should contain:
+
+```
+[NOWAIT HIDE]curl -X POST http://localhost:8089/service/gameExit --data-urlencode "table=[TABLEPATH]\[TABLEFILE]" --data-urlencode "emu=*system name*" & :: Added by VPin Studio
+```
+
+Note that `emu=*system name*` contains the exact text from the "System name" field at the top of the system screen 
+
+### Troubleshooting
+If your pause menu or the automatic highscore card generation does not work, remove any text from the "Run before (2)" and "Run after (1)" fields of all Visual Pinball systems and these will be automatically added again by VPin Studio Server.
