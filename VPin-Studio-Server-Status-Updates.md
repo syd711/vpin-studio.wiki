@@ -98,4 +98,4 @@ The "Run after (1)" line should contain:
 Note that in `emu=<system name>`, <system name> is replaced by the exact text from the "System name" field at the top of the system screen 
 
 ### Troubleshooting
-If there is any text in the "Run before (2)" or "Run after (1)" field not added by VPin Studio, the fields will not be updated automaticly. If your pause menu or the automatic highscore card generation does not work, remove any text from the "Run before (2)" and "Run after (1)" fields of all Visual Pinball systems and these will be automatically added again by VPin Studio Server.
+If there is any text in the "Run before (2)" or "Run after (1)" field not added by VPin Studio, the fields will not be updated automatically. If your pause menu or the automatic highscore card generation does not work, remove any text from the "Run before (2)" and "Run after (1)" fields of all Visual Pinball systems and these will be automatically added again by VPin Studio Server.
