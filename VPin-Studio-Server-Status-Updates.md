@@ -8,7 +8,7 @@ In order to support features like the **Pause Menu**, the **Event Log** or the *
 The **Frontend launch** event is used to show the dashboard overlay if the user has configured the dashboard to be shown on startup.
 If the VPin Studio server is launched **after** the frontend, it checks if a corresponding process already exists and notifies the listeners for this event, e.g. shows the dashboard.
 
-The **Table launch** and **Table exit** events are required to start and finish the writing of the table's **Event Log**. These events are also used to remember the active table so that the **Pause Menu** knows for which table to be opened. The **exit event** is also used to trigger the automatic highscore generation (a few seconds after the table has been exited) and to trigger notifications. In general, all events of the frontend are communicated to the VPin Studio server via **curl** commands.
+The **Table launch** and **Table exit** events are required to start and finish the writing of the table's **Event Log**. These events are also used to remember the active table so that the **Pause Menu** knows for which table to be opened. The **exit event** is also used to trigger the automatic highscore generation (a few seconds after the table has been exited) and to trigger notifications. All events of the frontend are communicated to the VPin Studio server via **curl** commands.
 
 > **curl commands**: **curl** is a command line tool which executes http calls. Since the VPin Studio server is nothing else than a HTTP server, this tool (which is part of every Windows installation) is used to notify the server about status updates of tables or the frontend.
 
