@@ -83,7 +83,7 @@ Right now there is no way to support the highscore extraction for these tables.
 
 ## Highscore Updates
 
-When a game is exited from the frontend (PinUP Popper, PinballX or PinballY), an [table exit event](VPin-Studio-Server-Status-Updates) will happen to update the highscore of the table. The call includes the name of the table that has been exited and triggers the highscore extraction
+When a game is exited from the frontend (PinUP Popper, PinballX or PinballY), a [table exit event](VPin-Studio-Server-Status-Updates) will happen to update the highscore of the table. The call includes the name of the table that has been exited and triggers the highscore extraction
 with a delay of a few seconds (to avoid concurrent write access to highscore files).
 After the highscore has been extracted, the current score is stored into the database.
 If the player has created a new highscore, the current score is compared with the one in the database
