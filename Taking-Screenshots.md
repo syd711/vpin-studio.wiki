@@ -26,3 +26,5 @@ When the screenshot button is pressed, the server generates screenshots for all 
 If you do not wish or need all screens, you need to disable the screen in the **Cabinet Monitor** dialog.
 
 A bundle with the generated screenshot can be found on the VPin Studio server's installation folder **resources/screenshots**.
+
+> By the time of writing the screenshots must be downloaded manually from the cabinet. Note that a remote file browser is planned so that you can also access all screenshots later remotely.
