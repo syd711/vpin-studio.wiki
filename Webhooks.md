@@ -70,6 +70,8 @@ via a POST call:
 } 
 ```
 
+You can delete webhooks using a DELETE request with the given URL and the UUID of the set to delete: **http://_HOST_:8089/api/v1/webhooks/{uuid}** 
+
 ### Field Details
 
 | Field(s)           | Description                     |
