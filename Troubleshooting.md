@@ -182,3 +182,10 @@ at the end of the game exit script.
 Download and install this version of the .net framework:
 
 https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.16-windows-x64-installer?cid=getdotnetcore
+
+## ROM based highscores are not resolved!
+
+In case no highscore is resolved for a ROM based table where the highscore resolving is known to work, it may happen that your pinemhi configuration got broken. The result is, that only a blue hint box is shown in the highscore section and the event log of the table shows some error message from pinemhi.
+Check that you have a valid **pinemhi.ini** file located in the installation folder of the server in **<VPIN_STUDIO_INSTALLATION>/resources/pinemhi/**.
+If the file does not exist or is broken, download a clean copy here: https://github.com/syd711/vpin-studio/blob/main/resources/pinemhi/pinemhi.ini
+**The server needs to be restarted after the file has been replaced or updated!**.
