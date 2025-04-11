@@ -18,6 +18,8 @@ Also, you can inspect the audio and video metadata of every downloaded assets.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/asset-manager-asset-info.png?raw=true" width="800" />
 
+## Media Converter
+
 An additional feature for the PinUP Popper frontend is the media conversion menu.
 The menu shows all available conversion scripts located inside the **PinUPSystem\Recordings** folder of PinUP Popper, starting with the **POPMedia_** prefix. This means you can add your own scripts there which will be loaded the next time the VPin Studio Server starts.
 
