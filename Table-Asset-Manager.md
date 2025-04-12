@@ -26,3 +26,11 @@ The menu shows all available conversion scripts located inside the **PinUPSystem
 
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/asset-manager-video-conversion.png?raw=true" width="800" />
+
+## Bulk Media Conversion
+
+When switched into the asset view mode, the Studio can perform bulk media operations too. 
+The corresponding conversion action will appear in the toolbar where the the target screen and operation can be selected.
+Note that the action will be executed for all matching files found for the selected screen.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/bulk-conversion.png?raw=true" width="600" />
