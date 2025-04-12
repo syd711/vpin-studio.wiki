@@ -33,4 +33,4 @@ When switched into the asset view mode, the Studio can perform bulk media operat
 The corresponding conversion action will appear in the toolbar where the the target screen and operation can be selected.
 Note that the action will be executed for all matching files found for the selected screen.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/bulk-conversion.png?raw=true" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/bulk-conversion.png?raw=true" width="500" />
