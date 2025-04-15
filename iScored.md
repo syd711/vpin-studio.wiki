@@ -72,8 +72,8 @@ iScored allows a player to submit multiple scores. If you want to multi-score su
 
 The highscore submission to iScored may fail for various reasons. 
 - You need to create a new highscore. So once you see the highscore on the newly generated highscore card or you see the corresponding notification on table exit, the iScored highscore submission is triggered too.
-- The highscore submission to iScored is skipped if you already have a higher score on the Game Room board **or**
-- The highscore submission to iScored is skipped if only a single score submission is allowed.
+- The highscore submission to iScored is skipped if you already have a higher score on the Game Room board **and** the multi-scoring is not enabled (default)...
+- **or** the highscore submission to iScored is skipped if only a single score submission is allowed.
 - The table's VPS mapping does not map with the VPS url the Game Room table is tagged with.
 
 For an easier troubleshooting, go to the table overview and select **Event Log** from the table you want to check the highscore for.
