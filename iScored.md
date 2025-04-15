@@ -63,6 +63,11 @@ to the list of tags in the lineup section of iScored. The VPin Studio will ignor
 
 If you want to allow only score submission for a table for every user, you can add the tag **vps:singlescore** to the list of tags in the lineup section of iScored. The VPin Studio will check if the user has an existing score and will post no further updates until the flag has or the existing highscore has been removed.
 
+
+## Multi Score Submissions
+
+iScored allows a player to submit multiple scores. If you want to multi-score submission for a table for every user, you can add the tag **vps:multiscore** to the list of tags in the lineup section of iScored. The VPin Studio will skip the check if the user has an existing score then.
+
 ## My highscores are not submitted to the iScored Game Room!
 
 The highscore submission to iScored may fail for various reasons. 
