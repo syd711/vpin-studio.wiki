@@ -16,6 +16,7 @@
 - [Why is the Pause Menu not shown?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#why-is-the-pause-menu-not-shown)
 - [The Visual Pinball Backup Manager (VPBM) does not find a .net installation](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#the-visual-pinball-backup-managervpbm-does-not-find-a-net-installation)
 - [ROM based highscores are not resolved!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#rom-based-highscores-are-not-resolved)
+- [My highscores are not submitted to the iScored Game Room!](https://github.com/syd711/vpin-studio/wiki/iScored#my-highscores-are-not-submitted-to-the-iscored-game-room)
 
 ### Why does the Studio use so much CPU?
 
