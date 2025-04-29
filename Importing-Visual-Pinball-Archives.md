@@ -25,6 +25,8 @@ A lot of tables bring their own DMD media. It is recommended to put these assets
 
 ## ALT Color
 
+ALT color files have the advantage that all the files have unique suffix (.vni, .pal, ...), so the location inside the archive doesn't really matter.
+
 ## ROMs
 
 ROM are themselves again zip files. So it can be tricky to determine if a ROM file inside a table archive is an actual ROM file 
