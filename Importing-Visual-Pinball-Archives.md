@@ -27,7 +27,11 @@ A lot of tables bring their own DMD media. It is recommended to put these assets
 
 ## ROMs
 
+ROM are themselves again zip files. So it can be tricky to determine if a ROM file inside a table archive is an actual ROM file 
+
 ## nvram Files
+
+Since .nv files have a unique file suffix, the location inside an archive doesn't matter. The filename itself must match the games ROM of course.
 
 ## Frontend Media Files
 
