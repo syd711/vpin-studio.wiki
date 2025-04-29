@@ -38,7 +38,7 @@ Although not used by the Studio, it is a good practice to add screenshots of the
 
 # Examples
 
-This section gives some examples of good practives on how to archive tables and their assets.
+This section gives examples of table archives and pros and cons on their internal structure.
 
 **Swamp Thing - Original (2024)** by LTek
 
