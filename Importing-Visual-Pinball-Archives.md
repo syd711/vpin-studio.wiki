@@ -19,6 +19,8 @@ A lot of tables bring their own DMD media. It is recommended to put these assets
 
 **DMD folders should be put into the root folder of an archive. This way, mix-ups with other DMD assets can be avoided.**
 
+## PUP Packs
+
 ## Music Files
 
 ## ALT Sound 
