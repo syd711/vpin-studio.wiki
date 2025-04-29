@@ -29,7 +29,7 @@ ALT color files have the advantage that all the files have unique suffix (.vni, 
 
 ## ROMs
 
-ROM are themselves again zip files. So it can be tricky to determine if a ROM file inside a table archive is an actual ROM file 
+ROM are themselves again zip files. So it can be tricky to determine if a ROM file inside a table archive is an actual ROM file ...
 
 ## nvram Files
 
