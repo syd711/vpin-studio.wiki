@@ -1,6 +1,6 @@
 # Motivation
 
-This article gives a recommendation for table authors on how to name and structure VPin asset in archives so that the VPin Studio is able to import it and extract all assets in it to the desired target directory.
+This article gives a recommendation for table authors on how to name and structure VPin asset in archives so that the VPin Studio is able to import it and extract all of its assets into the desired target directory.
 
 # Assets Types
 
