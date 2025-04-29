@@ -25,9 +25,12 @@ A lot of tables bring their own DMD media. It is recommended to put these assets
 
 ## ALT Sound 
 
+ALT sound bundles are usually a large collection of.ogg files, inclusing a CSV files which contains the description of how to use them.
+Based on this information, ALT sound bundles can be detected easily inside an archive. The folder (named by the matching ROM) can just be put onto the root level of an archive.
+
 ## ALT Color
 
-ALT color files have the advantage that all the files have unique suffix (.vni, .pal, ...), so the location inside the archive doesn't really matter.
+ALT color files have the advantage that all the files have unique suffix (.vni, .pal, .cRZ), so the location inside the archive doesn't really matter.
 
 ## ROMs
 
@@ -38,6 +41,9 @@ ROM are themselves again zip files. So it can be tricky to determine if a ROM fi
 Since .nv files have a unique file suffix, the location inside an archive doesn't matter. The filename itself must match the games ROM of course.
 
 ## Frontend Media Files
+
+Frontend files can be different media files that should be extract into different screen folders of the corresponding frontend.
+
 
 ## Screenshots
 
