@@ -8,16 +8,16 @@ Below you find a list of all table assets that are supported by the VPin Studio 
 
 ## .vpx, .fpt, .directb2s, .ini Files
 
-**Naming**: These are the "basic" files you need for a visual pinball table. It is recommended that all of the have the same base name. 
+These are the "basic" files you need for a visual pinball table. It is recommended that all of the have the same base name. 
 Even if the Studio importer will adjust the names, it is a good practice to align the filenames so that they can be used for a manual import too.
 
-**Location**: Put these files into the root folder of the archive.
+**Put these files into the root folder of the archive.**
 
 ## DMDs (FlexDMD, UltraDMD, ...)
 
-**Naming** A lot of tables bring their own DMD media. It is recommended to put these assets into separate folder that is not only named "DMD" but also has a prefix of the DMD type of indicates the table name for the DMD, e.g. **SpongebobDMD**. This is of course something the table author needs to take care of.
+A lot of tables bring their own DMD media. It is recommended to put these assets into separate folder that is not only named "DMD" but also has a prefix of the DMD type of indicates the table name for the DMD, e.g. **SpongebobDMD**. This is of course something the table author needs to take care of.
 
-**Location**: DMD folders should be put into the root folder of an archive. This way, mix-ups with other DMD assets can be avoided.
+**DMD folders should be put into the root folder of an archive. This way, mix-ups with other DMD assets can be avoided.**
 
 ## Music Files
 
@@ -31,6 +31,35 @@ Even if the Studio importer will adjust the names, it is a good practice to alig
 
 ## Frontend Media Files
 
+## Screenshots
+
+Although not used by the Studio, it is a good practice to add screenshots of the table as part of the table archive. It is recommended to put the screenshots into a separate **screenshots** folder or to add the phrase **screenshot** to the filename.
 
 
+# Examples
+
+This section gives some examples of good practives on how to archive tables and their assets.
+
+**Swamp Thing - Original (2024)** by LTek
+
+The download of the table is a good example on how to structure an archive, because:
+
+- All table files are located in the root folder and their naming matches.
+- All media files contain the name of the target screen.
+- The .mp3 audio file contains the keyword "music" which indicates to put the file into the **Music** folder of VPX.
+
+```
+├── README.txt
+├── Swamp Thing 2.1.1 (LTek 2024)_Screenshot.jpg
+├── Swamp Thing 2.1.1 Bayou Edition (LTek 2024).directb2s
+├── Swamp Thing 2.1.1 Bayou Edition (LTek 2024).ini
+├── Swamp Thing 2.1.1 Bayou Edition (LTek 2024).vpx
+└── media
+    ├── Swamp Thing FullDMD.mp4
+    ├── Swamp Thing_FullDMD_vPinStudio.mp4
+    ├── Swamp Thing_FullDMD_video.mp4
+    ├── Swamp Thing_backglass.mp4
+    ├── Swamp Thing_music.mp3
+    └── Swamp Thing_wheel.png
+```
 
