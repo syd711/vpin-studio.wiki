@@ -50,17 +50,23 @@ Frontend files can be different media files that should be extract into differen
 Although not used by the Studio, it is a good practice to add screenshots of the table as part of the table archive. It is recommended to put the screenshots into a separate **screenshots** folder or to add the phrase **screenshot** to the filename.
 
 
+## README Files
+
+The Studio importer will search for files called **README**. The text content of this file will be shown in the importer dialog.
+This way additional installation details can be shown to the user during the import.
+
 # Examples
 
 This section gives examples of table archives and pros and cons on their internal structure.
 
-**Swamp Thing - Original (2024)** by LTek
+## Swamp Thing - Original (2024) by LTek
 
 The download of the table is a good example on how to structure an archive, because:
 
 - All table files are located in the root folder and their naming matches.
 - All media files contain the name of the target screen.
 - The .mp3 audio file contains the keyword "music" which indicates to put the file into the **Music** folder of VPX.
+- The **README.txt** will be detected by the Studio importer and the text will be shown to the user.
 
 ```
 ├── README.txt
@@ -77,3 +83,24 @@ The download of the table is a good example on how to structure an archive, beca
     └── Swamp Thing_wheel.png
 ```
 
+## SpongeBob's Bikini Bottom Pinball by the VPW Team
+
+The table comes with a DMD. Since the DMD has a named prefix (**Spongebob**) and ends with an upper case DMD suffix, the DMD can be identified by the Studio and extracted to the correct target directory.
+The user can select from one of the available backglass files during the import.
+
+```
+├── SpongeBob Backglasses
+│   ├── Alternate_1
+│   │   └── SpongeBob's - Bikini Bottom Pinball.directb2s
+│   ├── Alternate_2
+│   │   └── SpongeBob's - Bikini Bottom Pinball.directb2s
+│   ├── Backglass_Versions.jpg
+│   └── Original_VPW
+│       └── SpongeBob's - Bikini Bottom Pinball.directb2s
+├── SpongeBob's Bikini Bottom Pinball VPW 2.1.vpx
+└── SpongebobDMD
+    ├── 500k1.png
+    ├── 500k2.png
+    ├── 500k3.png
+    ...
+```
