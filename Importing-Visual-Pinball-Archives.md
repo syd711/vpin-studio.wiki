@@ -52,14 +52,13 @@ Although not used by the Studio, it is a good practice to add screenshots of the
 
 ## README Files
 
-The Studio importer will search for files called **README**. The text content of this file will be shown in the importer dialog.
-This way additional installation details can be shown to the user during the import.
+The Studio importer will search for files called **README** or **read me**. The lookup is case insensitive. The text content of this file will be shown in the importer dialog. This way additional installation details can be shown to the user during the import.
 
 # Examples
 
 This section gives examples of table archives and pros and cons on their internal structure.
 
-## Swamp Thing - Original (2024) by LTek
+## Swamp Thing - Original (2024) 
 
 The download of the table is a good example on how to structure an archive, because:
 
@@ -83,7 +82,7 @@ The download of the table is a good example on how to structure an archive, beca
     └── Swamp Thing_wheel.png
 ```
 
-## SpongeBob's Bikini Bottom Pinball by the VPW Team
+## SpongeBob's Bikini Bottom Pinball - Original (2021)
 
 The table comes with a DMD. Since the DMD has a named prefix (**Spongebob**) and ends with an upper case DMD suffix, the DMD can be identified by the Studio and extracted to the correct target directory.
 The user can select from one of the available backglass files during the import.
@@ -103,4 +102,30 @@ The user can select from one of the available backglass files during the import.
     ├── 500k2.png
     ├── 500k3.png
     ...
+```
+
+## Hellboy Pinball - Original (2024)
+
+```
+├── HELLBOYv1.0.directb2s
+├── HELLBOYv1.0.ini
+├── Hellboy Media Pack
+│   ├── DirectB2s 3options
+│   │   ├── HELLBOY alt1.directb2s
+│   │   ├── HELLBOY.directb2s
+│   │   └── HELLBOYalt.directb2s
+│   ├── HELLBOY.gif
+│   ├── HELLBOYRULES.png
+│   ├── HELLBOY_RULECARD.png
+│   ├── HellboyAudioFrontend.mp3
+│   ├── HellboyBackglass.mp4
+│   ├── HellboyLoading.mp4
+│   ├── Hellboy_FULLDMD.mp4
+│   ├── Hellboy_Wheel.png
+│   ├── Hellboy_Wheel1.png
+│   ├── Hellboy_Wheel2.png
+│   └── Hellboy_Wheel3.png
+└── Scorbit
+    ├── Scorbit SDK Install.docx
+    └── ScorbitSDK_2_0.zip
 ```
