@@ -47,10 +47,21 @@ Also remember the public URL of the game room.
 ## VPin Studio Setup
 
 You can now use the public game room URL for **iScored subscriptions** and **tournaments**.
-Open the dialog to create a competition and paste the iScored game room URL into the game room URL field.
-The tables will be loaded and you can join or start a new subscription of tournament.
+Open the preferences and go to the iScored game rooms section.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/iscored.png?raw=true" width="800" />
+
+Add a new game room and paste the URL into the game room URL field.
+Make sure that there are no validation errors. 
+If you select the "synchronize" checkbox, all games room games will be automatically synchronized with the tables on your cabinet.
+This way, you don't have to deal with the subscription. The server will take care of that.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/iscored-dialog.png?raw=true" width="600" />
+
+In addition to that, the playlist manager provides a template for iScored competed tables.
+You can select the template for SQL playlists in the playlist manager.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/iscored-playlist.png?raw=true" width="700" />
 
 
 ## Disabling Tables
