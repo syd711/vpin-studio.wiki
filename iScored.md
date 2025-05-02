@@ -50,7 +50,7 @@ You can now use the public game room URL for **iScored subscriptions** and **tou
 Open the dialog to create a competition and paste the iScored game room URL into the game room URL field.
 The tables will be loaded and you can join or start a new subscription of tournament.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/iscored/subscription-dialog.png?raw=true" width="800" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/iscored.png?raw=true" width="800" />
 
 
 ## Disabling Tables
