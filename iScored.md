@@ -53,7 +53,7 @@ Open the preferences and go to the iScored game rooms section.
 
 Add a new game room and paste the URL into the game room URL field.
 Make sure that there are no validation errors. 
-If you select the "synchronize" checkbox, all games room games will be automatically synchronized with the tables on your cabinet.
+If you select the "Synchronization" checkbox, all games room games will be automatically synchronized with the tables on your cabinet.
 This way, you don't have to deal with the subscription. The server will take care of that.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/iscored/iscored-dialog.png?raw=true" width="600" />
@@ -61,7 +61,7 @@ This way, you don't have to deal with the subscription. The server will take car
 In addition to that, the playlist manager provides a template for iScored competed tables.
 You can select the template for SQL playlists in the playlist manager.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/iscored/iscored-playlist.png?raw=true" width="700" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/iscored/iscored-playlist.png?raw=true" width="800" />
 
 
 ## Disabling Tables
