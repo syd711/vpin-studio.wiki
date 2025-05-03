@@ -1,13 +1,7 @@
 With the registration of your cabinet for the VPin Mania services, you can link your cabinet with the ones of your friends.
-In order to do so, you can press the "Friends" button that is located on the VPin Studio Client window toolbar.
+In order to do so, select the "Friends" section in the VPin Mania preferences.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/mania/friends-btn.png?raw=true" width="300" />
-
-## Cabient Registration
-
-If you cabinet has not been registered yet, you will get a prompt asking to you register it.
-Note that **only your cabinet with it's unique system id is registered**. That's why no additional data is required 
-and the registration requires only this single click. No personal data is transmitted in this process.
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/mania/friends-button.png?raw=true" width="800" />
 
 When your cabinet is registered, you will see the "Friends" view next. You can invite new friends here, check
 you incoming invites and also configure you privacy settings.
