@@ -147,6 +147,6 @@
 * [Programmatic Registration](https://github.com/syd711/vpin-studio/wiki/Webhooks#webhook-registration-programmatically)
 * [Public API Endpoints](https://github.com/syd711/vpin-studio/wiki/Webhooks#public-api-endpoints)
 
-## [Hooks](https://github.com/syd711/vpin-studio/wiki/Hooks)
+## [Preference Menu Hooks](https://github.com/syd711/vpin-studio/wiki/Preferences-Hooks)
 
 
