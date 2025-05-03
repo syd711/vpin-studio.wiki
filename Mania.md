@@ -4,6 +4,7 @@
 
 The VPin Mania services offer various features for your VPin and the VPin community.
 In order to use them, you have to register you cabinet via in the preferences of the VPin Studio.
+You can then login at https://app.vpin-mania.net/
 The services include:
 
 - storing your highscores online
