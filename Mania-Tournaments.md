@@ -15,8 +15,11 @@ This section describes the **tournaments** feature in detail.
 
 ## Tournament Default Player
 
-After you have registered you cabinet in the preferences, you will find the additional buttons
-**Tournaments** and **VPin Mania** in the main navigation panel of the Studio:
+After you have registered you cabinet in the preferences, you need to enable tournaments in the tournaments preferences section.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/mania/tournament-settings.png?raw=true" width="800">
+
+Once enabled, you will find the additional button **Tournaments** in the main navigation panel of the Studio:
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/mania/buttons.png?raw=true" width="120">
 
