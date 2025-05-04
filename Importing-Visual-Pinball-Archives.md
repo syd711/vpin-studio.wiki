@@ -62,10 +62,12 @@ This section gives examples of table archives and pros and cons on their interna
 
 The download of the table is a good example on how to structure an archive, because:
 
-- All table files are located in the root folder and their naming matches.
-- All media files contain the name of the target screen.
-- The .mp3 audio file contains the keyword "music" which indicates to put the file into the **Music** folder of VPX.
-- The **README.txt** will be detected by the Studio importer and the text will be shown to the user.
+- All table files are located in the root folder and their naming matches. :white_check_mark:
+- All media files contain the name of the target screen. :white_check_mark:
+- The .mp3 audio file contains the keyword "music" which indicates to put the file into the **Music** folder of VPX.  :white_check_mark:
+- The **README.txt** will be detected by the Studio importer and the text will be shown to the user.  :white_check_mark:
+
+Note that the name of the "media" folder ignored here and the importer will solely look at  that filename to determine the target.
 
 ```
 ├── README.txt
@@ -84,8 +86,9 @@ The download of the table is a good example on how to structure an archive, beca
 
 ## SpongeBob's Bikini Bottom Pinball - Original (2021)
 
-The table comes with a DMD. Since the DMD has a named prefix (**Spongebob**) and ends with an upper case DMD suffix, the DMD can be identified by the Studio and extracted to the correct target directory.
-The user can select from one of the available backglass files during the import.
+The table comes with a DMD. 
+- Since the DMD has a named prefix (**Spongebob**) and ends with an upper case DMD suffix.  :white_check_mark:
+- The user can select from one of the available backglass files during the import.
 
 ```
 ├── SpongeBob Backglasses
@@ -105,6 +108,13 @@ The user can select from one of the available backglass files during the import.
 ```
 
 ## Hellboy Pinball - Original (2024)
+
+- All table files are located in the root folder and their naming matches. :white_check_mark:
+- All media files contain the name of the target screen. :white_check_mark:
+- The user can select from one of the available backglass files during the import.
+- The user can select from one of the available wheel images during the import.
+- The **HELLBOY.gif** files gives no additional information where to put it and will be ignored. :x:
+- The Scorebit folder will be ignored.
 
 ```
 ├── HELLBOYv1.0.directb2s
