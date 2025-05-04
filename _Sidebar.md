@@ -19,6 +19,7 @@
 * [DMD Positioning on Frontend full DMD videos](https://github.com/syd711/vpin-studio/wiki/DMD-Positioning-on-Frontend-full-DMD-videos)
 * [VPin Studio Server Status Updates](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Server-Status-Updates)
 * [Taking Screenshots](https://github.com/syd711/vpin-studio/wiki/Taking-Screenshots)
+* [Importing Visual Pinball Archives](https://github.com/syd711/vpin-studio/wiki/Importing-Visual-Pinball-Archives)
 
 ## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
 
