@@ -33,6 +33,8 @@ To identify a PUP pack inside an archive, **one** of the following rules must ap
 - The pup pack folder contains a file **[...]screen[...].bat**.
 - The pup pack folder contains a file **scriptonly.text**.
 
+In additional to the file structure, it is a well known practice to provide different **Option_[...].bat** files which generate the corresonding config files, depending on the screen setup. **Please use this naming pattern so that Studio can identify thse options.**
+
 ## Music Files
 
 Music files are easy to identify, but they can belong to ALT sound bundles or PUP packs too. The following rules are applied to identify music for the VPX emulator:
