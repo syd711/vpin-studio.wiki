@@ -2,6 +2,11 @@
 
 This article gives a recommendation for table authors on how to name and structure VPin assets in archives so that the VPin Studio is able to analyze and extract all of assets into the desired target directory.
 
+Note that the VPin Studio importer supports the following formats:
+- .rar files
+- .zip files
+- .7z files
+
 # Assets Types and Matching
 
 Below you find a list of all table assets that are supported by the VPin Studio and a corresponding documentation where to put and how to name the files when you want to create a bundle from it.
@@ -30,18 +35,31 @@ To identify a PUP pack inside an archive, **one** of the following rules must ap
 
 ## Music Files
 
+Music files are easy to identify, but they can belong to ALT sound bundles or PUP packs too. The following rules are applied to identify music for the VPX emulator:
+
+- The files must have the suffix **mp3, ogg or wav**.
+- The files must not be below a directly that is identified as PUP pack (see PUP packs).
+
+Note that music files are extracted directly into the **Music** folder of VPX. No subfolder are created or resolved for this.
+
 ## ALT Sound 
 
 ALT sound bundles are usually a large collection of.ogg files, inclusing a CSV files which contains the description of how to use them.
 Based on this information, ALT sound bundles can be detected easily inside an archive. The folder (named by the matching ROM) can just be put onto the root level of an archive.
 
+A folder is identified as ALT sound bundle if **one** of the following rules is applied:
+
+- The folder contains the file **g-sound.csv**.
+- The folder contains the file **altsound.csv**.
+
 ## ALT Color
 
-ALT color files have the advantage that all the files have unique suffix (.vni, .pal, .cRZ), so the location inside the archive doesn't really matter.
+ALT color files have the advantage that all the files have unique suffix (**.vni, .pal, .pac, .cRZ**), so the location inside the archive doesn't really matter.
 
 ## ROMs
 
-ROM are themselves again zip files. So it can be tricky to determine if a ROM file inside a table archive is an actual ROM file ...
+ROM are themselves again zip files. So by default **every .zip file inside a bundle is seens as ROM**.
+As a result of **never put a zip file other than ROMs into a bundle**.
 
 ## nvram Files
 
@@ -49,12 +67,29 @@ Since .nv files have a unique file suffix, the location inside an archive doesn'
 
 ## Frontend Media Files
 
-Frontend files can be different media files that should be extract into different screen folders of the corresponding frontend.
+Frontend files can be different media files that will be extracted into different screen folders of the frontend (e.g. Popper or PinballX/Y).
+The rules for frontend media are a bit more complex, so we start with.
+
+**Rules used to deny(!) files for frontend screens**:
+- Files with the keyword **screenshot** in the path or filename are ignored.
+- Files that contains the path segment **DMD/** are ignored for the DMD or Full DMD screen.
+- Files below the optional PUP pack folder are ignored (obviously).
+
+**Rules used to accept(!) files for the frontend screens**:
+- Files must have the one of the suffixes: **mp3, png, apng, jpg, mp4**
+- The filename must match with the target screen:
+
+
 
 
 ## Screenshots
 
 Although not used by the Studio, it is a good practice to add screenshots of the table as part of the table archive. It is recommended to put the screenshots into a separate **screenshots** folder or to add the phrase **screenshot** to the filename.
+
+For table authors:
+The Studio supports showing table screenshots that are part of the VPX file. So you might consider this as an alternative:
+
+https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-can-i-select-a-screenshot-in-vpx
 
 
 ## README Files
@@ -146,3 +181,4 @@ The table comes with a DMD.
     ├── Scorbit SDK Install.docx
     └── ScorbitSDK_2_0.zip
 ```
+
