@@ -184,3 +184,12 @@ The table comes with a DMD.
     └── ScorbitSDK_2_0.zip
 ```
 
+## Cyclone  - (Williams 1988)
+- All table files are located in the root folder and their naming matches. :white_check_mark:
+- The zip file on the root folder is seen as ROM file, but contains the .ini file. The additional zipping here is superflous. :x:
+
+├── Cyclone (Williams 1988) v.2.2.vpx
+└── Cyclone (Williams 1988) v.2.2.zip
+    
+        
+
