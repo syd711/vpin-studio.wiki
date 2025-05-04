@@ -98,6 +98,11 @@ https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-can-i-select-a-sc
 
 The Studio importer will search for files called **README** or **read me**. The lookup is case insensitive. The text content of this file will be shown in the importer dialog. This way additional installation details can be shown to the user during the import.
 
+## Patch Files
+
+Patch files (.dif) are ignored for bundles, but are detected by the importer no matter if zipped or not.
+As a result, the patch dialog will be opened instead of the regular importer dialog.
+
 # Examples
 
 This section gives examples of table archives and pros and cons on their internal structure.
