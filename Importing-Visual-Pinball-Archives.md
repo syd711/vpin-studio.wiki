@@ -72,13 +72,15 @@ The rules for frontend media are a bit more complex, so we start with.
 
 **Rules used to deny(!) files for frontend screens**:
 - Files with the keyword **screenshot** in the path or filename are ignored.
-- Files that contains the path segment **DMD/** are ignored for the DMD or Full DMD screen.
+- Files that contains the path segment **DMD/** are ignored for the DMD or Full DMD screens.
 - Files below the optional PUP pack folder are ignored (obviously).
 
 **Rules used to accept(!) files for the frontend screens**:
 - Files must have the one of the suffixes: **mp3, png, apng, jpg, mp4**
-- The filename must match with the target screen:
-
+- The filename must match with the target screen. In addition to this rule, the following keywords are resolved.
+  - Files with the keywords **rule**, **card** or **help** will be copied to the "GameHelp" screen.
+  - Files with the keywords **flyer** will be copied to the "GameInfo" screen.
+  - Files with the keywords **apron** or **fulldmd** will be copied to the "Apron" screen.
 
 
 
