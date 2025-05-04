@@ -21,6 +21,13 @@ A lot of tables bring their own DMD media. It is recommended to put these assets
 
 ## PUP Packs
 
+To identify a PUP pack inside an archive, **one** of the following rules must apply:
+- The pup pack folder contains a file **screens.pup**.
+- The pup pack folder contains a file **EditThisPuPPack.bat**.
+- The pup pack folder contains a file **[...]option[...].bat**.
+- The pup pack folder contains a file **[...]screen[...].bat**.
+- The pup pack folder contains a file **scriptonly.text**.
+
 ## Music Files
 
 ## ALT Sound 
