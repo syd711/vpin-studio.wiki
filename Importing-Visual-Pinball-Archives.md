@@ -2,9 +2,9 @@
 
 This article gives a recommendation for table authors on how to name and structure VPin assets in archives so that the VPin Studio is able to analyze and extract all of assets into the desired target directory.
 
-# Assets Types
+# Assets Types and Matching
 
-Below you find a list of all table assets that are supported by the VPin Studio and a correspondig documentation where to put and how to name the files when you want to create a bundle from it.
+Below you find a list of all table assets that are supported by the VPin Studio and a corresponding documentation where to put and how to name the files when you want to create a bundle from it.
 
 ## .vpx, .fpt, .directb2s, .ini Files
 
