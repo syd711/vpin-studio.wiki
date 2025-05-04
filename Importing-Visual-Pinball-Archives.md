@@ -207,6 +207,7 @@ The table comes with a DMD.
 
 **Only folders are shown in the tree below!**
 
+```
 ├───Animated wheel
 ├───Credits
 ├───Flyer
@@ -224,6 +225,6 @@ The table comes with a DMD.
 │       │   └───Option 3 - Single Screen - Desktop - VR
 ├───Topper
 └───Wheel
-    
+```
         
 
