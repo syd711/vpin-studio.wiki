@@ -1,4 +1,4 @@
-> Please contact me on my discord if you found issues here or missing something.
+> Please contact me on my discord if you find issues here or miss something.
 
 # Motivation
 
