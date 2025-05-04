@@ -136,7 +136,7 @@ Note that the name of the "media" folder ignored here and the importer will sole
 ## SpongeBob's Bikini Bottom Pinball - Original (2021)
 
 The table comes with a DMD. 
-- Since the DMD has a named prefix (**Spongebob**) and ends with an upper case DMD suffix.  :white_check_mark:
+- The DMD has a named prefix (**Spongebob**) and ends with an upper case DMD suffix.  :white_check_mark:
 - The user can select from one of the available backglass files during the import. :white_check_mark:
 
 ```
@@ -197,6 +197,33 @@ The table comes with a DMD.
 ├── Cyclone (Williams 1988) v.2.2.vpx
 └── Cyclone (Williams 1988) v.2.2.zip
 ```
+
+## Futurama Media Pack - (Original 2024)
+
+- The PUP pack is inside a separate subfolder which contains the game name "futurama". :white_check_mark:
+- The PUP pack options are named properly with a leading "Option" prefix, so they can be detected by the Studio.  :white_check_mark:
+- The DMD has a named prefix (**Futurama**) and ends with an upper case DMD suffix.  :white_check_mark:
+- All media files are in a properly named screen folder AND have the screen name as part of the filename. :white_check_mark:
+
+**Only folders are shown in the tree below!**
+
+├───Animated wheel
+├───Credits
+├───Flyer
+├───Futurama.flexDMD
+├───Instructions
+├───Playfield Loading Videos
+├───puppack
+│   └───futurama
+│       ├───AmazoniaProgress
+│       ├───Backglass
+│       ├───...
+│       ├───PuP-Pack_Options
+│       │   ├───Option 1 - Backglass DMD Separate
+│       │   ├───Option 2 - FullDMD on Backglass
+│       │   └───Option 3 - Single Screen - Desktop - VR
+├───Topper
+└───Wheel
     
         
 
