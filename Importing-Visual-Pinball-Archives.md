@@ -88,7 +88,7 @@ Note that the name of the "media" folder ignored here and the importer will sole
 
 The table comes with a DMD. 
 - Since the DMD has a named prefix (**Spongebob**) and ends with an upper case DMD suffix.  :white_check_mark:
-- The user can select from one of the available backglass files during the import.
+- The user can select from one of the available backglass files during the import. :white_check_mark:
 
 ```
 ├── SpongeBob Backglasses
@@ -111,8 +111,8 @@ The table comes with a DMD.
 
 - All table files are located in the root folder and their naming matches. :white_check_mark:
 - All media files contain the name of the target screen. :white_check_mark:
-- The user can select from one of the available backglass files during the import.
-- The user can select from one of the available wheel images during the import.
+- The user can select from one of the available backglass files during the import. :white_check_mark:
+- The user can select from one of the available wheel images during the import. :white_check_mark:
 - The **HELLBOY.gif** files gives no additional information where to put it and will be ignored. :x:
 - The Scorebit folder will be ignored.
 
