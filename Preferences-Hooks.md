@@ -4,3 +4,8 @@ The list of files is picked up and added to the preferences split button of the 
 
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/misc/hooks.png" width="400" />
+
+The hook is called using the data of the selected game in the table overview controller. The following parameters from the selected table are passed to every command call:
+
+- ROM
+- Table Filename (without path)
