@@ -18,19 +18,25 @@ Anywhere - The text is anywhere in the playlist name.
 |---|---|---|---|
 |iScored|![iScored](https://github.com/user-attachments/assets/58e38a0e-e162-4e01-86ed-0d33ce68577f)|"iscore"|Prefix|
 |VPX|![VPX](https://github.com/user-attachments/assets/2c1abbe5-1312-4d27-8a70-02341a1da788)|"vpx" or ""visual pinball x"|Exact|
-|Future Pinball|![Future-Pinball](https://github.com/user-attachments/assets/99de2591-2496-460f-8887-332ee2d56ef3)|"future"|Prefix|
-|Just Added<sup>1</sup>|![database-clock-icon](https://github.com/user-attachments/assets/29611a6a-7d2f-4dfc-8eef-98b62ca9ec27)|"just added"|Exact|
-|Just Added<sup>1</sup>|![database-clock-icon](https://github.com/user-attachments/assets/29611a6a-7d2f-4dfc-8eef-98b62ca9ec27)|"added"| Anywhere |
-|Most Played<sup>1</sup>|![play-box-multiple-icon](https://github.com/user-attachments/assets/52b5fb33-e37d-4b95-b324-e6f6ccb84934)|"most played"|Exact|
-|Recently Played|![RecentlyPlayed](https://github.com/user-attachments/assets/0c80b099-610e-45ba-a7a0-849d6894bed3)|"recently played"|Exact|
-|Home|![home-circle-icon](https://github.com/user-attachments/assets/2ed89dd8-7d69-42f4-923a-5b3777676d18)|"home"|Exact|
-|VPW|![VPW](https://github.com/user-attachments/assets/ec402ce4-f84b-4b3d-86b8-30724ddee1a2)|"vpw"|Exact|
+|Future Pinball|![Future-Pinball](https://github.com/user-attachments/assets/9ec03cb0-fade-48c5-9644-c46032b3fb49)|"future"|Prefix|
+|Just Added<sup>1</sup>|![Material-Database-clock](https://github.com/user-attachments/assets/2d19b9dd-cc8f-4e88-b4ea-06993d68d1f1)|"just added"|Exact|
+|Just Added<sup>1</sup>|![Material-Database-clock](https://github.com/user-attachments/assets/2d19b9dd-cc8f-4e88-b4ea-06993d68d1f1)|"added"| Anywhere|
+|Most Played<sup>1</sup>|![Material-Play-box-multiple](https://github.com/user-attachments/assets/7d40cf5b-a57f-4bd6-843f-1cf58f137d40)|"most played"|Exact|
+|Recently Played|![RecentlyPlayed](https://github.com/user-attachments/assets/838847be-9b35-4c2e-ba68-b9058d2f9aca)|"recently played"|Exact|
+|Home|![Material-Home-Home-circle](https://github.com/user-attachments/assets/3182d0b3-19db-429e-80b1-e4e540d2a018)|"home"|Exact|
+|VPW|![VPW](https://github.com/user-attachments/assets/8c7bf91b-61fc-454f-9ebf-74bd18b0197a)|"vpw"|Exact|
 |Updated|![update-6](https://github.com/user-attachments/assets/16f005bf-c5cf-4427-9b8e-441269dd79fe)|"updated"|Anywhere|
+|Music<sup>2</sup>|![Music](https://github.com/user-attachments/assets/bc7bbe7d-7f16-4af3-999e-8ecabdd91f0e)|"music"|Exact|
+|Movie|![clapper-board](https://github.com/user-attachments/assets/895a50a9-e3bf-43f7-86b1-36e5846bb453)|"movie"|Prefix|
+|Star Wars|![starwars](https://github.com/user-attachments/assets/4df3207b-558b-4a4f-8636-4148be83d22c)|"star wars"|Exact|
+|Adult|![adult](https://github.com/user-attachments/assets/5299bef2-bbcd-4b7a-934a-3d3e4e092655)|"adult"|Exact|
+|Adult|![adult](https://github.com/user-attachments/assets/5299bef2-bbcd-4b7a-934a-3d3e4e092655)|"over 18"|Exact|
+|Top 10|![Top-10](https://github.com/user-attachments/assets/b15bfc2a-4296-4c5c-8f2b-5cc735feb54b)|"top 10"|Exact|
+|Pup|![PUP](https://github.com/user-attachments/assets/4558be74-14f5-4380-a93c-69763fe96a1d)|"pup"|PREFIX|
 
 
 
 
-
-
-<sup>1</sup> - from [Material Design 2](https://kordamp.org/ikonli/cheat-sheet-materialdesign2.html#_s_materialdesigns
+<sup>1</sup> - from [Material Design 2](https://kordamp.org/ikonli/cheat-sheet-materialdesign2.html#_s_materialdesigns <br> 
+<sup>2</sup> - from IcoMoon - Free Pack by [IcoMoon](https://icomoon.io/)
 
