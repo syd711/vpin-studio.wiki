@@ -23,7 +23,7 @@ Anywhere - The text is anywhere in the playlist name.
 |Just Added<sup>1</sup>|![Material-Database-clock](https://github.com/user-attachments/assets/2d19b9dd-cc8f-4e88-b4ea-06993d68d1f1)|"added"| Anywhere|
 |Most Played<sup>1</sup>|![Material-Play-box-multiple](https://github.com/user-attachments/assets/7d40cf5b-a57f-4bd6-843f-1cf58f137d40)|"most played"|Exact|
 |Recently Played|![RecentlyPlayed](https://github.com/user-attachments/assets/838847be-9b35-4c2e-ba68-b9058d2f9aca)|"recently played"|Exact|
-|Home|![Material-Home-Home-circle](https://github.com/user-attachments/assets/3182d0b3-19db-429e-80b1-e4e540d2a018)|"home"|Exact|
+|Home|![Material-Home-Home-circle](https://github.com/user-attachments/assets/d97b476d-c4e7-42cb-bf22-9e6122c48e16)|"home"|Exact|
 |VPW|![VPW](https://github.com/user-attachments/assets/8c7bf91b-61fc-454f-9ebf-74bd18b0197a)|"vpw"|Exact|
 |Updated|![update-6](https://github.com/user-attachments/assets/16f005bf-c5cf-4427-9b8e-441269dd79fe)|"updated"|Anywhere|
 |Music<sup>2</sup>|![Music](https://github.com/user-attachments/assets/bc7bbe7d-7f16-4af3-999e-8ecabdd91f0e)|"music"|Exact|
@@ -36,7 +36,7 @@ Anywhere - The text is anywhere in the playlist name.
 |Soccer<sup>3</sup>|![soccer](https://github.com/user-attachments/assets/2e0cc959-84e7-4ba1-8562-6429493d9ed1)|"soccer"|Exact|
 |nfozzy<sup>4</sup>|![pinball-flipper2](https://github.com/user-attachments/assets/8e3c7d80-0cc5-4151-8606-ca2967a495ea)|"nfozzy"|Exact|
 |Superhero <sup>5</sup>|![muscle](https://github.com/user-attachments/assets/14fd8185-d66d-4514-93b4-97fc120302b5)|"super"|Prefix|
-|TV <sup>1</sup>|![television-classic](https://github.com/user-attachments/assets/0793e3ce-aca1-4ff7-a8c3-b954bd763c81)|"tv"|Exact|
+|TV <sup>1</sup>|![television-classic](https://github.com/user-attachments/assets/b7a483a3-2c77-4eae-a677-93cbaa1acb86)|"tv"|Exact|
 |TV <sup>1</sup>|![television-classic](https://github.com/user-attachments/assets/0793e3ce-aca1-4ff7-a8c3-b954bd763c81)|"television"|Exact|
 |MAME|![mame](https://github.com/user-attachments/assets/8bb4c0eb-5d2e-4e82-b91c-3494ef5480cc)|"name"|Exact|
 |Bally|![Bally](https://github.com/user-attachments/assets/8dda4106-4fd8-4f7b-8a20-ccfb315dc895)|"bally"|Exact|
