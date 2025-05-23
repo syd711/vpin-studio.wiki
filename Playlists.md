@@ -1,3 +1,6 @@
+IN PROGRESS
+
+
 The playlist manager screen is accessible from the [Table Overview](https://github.com/syd711/vpin-studio/wiki/Tables#table-scans). 
 Click this icon to open the Playlist Manager window.  
 <img width="38" alt="Screenshot 2025-05-23 at 1 59 00 PM" src="https://github.com/user-attachments/assets/014379d0-e496-4d60-a384-a3d6d334125a" />
