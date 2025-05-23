@@ -27,16 +27,20 @@ Anywhere - The text is anywhere in the playlist name.
 |VPW|![VPW](https://github.com/user-attachments/assets/8c7bf91b-61fc-454f-9ebf-74bd18b0197a)|"vpw"|Exact|
 |Updated|![update-6](https://github.com/user-attachments/assets/16f005bf-c5cf-4427-9b8e-441269dd79fe)|"updated"|Anywhere|
 |Music<sup>2</sup>|![Music](https://github.com/user-attachments/assets/bc7bbe7d-7f16-4af3-999e-8ecabdd91f0e)|"music"|Exact|
-|Movie|![clapper-board](https://github.com/user-attachments/assets/895a50a9-e3bf-43f7-86b1-36e5846bb453)|"movie"|Prefix|
+|Movie<sup>3</sup>|![clapper-board](https://github.com/user-attachments/assets/895a50a9-e3bf-43f7-86b1-36e5846bb453)|"movie"|Prefix|
 |Star Wars|![starwars](https://github.com/user-attachments/assets/4df3207b-558b-4a4f-8636-4148be83d22c)|"star wars"|Exact|
 |Adult|![adult](https://github.com/user-attachments/assets/5299bef2-bbcd-4b7a-934a-3d3e4e092655)|"adult"|Exact|
 |Adult|![adult](https://github.com/user-attachments/assets/5299bef2-bbcd-4b7a-934a-3d3e4e092655)|"over 18"|Exact|
 |Top 10|![Top-10](https://github.com/user-attachments/assets/b15bfc2a-4296-4c5c-8f2b-5cc735feb54b)|"top 10"|Exact|
-|Pup|![PUP](https://github.com/user-attachments/assets/4558be74-14f5-4380-a93c-69763fe96a1d)|"pup"|PREFIX|
-
+|Pup|![PUP](https://github.com/user-attachments/assets/4558be74-14f5-4380-a93c-69763fe96a1d)|"pup"|Prefix|
+|Soccer<sup>3</sup>|![soccer](https://github.com/user-attachments/assets/2e0cc959-84e7-4ba1-8562-6429493d9ed1)|"soccer"|Exact|
+|nfozzy<sup>4</sup>|![pinball-flipper2](https://github.com/user-attachments/assets/8e3c7d80-0cc5-4151-8606-ca2967a495ea)|"nfozzy"|Exact|
+|Superhero <sup>5</sup>|![muscle](https://github.com/user-attachments/assets/14fd8185-d66d-4514-93b4-97fc120302b5)|"super"|Prefix|
 
 
 
 <sup>1</sup> - from [Material Design 2](https://kordamp.org/ikonli/cheat-sheet-materialdesign2.html#_s_materialdesigns <br> 
 <sup>2</sup> - from IcoMoon - Free Pack by [IcoMoon](https://icomoon.io/)
-
+<sup>3</sup> - from [Microsoft Fluent UI Emoji Set](https://github.com/microsoft/fluentui-emoji)
+<sup>4</sup> - by [Angelo Troiano](https://thenounproject.com/creator/angelo.troiano28) under Creative Commons 3.0 license.
+<sup>5</sup> - from [Strong icons](https://www.flaticon.com/free-icons/strong) created by Leremy
