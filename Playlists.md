@@ -21,9 +21,9 @@ Anywhere - The text is anywhere in the playlist name.
 |Future Pinball|![Future-Pinball](https://github.com/user-attachments/assets/9ec03cb0-fade-48c5-9644-c46032b3fb49)|"future"|Prefix|
 |Just Added<sup>1</sup>|![Material-Database-clock](https://github.com/user-attachments/assets/2d19b9dd-cc8f-4e88-b4ea-06993d68d1f1)|"just added"|Exact|
 |Just Added<sup>1</sup>|![Material-Database-clock](https://github.com/user-attachments/assets/2d19b9dd-cc8f-4e88-b4ea-06993d68d1f1)|"added"| Anywhere|
-|Most Played<sup>1</sup>|![Material-Play-box-multiple](https://github.com/user-attachments/assets/7d40cf5b-a57f-4bd6-843f-1cf58f137d40)|"most played"|Exact|
+|Most Played<sup>1</sup>|![Material-Play-box-multiple](https://github.com/user-attachments/assets/0a5ebb7c-1356-4d60-9184-8696b8ba8aab)|"most played"|Exact|
 |Recently Played|![RecentlyPlayed](https://github.com/user-attachments/assets/838847be-9b35-4c2e-ba68-b9058d2f9aca)|"recently played"|Exact|
-|Home|![Material-Home-Home-circle](https://github.com/user-attachments/assets/d97b476d-c4e7-42cb-bf22-9e6122c48e16)|"home"|Exact|
+|Home|![Material-Home-Home-circlePXD](https://github.com/user-attachments/assets/9740e885-68a2-4314-b667-dce458ce7b8f)|"home"|Exact|
 |VPW|![VPW](https://github.com/user-attachments/assets/8c7bf91b-61fc-454f-9ebf-74bd18b0197a)|"vpw"|Exact|
 |Updated|![update-6](https://github.com/user-attachments/assets/16f005bf-c5cf-4427-9b8e-441269dd79fe)|"updated"|Anywhere|
 |Music<sup>2</sup>|![Music](https://github.com/user-attachments/assets/bc7bbe7d-7f16-4af3-999e-8ecabdd91f0e)|"music"|Exact|
