@@ -51,6 +51,17 @@ Anywhere - The text is anywhere in the playlist name.
 |Chicago|![Chicago](https://github.com/user-attachments/assets/57b73cd8-a24d-4dec-a043-08ef2e0ae6d9)|"chicago"|Exact|
 |50s|![Fifties](https://github.com/user-attachments/assets/c1c585dd-b28b-484e-827f-0e5d100421a2)|"50"|Prefix|
 |50s|![Fifties](https://github.com/user-attachments/assets/c1c585dd-b28b-484e-827f-0e5d100421a2)|"fift"|Prefix|
+|60s|![Sixties](https://github.com/user-attachments/assets/13807a68-503c-4f8a-9f70-b63e24414cdd)|"60"|Prefix|
+|60s|![Sixties](https://github.com/user-attachments/assets/13807a68-503c-4f8a-9f70-b63e24414cdd)|"sixt"|Prefix|
+|70s|![Seventies](https://github.com/user-attachments/assets/b526011b-8bb4-465d-9c8e-02f2e037e477)|"70"|Prefix|
+|70s|![Seventies](https://github.com/user-attachments/assets/b526011b-8bb4-465d-9c8e-02f2e037e477)|"seven"|Prefix|
+|80s|![Eighties](https://github.com/user-attachments/assets/3f7722bc-c9a0-471b-8bdd-d6bac66c8e41)|"80"|Prefix|
+|80s|![Eighties](https://github.com/user-attachments/assets/3f7722bc-c9a0-471b-8bdd-d6bac66c8e41)|"eight"|Prefix|
+|90s|![Nineties](https://github.com/user-attachments/assets/357d9361-0a2e-42b4-a110-2f6615a2c6cc)|"90"|Prefix|
+|90s|![Nineties](https://github.com/user-attachments/assets/357d9361-0a2e-42b4-a110-2f6615a2c6cc)|"nine"|Prefix|
+|00s|![Aughts](https://github.com/user-attachments/assets/e5d65fac-6b8c-4a99-b28b-f8b2c786c6de)|"00"|Prefix|
+|00s|![Aughts](https://github.com/user-attachments/assets/e5d65fac-6b8c-4a99-b28b-f8b2c786c6de)|"aught"|Prefix|
+
 
 <sup>1</sup> - from [Material Design 2](https://kordamp.org/ikonli/cheat-sheet-materialdesign2.html#_s_materialdesigns <br> 
 <sup>2</sup> - from IcoMoon - Free Pack by [IcoMoon](https://icomoon.io/)
