@@ -10,9 +10,12 @@ Vpin Studio contains some unique icons for playlists with specific names. Any pl
 
 Custom Icon Options- Playlist names do not need to be lowercase.
 
-Exact - Matches the text exactly in the playlist name.
-Prefix - The text matches the beginning of the play list name. 
-Anywhere - The text is anywhere in the playlist name.
+### Exact
+Matches the text exactly somewhere in the playlist name. ("fx" will only match FX and not FX3 but can be anywhere in the name by itself with nothing on either side)<BR>
+### Prefix
+The text matches the beginning of the play list name.  (Super hero and superhero both match with "super")<BR>
+### Anywhere
+The text is anywhere in the playlist name. ("added" will match Just Added, Recently Added, or padded if you want to confuse your friends)<BR>
 
 |Title|Icon| Match Text| Match Type|
 |---|---|---|---|
@@ -61,6 +64,28 @@ Anywhere - The text is anywhere in the playlist name.
 |90s|![Nineties](https://github.com/user-attachments/assets/357d9361-0a2e-42b4-a110-2f6615a2c6cc)|"nine"|Prefix|
 |00s|![Aughts](https://github.com/user-attachments/assets/e5d65fac-6b8c-4a99-b28b-f8b2c786c6de)|"00"|Prefix|
 |00s|![Aughts](https://github.com/user-attachments/assets/e5d65fac-6b8c-4a99-b28b-f8b2c786c6de)|"aught"|Prefix|
+|FX3|![FX3](https://github.com/user-attachments/assets/3d938927-b8e3-43ab-8e20-848ae96973a5)|"fx3"|Exact|
+|FX|![Pinball-FX](https://github.com/user-attachments/assets/fdd3dea6-b87e-47ac-ac86-11e2e38558f7)|"fx"|Exact|
+|Pinball M|![Pinball-M](https://github.com/user-attachments/assets/0ba6c776-76e1-4353-bb96-a5a38a9deb95)|"pinball m"|Exact|
+|Pinball M|![Pinball-M](https://github.com/user-attachments/assets/0ba6c776-76e1-4353-bb96-a5a38a9deb95)|" m"|Anywhere|
+|VR<sup>6</sup>|![VR](https://github.com/user-attachments/assets/e58b1ea0-eb56-4799-989a-e1e2b39e94ab)|"vr"|Exact|
+|Capcom|![Capcom](https://github.com/user-attachments/assets/d817b4c0-bd43-4f57-8940-2a5c522665da)|"capcom"|Exact|
+|B&W|![yin-yang-filled](https://github.com/user-attachments/assets/f912818d-7668-42dc-954b-a618a7f110c2)|"black"|Prefix|
+|B&W|![yin-yang-filled](https://github.com/user-attachments/assets/f912818d-7668-42dc-954b-a618a7f110c2)|"b&w"|Exact|
+|Kids|![children](https://github.com/user-attachments/assets/3136082d-4da3-42d5-b7a9-96e552f9e364)|"kids"|Exact|
+|Kids|![children](https://github.com/user-attachments/assets/3136082d-4da3-42d5-b7a9-96e552f9e364)|"under 18"|Exact|
+|Kids|![children](https://github.com/user-attachments/assets/3136082d-4da3-42d5-b7a9-96e552f9e364)|"children"|Exact|
+|Mod|![mod](https://github.com/user-attachments/assets/65805d60-9f11-47d4-9052-185af2a0921d)|"mod"|Prefix|
+|Solid State|![SolidState](https://github.com/user-attachments/assets/fe64e3b2-823f-4b40-adaf-985994ca0e39)|"solid"|Prefix|
+|Solid State|![SolidState](https://github.com/user-attachments/assets/fe64e3b2-823f-4b40-adaf-985994ca0e39)|"ss"|Exact|
+|Electromechanical|![EM](https://github.com/user-attachments/assets/b199bad8-86c3-4c43-b551-67f75fba9228)|"em"|Exact|
+|Electromechanical|![EM](https://github.com/user-attachments/assets/b199bad8-86c3-4c43-b551-67f75fba9228)|"electro"|Prefix|
+
+
+
+
+
+
 
 
 <sup>1</sup> - from [Material Design 2](https://kordamp.org/ikonli/cheat-sheet-materialdesign2.html#_s_materialdesigns <br> 
@@ -68,3 +93,4 @@ Anywhere - The text is anywhere in the playlist name.
 <sup>3</sup> - from [Microsoft Fluent UI Emoji Set](https://github.com/microsoft/fluentui-emoji)
 <sup>4</sup> - by [Angelo Troiano](https://thenounproject.com/creator/angelo.troiano28) under Creative Commons 3.0 license.
 <sup>5</sup> - from [Strong icons](https://www.flaticon.com/free-icons/strong) created by Leremy
+<sup>6</sup> - from [IcoNoir](https://iconoir.com/).
