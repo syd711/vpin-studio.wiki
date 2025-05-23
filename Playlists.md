@@ -8,7 +8,7 @@ Click this icon to open the Playlist Manager window.
 In this window you can manage the playlists. 
 Vpin Studio contains some unique icons for playlists with specific names. Any playlists with other names not in this list will default to an icon with the first letter of the playlist name. 
 
-Custom Icon Options- 
+Custom Icon Options- Playlist names do not need to be lowercase.
 
 Exact - Matches the text exactly in the playlist name.
 Prefix - The text matches the beginning of the play list name. 
@@ -36,8 +36,21 @@ Anywhere - The text is anywhere in the playlist name.
 |Soccer<sup>3</sup>|![soccer](https://github.com/user-attachments/assets/2e0cc959-84e7-4ba1-8562-6429493d9ed1)|"soccer"|Exact|
 |nfozzy<sup>4</sup>|![pinball-flipper2](https://github.com/user-attachments/assets/8e3c7d80-0cc5-4151-8606-ca2967a495ea)|"nfozzy"|Exact|
 |Superhero <sup>5</sup>|![muscle](https://github.com/user-attachments/assets/14fd8185-d66d-4514-93b4-97fc120302b5)|"super"|Prefix|
-
-
+|TV <sup>1</sup>|![television-classic](https://github.com/user-attachments/assets/0793e3ce-aca1-4ff7-a8c3-b954bd763c81)|"tv"|Exact|
+|TV <sup>1</sup>|![television-classic](https://github.com/user-attachments/assets/0793e3ce-aca1-4ff7-a8c3-b954bd763c81)|"television"|Exact|
+|MAME|![mame](https://github.com/user-attachments/assets/8bb4c0eb-5d2e-4e82-b91c-3494ef5480cc)|"name"|Exact|
+|Bally|![Bally](https://github.com/user-attachments/assets/8dda4106-4fd8-4f7b-8a20-ccfb315dc895)|"bally"|Exact|
+|Atari|![Atari](https://github.com/user-attachments/assets/0d473f6f-09e1-4fbb-88d6-089227893c4b)|"atari"|Exact|
+|Sega|![Sega](https://github.com/user-attachments/assets/c540c0ff-5983-4a16-9ead-fcfe4c18f2bb)|"sega"|Exact|
+|Zaccaria|![Zaccaria](https://github.com/user-attachments/assets/e30886f1-b3e1-4d00-96c5-b875566a4554)|"zaccaria"|Exact|
+|Data East|![Data_East](https://github.com/user-attachments/assets/27b5afa5-6de2-4edc-a2af-9881e8f1a180)|"east"|Anywhere|
+|Midway|![Midway](https://github.com/user-attachments/assets/215db8f4-8bd6-463d-bbe6-7e6a42e8ca31)|"midway"|Exact|
+|Gottlieb|![Gottlieb](https://github.com/user-attachments/assets/22000f1d-edbb-4508-8ac5-2084fa7f3a63)|"gottlieb"|Exact|
+|Wiliams|![Williams](https://github.com/user-attachments/assets/3277154b-2627-4ab3-8efb-90952c18f0b5)|"williams"|Exact|
+|Stern|![Stern](https://github.com/user-attachments/assets/d01e802c-ecf3-44b1-8a4c-7c1295c2156e)|"stern"|Exact|
+|Chicago|![Chicago](https://github.com/user-attachments/assets/7daa27cc-bbe3-
+|50s|![Fifties](https://github.com/user-attachments/assets/c1c585dd-b28b-484e-827f-0e5d100421a2)|"50"|Prefix|
+|50s|![Fifties](https://github.com/user-attachments/assets/c1c585dd-b28b-484e-827f-0e5d100421a2)|"fift"|Prefix|
 
 <sup>1</sup> - from [Material Design 2](https://kordamp.org/ikonli/cheat-sheet-materialdesign2.html#_s_materialdesigns <br> 
 <sup>2</sup> - from IcoMoon - Free Pack by [IcoMoon](https://icomoon.io/)
