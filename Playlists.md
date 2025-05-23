@@ -19,8 +19,8 @@ Anywhere - The text is anywhere in the playlist name.
 |iScored|![iScored](https://github.com/user-attachments/assets/58e38a0e-e162-4e01-86ed-0d33ce68577f)|"iscore"|Prefix|
 |VPX|![VPX](https://github.com/user-attachments/assets/2c1abbe5-1312-4d27-8a70-02341a1da788)|"vpx" or ""visual pinball x"|Exact|
 |Future Pinball|![Future-Pinball](https://github.com/user-attachments/assets/9ec03cb0-fade-48c5-9644-c46032b3fb49)|"future"|Prefix|
-|Just Added<sup>1</sup>|![Material-Database-clock](https://github.com/user-attachments/assets/2d19b9dd-cc8f-4e88-b4ea-06993d68d1f1)|"just added"|Exact|
-|Just Added<sup>1</sup>|![Material-Database-clock](https://github.com/user-attachments/assets/2d19b9dd-cc8f-4e88-b4ea-06993d68d1f1)|"added"| Anywhere|
+|Just Added<sup>1</sup>|![Material-Database-clock](https://github.com/user-attachments/assets/5b28769f-ed81-4628-9c7b-325b0f671f80)|"just added"|Exact|
+|Just Added<sup>1</sup>|![Material-Database-clock](https://github.com/user-attachments/assets/5b28769f-ed81-4628-9c7b-325b0f671f80)|"added"| Anywhere|
 |Most Played<sup>1</sup>|![Material-Play-box-multiple](https://github.com/user-attachments/assets/0a5ebb7c-1356-4d60-9184-8696b8ba8aab)|"most played"|Exact|
 |Recently Played|![RecentlyPlayed](https://github.com/user-attachments/assets/838847be-9b35-4c2e-ba68-b9058d2f9aca)|"recently played"|Exact|
 |Home|![Material-Home-Home-circlePXD](https://github.com/user-attachments/assets/9740e885-68a2-4314-b667-dce458ce7b8f)|"home"|Exact|
