@@ -31,7 +31,7 @@ The text is anywhere in the playlist name. ("added" will match Just Added, Recen
 |Updated|![update-6](https://github.com/user-attachments/assets/65e75170-c6ed-4f53-bb08-b8797ad6a682)|"updated"|Anywhere|
 |Music<sup>2</sup>|![Music](https://github.com/user-attachments/assets/bc7bbe7d-7f16-4af3-999e-8ecabdd91f0e)|"music"|Exact|
 |Movie<sup>3</sup>|![clapper-board](https://github.com/user-attachments/assets/895a50a9-e3bf-43f7-86b1-36e5846bb453)|"movie"|Prefix|
-|Star Wars|![starwars](https://github.com/user-attachments/assets/4df3207b-558b-4a4f-8636-4148be83d22c)|"star wars"|Exact|
+|Star Wars<sup>7</sup>|![starwars](https://github.com/user-attachments/assets/4df3207b-558b-4a4f-8636-4148be83d22c)|"star wars"|Exact|
 |Adult|![adult](https://github.com/user-attachments/assets/5299bef2-bbcd-4b7a-934a-3d3e4e092655)|"adult"|Exact|
 |Adult|![adult](https://github.com/user-attachments/assets/5299bef2-bbcd-4b7a-934a-3d3e4e092655)|"over 18"|Exact|
 |Top 10|![Top-10](https://github.com/user-attachments/assets/b15bfc2a-4296-4c5c-8f2b-5cc735feb54b)|"top 10"|Exact|
@@ -80,8 +80,8 @@ The text is anywhere in the playlist name. ("added" will match Just Added, Recen
 |Solid State|![SolidState](https://github.com/user-attachments/assets/fe64e3b2-823f-4b40-adaf-985994ca0e39)|"ss"|Exact|
 |Electromechanical|![EM](https://github.com/user-attachments/assets/b199bad8-86c3-4c43-b551-67f75fba9228)|"em"|Exact|
 |Electromechanical|![EM](https://github.com/user-attachments/assets/b199bad8-86c3-4c43-b551-67f75fba9228)|"electro"|Prefix|
-
-
+|Tournament<sup>1</sup>|![trophy-variant](https://github.com/user-attachments/assets/55f5f62e-749e-4d41-b95d-550235bc934e)|"tourn"|Prefix|
+|Tournament<sup>1</sup>|![trophy-variant](https://github.com/user-attachments/assets/55f5f62e-749e-4d41-b95d-550235bc934e)|"compet"|Prefix|
 
 
 
@@ -94,3 +94,4 @@ The text is anywhere in the playlist name. ("added" will match Just Added, Recen
 <sup>4</sup> - by [Angelo Troiano](https://thenounproject.com/creator/angelo.troiano28) under Creative Commons 3.0 license.
 <sup>5</sup> - from [Strong icons](https://www.flaticon.com/free-icons/strong) created by Leremy
 <sup>6</sup> - from [IcoNoir](https://iconoir.com/).
+<sup>7</sup> - Scifi Starwars Darth from [Libre Icons](https://github.com/DennisSuitters/LibreICONS) by Dennis Suitters.
