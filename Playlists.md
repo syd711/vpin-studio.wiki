@@ -31,6 +31,12 @@ The text is anywhere in the playlist name. ("added" will match Just Added, Recen
 |80s|![Eighties](https://github.com/user-attachments/assets/3f7722bc-c9a0-471b-8bdd-d6bac66c8e41)|"eight"|Prefix|
 |90s|![Nineties](https://github.com/user-attachments/assets/357d9361-0a2e-42b4-a110-2f6615a2c6cc)|"90"|Prefix|
 |90s|![Nineties](https://github.com/user-attachments/assets/357d9361-0a2e-42b4-a110-2f6615a2c6cc)|"nine"|Prefix|
+|A to Z|![AtoZ](https://github.com/user-attachments/assets/7a304692-4d44-40b0-91e3-da43b6afe51c)|"a to z"|Exact|
+|A to Z|![AtoZ](https://github.com/user-attachments/assets/7a304692-4d44-40b0-91e3-da43b6afe51c)|"atoz"|Exact|
+|A to Z|![AtoZ](https://github.com/user-attachments/assets/7a304692-4d44-40b0-91e3-da43b6afe51c)|"a2z"|Exact|
+|A to Z|![AtoZ](https://github.com/user-attachments/assets/7a304692-4d44-40b0-91e3-da43b6afe51c)|"a-z"|Exact|
+|A to Z|![AtoZ](https://github.com/user-attachments/assets/7a304692-4d44-40b0-91e3-da43b6afe51c)|"a - z"|Exact|
+|A to Z|![AtoZ](https://github.com/user-attachments/assets/7a304692-4d44-40b0-91e3-da43b6afe51c)|"alphabet"|Exact|
 |Adult|![adult](https://github.com/user-attachments/assets/5299bef2-bbcd-4b7a-934a-3d3e4e092655)|"adult"|Exact|
 |Adult|![adult](https://github.com/user-attachments/assets/5299bef2-bbcd-4b7a-934a-3d3e4e092655)|"over 18"|Exact|
 |Atari|![Atari](https://github.com/user-attachments/assets/0d473f6f-09e1-4fbb-88d6-089227893c4b)|"atari"|Exact|
@@ -82,6 +88,8 @@ The text is anywhere in the playlist name. ("added" will match Just Added, Recen
 |VR<sup>6</sup>|![VR](https://github.com/user-attachments/assets/e58b1ea0-eb56-4799-989a-e1e2b39e94ab)|"vr"|Exact|
 |Wiliams|![Williams](https://github.com/user-attachments/assets/3277154b-2627-4ab3-8efb-90952c18f0b5)|"williams"|Exact|
 |Zaccaria|![Zaccaria](https://github.com/user-attachments/assets/e30886f1-b3e1-4d00-96c5-b875566a4554)|"zaccaria"|Exact|
+
+
 
 
 
