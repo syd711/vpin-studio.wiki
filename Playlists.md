@@ -19,6 +19,7 @@ The text is anywhere in the playlist name. ("added" will match Just Added, Recen
 
 |Title|Icon| Match Text| Match Type|
 |---|---|---|---|
+|#|![music-accidental-sharp](https://github.com/user-attachments/assets/1abf3982-5ea4-40a3-ab7e-88d822728fcf)|"#"|Anywhere|
 |00s|![Aughts](https://github.com/user-attachments/assets/e5d65fac-6b8c-4a99-b28b-f8b2c786c6de)|"00"|Prefix|
 |00s|![Aughts](https://github.com/user-attachments/assets/e5d65fac-6b8c-4a99-b28b-f8b2c786c6de)|"aught"|Prefix|
 |50s|![Fifties](https://github.com/user-attachments/assets/c1c585dd-b28b-484e-827f-0e5d100421a2)|"50"|Prefix|
