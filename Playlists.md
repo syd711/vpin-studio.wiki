@@ -20,17 +20,19 @@ The text is anywhere in the playlist name. ("added" will match Just Added, Recen
 |Title|Icon| Match Text| Match Type|
 |---|---|---|---|
 |#|![music-accidental-sharp](https://github.com/user-attachments/assets/1abf3982-5ea4-40a3-ab7e-88d822728fcf)|"#"|Anywhere|
-|00s|![Aughts](https://github.com/user-attachments/assets/e5d65fac-6b8c-4a99-b28b-f8b2c786c6de)|"00"|Prefix|
+|00s|![Aughts](https://github.com/user-attachments/assets/e5d65fac-6b8c-4a99-b28b-f8b2c786c6de)|"00"|Anywhere|
 |00s|![Aughts](https://github.com/user-attachments/assets/e5d65fac-6b8c-4a99-b28b-f8b2c786c6de)|"aught"|Prefix|
-|50s|![Fifties](https://github.com/user-attachments/assets/c1c585dd-b28b-484e-827f-0e5d100421a2)|"50"|Prefix|
+|10s|![10s](https://github.com/user-attachments/assets/a44cab3b-f7a6-4176-82c8-8b88f5f46bb8)|"10"|Anywhere|
+|10s|![10s](https://github.com/user-attachments/assets/a44cab3b-f7a6-4176-82c8-8b88f5f46bb8)|"tens"|Prefix|
+|50s|![Fifties](https://github.com/user-attachments/assets/c1c585dd-b28b-484e-827f-0e5d100421a2)|"50"|Anywhere|
 |50s|![Fifties](https://github.com/user-attachments/assets/c1c585dd-b28b-484e-827f-0e5d100421a2)|"fift"|Prefix|
-|60s|![Sixties](https://github.com/user-attachments/assets/13807a68-503c-4f8a-9f70-b63e24414cdd)|"60"|Prefix|
+|60s|![Sixties](https://github.com/user-attachments/assets/13807a68-503c-4f8a-9f70-b63e24414cdd)|"60"|Anywhere|
 |60s|![Sixties](https://github.com/user-attachments/assets/13807a68-503c-4f8a-9f70-b63e24414cdd)|"sixt"|Prefix|
-|70s|![Seventies](https://github.com/user-attachments/assets/b526011b-8bb4-465d-9c8e-02f2e037e477)|"70"|Prefix|
+|70s|![Seventies](https://github.com/user-attachments/assets/b526011b-8bb4-465d-9c8e-02f2e037e477)|"70"|Anywhere|
 |70s|![Seventies](https://github.com/user-attachments/assets/b526011b-8bb4-465d-9c8e-02f2e037e477)|"seven"|Prefix|
-|80s|![Eighties](https://github.com/user-attachments/assets/3f7722bc-c9a0-471b-8bdd-d6bac66c8e41)|"80"|Prefix|
+|80s|![Eighties](https://github.com/user-attachments/assets/3f7722bc-c9a0-471b-8bdd-d6bac66c8e41)|"80"|Anywhere|
 |80s|![Eighties](https://github.com/user-attachments/assets/3f7722bc-c9a0-471b-8bdd-d6bac66c8e41)|"eight"|Prefix|
-|90s|![Nineties](https://github.com/user-attachments/assets/357d9361-0a2e-42b4-a110-2f6615a2c6cc)|"90"|Prefix|
+|90s|![Nineties](https://github.com/user-attachments/assets/357d9361-0a2e-42b4-a110-2f6615a2c6cc)|"90"|Anywhere|
 |90s|![Nineties](https://github.com/user-attachments/assets/357d9361-0a2e-42b4-a110-2f6615a2c6cc)|"nine"|Prefix|
 |A to Z|![AtoZ](https://github.com/user-attachments/assets/7a304692-4d44-40b0-91e3-da43b6afe51c)|"a to z"|Exact|
 |A to Z|![AtoZ](https://github.com/user-attachments/assets/7a304692-4d44-40b0-91e3-da43b6afe51c)|"atoz"|Exact|
