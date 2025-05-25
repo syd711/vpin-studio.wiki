@@ -1,6 +1,7 @@
 ## [Welcome](https://github.com/syd711/vpin-studio/wiki)
 
 * [Download and Installation](https://github.com/syd711/vpin-studio/wiki#download--installation)
+     * [MacOS Install Instructions](https://github.com/syd711/vpin-studio/wiki/MacOS-Install-Instructions)
 * [Getting Started](https://github.com/syd711/vpin-studio/wiki#getting-started)
 * [Updates](https://github.com/syd711/vpin-studio/wiki#updates)
 * [Discord](https://github.com/syd711/vpin-studio/wiki#discord)
