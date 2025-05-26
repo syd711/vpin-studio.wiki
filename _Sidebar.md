@@ -30,7 +30,7 @@
 ## [Tables](https://github.com/syd711/vpin-studio/wiki/Tables)
 
 * [Table Overview Settings](https://github.com/syd711/vpin-studio/wiki/Table-Overview-Settings)
-* [Table Scans][(https://github.com/syd711/vpin-studio/wiki/Tables#table-scans)](https://github.com/syd711/vpin-studio/wiki/table-scans)
+* [Table Scans](https://github.com/syd711/vpin-studio/wiki/table-scans)
 * [Table Uploads](https://github.com/syd711/vpin-studio/wiki/Tables#table-uploads)
 * [Table Validations](https://github.com/syd711/vpin-studio/wiki/Table-Validations)
 * [Table Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager)
