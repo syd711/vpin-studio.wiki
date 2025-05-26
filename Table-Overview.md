@@ -18,7 +18,9 @@ A green check   See [Table Validations](https://github.com/syd711/vpin-studio/wi
 <u>**VPS Status**</u><Br>
 The first section will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is a match to a [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io) table selected in the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager). <BR>
 The second section will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is a match to a specific version of a table on [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io) selected in the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager). <BR>
-The third section indicates if there are asset updates available on [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io). Viewing the tooltip will display additional information. 
-<img width="75%" alt="VPS Status Updates Tooltip" src="https://github.com/user-attachments/assets/f5578cdb-a291-420b-ad15-41ee356dec81" />
-This indicator can be reset from the context (right-click) menu by selecting 
+The third section indicates if the table or assets have updates available on [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io). <BR> 
+Viewing the tooltip will display additional information. <BR>
+<img width="50%" alt="VPS Status Updates Tooltip" src="https://github.com/user-attachments/assets/f5578cdb-a291-420b-ad15-41ee356dec81" />
+
+This indicator can be reset from the context (right-click) menu by selecting "Reset VPS Updates".
 
