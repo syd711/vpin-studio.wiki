@@ -10,4 +10,4 @@ A green check   See [Table Validations](https://github.com/syd711/vpin-studio/wi
 
 **Display Name** - Displays the Screen Name field from the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager).
 
-**Version** - Displays the version number from the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager).
+**Version** - Displays the version number from the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager) and will have a green arrow if there is a differing version on the [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io).
