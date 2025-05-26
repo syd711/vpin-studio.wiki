@@ -28,7 +28,8 @@
 * [Maintenance Mode](https://github.com/syd711/vpin-studio/wiki/Connection-Manager#maintenance-mode)
 
 ## [Tables](https://github.com/syd711/vpin-studio/wiki/Tables)
-     * [Table Overview Settings](https://github.com/syd711/vpin-studio/wiki/Table-Overview-Settings)
+
+* [Table Overview Settings](https://github.com/syd711/vpin-studio/wiki/Table-Overview-Settings)
 * [Table Scans](https://github.com/syd711/vpin-studio/wiki/Tables#table-scans)
 * [Table Uploads](https://github.com/syd711/vpin-studio/wiki/Tables#table-uploads)
 * [Table Validations](https://github.com/syd711/vpin-studio/wiki/Tables#table-validations)
