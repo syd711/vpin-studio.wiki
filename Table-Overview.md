@@ -16,8 +16,8 @@ A green check   See [Table Validations](https://github.com/syd711/vpin-studio/wi
 
 
 <u>**VPS Status**</u><Br>
-The first section will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is a match to a [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io) table selected in the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager). <BR> <BR>
-The second section will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is a match to a specific version of a table on [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io) selected in the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager). <BR> <BR>
+The first section will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is a match to a [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io) table selected in the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager). The tooltip will show the matched table name.<BR> <BR> 
+The second section will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is a match to a specific version of a table on [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io) selected in the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager). The tooltip will show the matched VPS Table Version.<BR> <BR>
 The third section indicates if the table or assets have updates available on [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io). <BR> 
 Viewing the tooltip will display additional information. <BR>
 <img width="50%" alt="VPS Status Updates Tooltip" src="https://github.com/user-attachments/assets/f5578cdb-a291-420b-ad15-41ee356dec81" />
@@ -29,5 +29,17 @@ This can be used to pretend you are [John Green](https://www.wnycstudios.org/pod
 
 <u>**Playlists**</u><Br> 
 Displays the icons for the [playlists](https://github.com/syd711/vpin-studio/wiki/Playlists) this table is currently associated with. 
+
+<u>**Backglass**</u><Br> 
+Will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is a backglass file present. The tooltip will give the file name and location on the cabinet. 
+
+<u>**PUP Pack**</u><Br> 
+Will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is a PUP Pack folder present. The tooltip will give the PUP Pack folder location on the cabinet. 
+
+<u>**ALT Color**</u><Br> 
+Displays the type of ALT Color file if there is one present. Possible types are pal, serum, and pac. An icon will display <img width="50" alt="Screenshot 2025-05-26 at 7 52 10 PM" src="https://github.com/user-attachments/assets/a0eadf5e-624a-4a97-80d9-c929fe730fb3" /> to indicate if there is an updated ALT Color file availalable on [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io).<BR>
+
+
+
 
 
