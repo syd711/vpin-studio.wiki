@@ -27,4 +27,7 @@ This indicator can be reset from the context (right-click) menu by selecting "Re
 <u>**Rating**</u><Br> 
 This can be used to pretend you are [John Green](https://www.wnycstudios.org/podcasts/anthropocene-reviewed) and give a rating to the table on a 5-star scale.  
 
+<u>**Playlists**</u><Br> 
+Displays the icons for the [playlists](https://github.com/syd711/vpin-studio/wiki/Playlists) this table is currently associated with. 
+
 
