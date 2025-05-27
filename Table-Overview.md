@@ -6,7 +6,9 @@ _Table Overview Screen_
 ### Columns
 
 <u>**Status**</u><Br>The status column indicates the status relative to the screen validators that are configured.
-A green check   See [Table Validations](https://github.com/syd711/vpin-studio/wiki/Table-Validations) for more info. 
+A green check   See [Table Validations](https://github.com/syd711/vpin-studio/wiki/Table-Validations) for more info. A 
+<img width="26" alt="Screenshot 2025-05-27 at 8 15 37 AM" src="https://github.com/user-attachments/assets/626cdcbe-0075-4dc6-8083-66c112ce9013" /> indicates there is a comment for this table. 
+
 
 <u>**Display Name**</u><Br>Displays the Screen Name field from the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager).
 
