@@ -24,6 +24,9 @@ Viewing the tooltip will display additional information. <BR>
 
 This indicator can be reset from the context (right-click) menu by selecting "Reset VPS Updates".
 
+<u>**Patch Version**</u><Br>
+Displays the patch version number from the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager). 
+
 <u>**Rating**</u><Br> 
 This can be used to pretend you are [John Green](https://www.wnycstudios.org/podcasts/anthropocene-reviewed) and give a rating to the table on a 5-star scale.  
 
@@ -36,8 +39,30 @@ Will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="
 <u>**PUP Pack**</u><Br> 
 Will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is a PUP Pack folder present. The tooltip will give the PUP Pack folder location on the cabinet. 
 
+<u>**INI*</u><Br> 
+Will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is an INI file present. The tooltip will give the file name and location on the cabinet. 
+
+<u>**RES*</u><Br> 
+Will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is an RES file present. The tooltip will give the file name and location on the cabinet. 
+
+<u>**POV*</u><Br> 
+Will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is an POV file present. The tooltip will give the file name and location on the cabinet. 
+
+<u>**ALT Sound**</u><Br> 
+Will display a <img width="18" alt="Screenshot 2025-05-26 at 7 20 32 PM" src="https://github.com/user-attachments/assets/9d3d7f38-2d9b-4283-b3f2-09934b2a68b8" /> if there is an ALT Sound present. 
+
 <u>**ALT Color**</u><Br> 
 Displays the type of ALT Color file if there is one present. Possible types are pal, serum, and pac. An icon will display <img width="50" alt="Screenshot 2025-05-26 at 7 52 10 PM" src="https://github.com/user-attachments/assets/a0eadf5e-624a-4a97-80d9-c929fe730fb3" /> to indicate if there is an updated ALT Color file availalable on [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io).<BR>
+
+<u>**ROM**</u><Br> 
+Displays the ROM name for the table. 
+
+<u>**Highscore Type**</u><Br> 
+Displays 
+
+<u>**Date Added**</u><Br> 
+Displays the date the table was added to the database. 
+
 
 
 
