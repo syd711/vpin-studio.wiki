@@ -58,11 +58,23 @@ Displays the type of ALT Color file if there is one present. Possible types are 
 Displays the ROM name for the table. 
 
 <u>**Highscore Type**</u><Br> 
-Displays 
+Displays the type of storage used for the highscores of this table. More information about this is in [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores).
+
+<u>**Emulator**</u><Br>
+Displays the emulator used to play this table.
+
+<u>**PinVol**</u><Br>
+Displays the Primary and Secondary volume for this table if PinVol is installed and being used. The tooltip clarifies this further.<BR>
+<img width="187" alt="Screenshot 2025-05-26 at 8 07 59 PM" src="https://github.com/user-attachments/assets/18648909-8fe2-421a-bcf9-4a07a4e17887" />
+
+<u>**Launcher**</u><Br>
+Displays the currently configured launcher for this table. If an alternate launcher has been selected on the "Settings" tab of the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager), it will display here. Otherwise, the default launcher will display. 
 
 <u>**Date Added**</u><Br> 
 Displays the date the table was added to the database. 
 
+<u>**Comments**</u><Br> 
+Displays text that has been entered into the "Comments" tab of the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager).
 
 
 
