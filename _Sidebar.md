@@ -29,6 +29,7 @@
 
 ## [Tables](https://github.com/syd711/vpin-studio/wiki/Tables)
 
+* [Table Overview](https://github.com/syd711/vpin-studio/wiki/Table-Overview)
 * [Table Overview Settings](https://github.com/syd711/vpin-studio/wiki/Table-Overview-Settings)
 * [Table Scans](https://github.com/syd711/vpin-studio/wiki/table-scans)
 * [Table Uploads](https://github.com/syd711/vpin-studio/wiki/Tables#table-uploads)
