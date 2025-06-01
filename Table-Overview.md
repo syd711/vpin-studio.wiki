@@ -70,7 +70,7 @@ Displays the Primary and Secondary volume for this table if PinVol is installed 
 <img width="187" alt="Screenshot 2025-05-26 at 8 07 59 PM" src="https://github.com/user-attachments/assets/18648909-8fe2-421a-bcf9-4a07a4e17887" />
 
 <u>**Launcher**</u><Br>
-Displays the currently configured launcher for this table. If an alternate launcher has been selected on the "Settings" tab of the [Tabe Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager), it will display here. Otherwise, the default launcher will display. 
+Displays the currently configured launcher for this table. If an alternate launcher has been selected on the "Settings" tab of the [Table Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager), it will display here. Otherwise, the default launcher will display. 
 
 <u>**Date Added**</u><Br> 
 Displays the date the table was added to the database. 
