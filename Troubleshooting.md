@@ -6,7 +6,6 @@
 - [I have multiple VPX emulators, but Studio uses the wrong one!
 ](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#i-have-multiple-vpx-emulators-but-studio-uses-the-wrong-one)
 - [Updating the Studio does not work!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#updating-the-vpin-studio-does-not-work)
-- [How can I backup my VPin Studio installation?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-can-i-backup-my-vpin-studio-installation)
 - [The server is causing high cpu-usage by Windows Defender!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#the-server-is-causing-high-cpu-usage-by-windows-defender)
 - [Why are my tables/emulators are not detected?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#why-are-my-tablesemulators-not-detected)
 - [Why do my transparent highscore cards have a black background?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#why-do-my-transparent-highscore-cards-have-a-black-background)
@@ -72,16 +71,6 @@ Extract both zip filese inside the installation folder of the VPin Studio and ov
 
 **An update only consists of these two .exe files!**. 
 So whenever you need to update the client or the server, you only need to replace the .exe file.
-
-### How can I backup my VPin Studio installation?
-
-VPin Studio uses an sqlite database for storing all data and settings (the same database PinUP Popper is using). So all data is stored in the file **./resources/vpin-studio.db**. 
-You only have to keep this file as a backup of your system and can replace it, if you restored or recreated your VPin system. It will match with the PinUP Popper backup if that has been restored the same way.
-
-Additionally, you can create backups from the database in the **Server Settings**. The back up file will be written into the folder **resources/backups** of the server, where also the highscore backups are located. You should consider to backup these too.
-
-[[https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/backup.png]]
-
 
 
 ### The Server is causing high CPU usage by Windows Defender
