@@ -2,7 +2,7 @@
 
 - [Why does my Studio use so much CPU?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#why-does-the-studio-use-so-much-cpu)
 - [I got encoding problems on my highscore cards!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#i-got-encoding-problems-on-my-highscore-cards)
-- [How to change the background image for the maintenance mode?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-to-change-the-background-image-for-the-maintenance-mode)
+- [How to change the background video for the maintenance mode?](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-to-change-the-background-video-for-the-maintenance-mode)
 - [I have multiple VPX emulators, but Studio uses the wrong one!
 ](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#i-have-multiple-vpx-emulators-but-studio-uses-the-wrong-one)
 - [Updating the Studio does not work!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#updating-the-vpin-studio-does-not-work)
@@ -53,11 +53,12 @@ Additionally, make sure that the Popper screen you are using from Popper does re
 **The highscore cards are re-generated ~6 seconds after table exit and Popper will not refresh the score screen after that! You have to re-select the table after this time for this.**
 
 
-### How to change the background image for the maintenance mode?
+### How to change the background video for the maintenance mode?
 
-The image is located in the resources folder of the VPin Studio Server: "resources/maintenance.jpg"
-You can exchange the image with another one as long as the name is the same.
+The image/video is located in the resources folder of the VPin Studio Server: **resources/maintenance.jpg** or **resources/maintenance.mp4**
+You can exchange the image or video with another one as long as the name is the same.
 You can choose a higher or lower resolution too, the image will be scaled accordingly.
+Make sure to delete the video or image that should not be used, e.g. if you want to use an image only, delete the existing .mp4 file.
 
 
 ### I have multiple VPX emulators, but Studio uses the wrong one!
