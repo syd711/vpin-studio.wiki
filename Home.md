@@ -107,7 +107,7 @@ https://www.iscored.info/
 
 ### Virtual Pinball Spreadsheet
 
-<img src="https://virtual-pinball-spreadsheet.web.app/assets/vps%20logo.a05dfbbc.png" width="64" />
+<img src="https://virtualpinballspreadsheet.github.io/favicon.png" width="64" />
 
 https://virtual-pinball-spreadsheet.web.app/
 
