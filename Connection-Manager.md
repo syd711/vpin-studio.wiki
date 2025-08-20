@@ -17,7 +17,7 @@ The connections are stored automatically, so that you can re-connect with one cl
 
 ## Maintenance Mode
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/maintenance-btn?raw=true" width="700" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/maintenance-btn.png?raw=true" width="700" />
 
 _Maintenance Mode Button_
 
