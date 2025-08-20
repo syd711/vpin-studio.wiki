@@ -66,10 +66,11 @@
 
 * [Backup Files](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-files)
   * [Manifest Data](https://github.com/syd711/vpin-studio/wiki/Table-Backups#manifest-data)
-  * [Details](https://github.com/syd711/vpin-studio/wiki/Table-Backups#details)
+  * [Details](https://github.com/syd711/vpin-studio/wiki/Table-Backups#asset-details)
 * [Backup Download](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-download)
 * [Backup Upload](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-upload)
-* [Backup Restore](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-restore)
+* [Create Backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-create)
+* [Restore backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-restore)
 
 ## [System Manager](https://github.com/syd711/vpin-studio/wiki/System-Manager)
 * [Overview Tab](https://github.com/syd711/vpin-studio/wiki/System-Manager#overview)
