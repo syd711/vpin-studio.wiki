@@ -1,7 +1,17 @@
 The Studio comes with it's own backup manager for VPX files. The backup manager works independently from the frontend
 and can be used by PinUP Popper and PinballX/Y users.
 
+> Note that the backups are only allowed for private backups. DO NOT SHARE OR PUBLISH THESE ARCHIVES.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/overview.png" />
+
+_Backup Authentication Providers_
+
+
+
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/authentication-provider.png" />
+
 
 _Table Backups Overview_
 
