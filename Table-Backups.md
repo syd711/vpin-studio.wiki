@@ -1,9 +1,9 @@
-The term "table repository" is used here for the location where table backup files are stored.
-Table repositories can be found in the tables section on the **Table Repository** tab
+The Studio comes with it's own backup manager for VPX files. The backup manager works independently from the frontend
+and can be used by PinUP Popper and PinballX/Y users.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/overview.png" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/overview.png" />
 
-_Table Repository Overview_
+_Table Backups Overview_
 
 The VPin Studio Server has one default repository where table are exported to. It is located under *./resources/archives* in
 the installation folder of the VPin Studio Server.
