@@ -74,8 +74,9 @@
 * [Restore backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups#restore-backups)
 
 ## [System Manager](https://github.com/syd711/vpin-studio/wiki/System-Manager)
-* [Overview Tab](https://github.com/syd711/vpin-studio/wiki/System-Manager#overview)
-* [Component Tabs](https://github.com/syd711/vpin-studio/wiki/System-Manager#component-tabs)
+* [Updates](https://github.com/syd711/vpin-studio/wiki/System-Manager#updates)
+* [Emulators](https://github.com/syd711/vpin-studio/wiki/System-Manager#emulators)
+* [Screens](https://github.com/syd711/vpin-studio/wiki/System-Manager#screens)
 
 ## [Players](https://github.com/syd711/vpin-studio/wiki/Players)
 * [Build-In Players](https://github.com/syd711/vpin-studio/wiki/Players#build-in-players)
