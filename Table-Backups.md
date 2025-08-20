@@ -10,6 +10,9 @@ _Backups Overview_
 
 ## Authentication Providers
 
+Before backups can be used, you have to configure an authentication provider which can be VPU or VPF.
+The authentication against one of these portals ensures that you backups have a unique signature.
+This should ensure that backups are not shared to the public.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/authentication-provider.png" width="600" />
 
