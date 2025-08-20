@@ -21,7 +21,4 @@ open indicating the maintenance mode. When entered, all VPX and PinUP processes 
 When the maintenance mode is ended, the frontend will be restarted automatically.
 You can disable this setting in the "Server Preferences" section.
 
-> You can exchange the maintenance screen by replacing the corresponding image in the **resources** folder of the server installation.
-
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/resources/maintenance.jpg?raw=true" width="400" />
+> You can exchange the maintenance video by replacing the corresponding video file in the **resources** folder of the server installation.
