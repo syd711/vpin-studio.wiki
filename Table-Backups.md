@@ -25,7 +25,7 @@ The VPin Studio Server has one default backup folder where tables are exported t
 the installation folder of the VPin Studio Server.
 When the repository view is opened, this repository is selected by default:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/default-repository.png" width="500"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/default-repository.png" width="600"/>
 
 _Default Backup Folder_
 
