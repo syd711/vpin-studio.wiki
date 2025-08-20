@@ -9,6 +9,8 @@ Use the "Refresh Version Information" button to fetch the latest artifacts and c
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/overview.png?raw=true" width="800" />
 
+_System Manager Updates Overview_
+
 ### Component Tabs
 
 The component tabs sharing the same functionalities. The most important feature is that the latest
@@ -20,3 +22,22 @@ Github artifacts from the component can be compared to your local installation. 
 
 Depending on the component, green system buttons are shown that open tools from these components.
 So they are only enabled, when you work on the cabinet, not remote.
+
+
+## Emulators
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/emulator-manager.png?raw=true" width="800" />
+
+_Emulators_
+
+## Screens
+
+**EXPERIMENTAL**
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/screens-manager.png?raw=true" width="800" />
+
+_Screens View_
+
+The screens view is an experimental view that shows all screen configuration of your frontend.
+It should help you detecting screen configuration issues.
+
