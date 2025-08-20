@@ -1,6 +1,6 @@
 The VPin Studio's "System Manager" gives you an overview about the different software components that are usually used on VPin.
 
-## Overview 
+## Updates 
 
 The overview page shows a summary of all components and their installed and a available versions.
 If the section shows question marks, you installation does not match with the latest artifacts available on Github.
@@ -9,7 +9,7 @@ Use the "Refresh Version Information" button to fetch the latest artifacts and c
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/overview.png?raw=true" width="800" />
 
-## Component Tabs
+### Component Tabs
 
 The component tabs sharing the same functionalities. The most important feature is that the latest
 Github artifacts from the component can be compared to your local installation. Additionally, you can simulate or execute updates.
