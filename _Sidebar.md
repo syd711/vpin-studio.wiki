@@ -64,13 +64,14 @@
   
 ### [Table Backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups)
 
-* [Backup Files](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-files)
-  * [Manifest Data](https://github.com/syd711/vpin-studio/wiki/Table-Backups#manifest-data)
+* [Authentication Providers](https://github.com/syd711/vpin-studio/wiki/Table-Backups#authentication-providers)
+* [Backup Folders](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-folders)
+  * [Highscores](https://github.com/syd711/vpin-studio/wiki/Table-Backups#highscores)
+  * [Table Meta Data](https://github.com/syd711/vpin-studio/wiki/Table-Backups#table-meta-data)
   * [Details](https://github.com/syd711/vpin-studio/wiki/Table-Backups#asset-details)
-* [Backup Download](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-download)
-* [Backup Upload](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-upload)
-* [Create Backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-create)
-* [Restore backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-restore)
+* [Backup Download](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-upload)
+* [Create Backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups#create-backups)
+* [Restore backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups#restore-backups)
 
 ## [System Manager](https://github.com/syd711/vpin-studio/wiki/System-Manager)
 * [Overview Tab](https://github.com/syd711/vpin-studio/wiki/System-Manager#overview)
