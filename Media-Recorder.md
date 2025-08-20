@@ -15,7 +15,7 @@ So once a recording is started for a game, all selected virtual screens of the g
 The recording is tracked by a modal dialog, so right now you can't execute the recording in the background.
 That is due to the problem that the database of the frontend can't be accessed in parallel and therefore this should protect the recording process.
 
-<img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/recorder-dialog.png" width="600" />
+<img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/recorder-dialog.png" width="700" />
 
 ## In-Game Recorder
 
