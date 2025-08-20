@@ -39,7 +39,6 @@
 * [Backglass Manager](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#backglass-manager)
 * [Table Versions](https://github.com/syd711/vpin-studio/wiki/Tables#table-versions)
 * [Table Script Inspection](https://github.com/syd711/vpin-studio/wiki/Tables#table-script-inspection)
-* [Table Backup](https://github.com/syd711/vpin-studio/wiki/Tables#table-backup)
 * [Tables Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar)
   * [Table Media](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#table-media)
   * [Backglass](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#directb2s)  
