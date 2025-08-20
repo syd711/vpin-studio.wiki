@@ -12,10 +12,14 @@ So once a recording is started for a game, all selected virtual screens of the g
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/recorder.png" width="800" />
 
+_Media Recorder Overview_
+
 The recording is tracked by a modal dialog, so right now you can't execute the recording in the background.
 That is due to the problem that the database of the frontend can't be accessed in parallel and therefore this should protect the recording process.
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/recorder-dialog.png" width="700" />
+
+_Recorder Dialog_
 
 ## In-Game Recorder
 
@@ -25,13 +29,18 @@ So pressing the recording will not immediately start the recording but will be d
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/preferences/controller-bindings.png" width="500" />
 
+_Controller Bindings for Recordings_
+
 To trigger in the in-game recording, the corresponding key must be mapped in the controller bindings of the Studio.
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/in-game-setting.png" width="500" />
+
+_In-Game Settings_
 
 Note that under the **Notification** settings, additional notifications can be enabled to indicate the start and end of in-game recordings.
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/notifications.png" width="500" />
 
+_Recording Notification Settings_
 
 
