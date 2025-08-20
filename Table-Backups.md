@@ -11,7 +11,7 @@ _Backups Overview_
 ## Authentication Providers
 
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/authentication-provider.png" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/authentication-provider.png" width="500" />
 
 _Authentication Provider_
 
