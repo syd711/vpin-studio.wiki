@@ -120,11 +120,3 @@ Personally, I prefer **Visual Studio** for VBS file editing, but you can simply 
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/script-editor.png?raw=true" width="800" />
 
-## Table Backup
-
-__Outdated: The current backup support is provided by VPBM.__
-
-The table overview has a button to backup tables into the tables repository manager.
-More about the table import and backup and the table repositories can be found in the [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories) section.
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-export.png?raw=true" width="600" />
