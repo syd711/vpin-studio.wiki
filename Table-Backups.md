@@ -51,15 +51,15 @@ The Studio supports the creation of backups and restoring all the following high
 - VPReg.stg highscore entries
 - NVRam highscore files
 
-### Manifest Data
+### Table Meta Data
 
 For backup contains an additional JSON file contains the metadata of the table.
 This metadata contains the complete game info (manifest) which will be written to PinUP Popper when the archive is imported.
 The backup details view shows the details of the manifest data:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/manifest.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/table-details.png" width="600" />
 
-_Backup Manifest Data_
+_Table Meta Data_
 
 ### Details
 
