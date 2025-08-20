@@ -4,16 +4,14 @@ and can be used by PinUP Popper and PinballX/Y users.
 > Note that the backups are only allowed for private backups. DO NOT SHARE OR PUBLISH THESE ARCHIVES.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/overview.png" />
+_Backups Overview_
 
-_Backup Authentication Providers_
 
-
+## Authentication Providers
 
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/authentication-provider.png" />
-
-
-_Table Backups Overview_
+_Authentication Provider_
 
 The VPin Studio Server has one default repository where table are exported to. It is located under *./resources/archives* in
 the installation folder of the VPin Studio Server.
