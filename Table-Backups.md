@@ -80,7 +80,7 @@ or use the [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Mana
 
 _Backup Upload_
 
-## Create Backup
+## Create Backups
 
 Backup can be triggered from the table overview. You can bulk backup a set of tables via multi-selection.
 Once the backup is started, you will noticed that the tables are backed-up one after another. 
@@ -88,7 +88,7 @@ The progress can be seen in the jobs drop-down menu in the upper right corner of
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/backup.png" width="600" />
 
-## Backup Restore
+## Restore Backups
 
 Restoring a backup is pretty self-explaining. You only need to determine the emulator and the assets that should be restored.
 Once the restoring is triggered, the job is triggered to unpack the backup.
