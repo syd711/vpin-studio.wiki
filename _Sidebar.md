@@ -62,15 +62,14 @@
 * [Table Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder#recording-tables)
 * [In-Game Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder#in-game-recorder)
   
-### [Table Backups](https://github.com/syd711/vpin-studio/wiki/Table-Repositories)
+### [Table Backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups)
 
-* [Backup Files](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-files)
-  * [Manifest Data](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#manifest-data)
-  * [Details](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#details)
-* [Backup Download](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-download)
-* [Backup Upload](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-upload)
-* [Backup Restore](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#backup-restore)
-* [HTTP Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories#http-repositories-experimental)
+* [Backup Files](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-files)
+  * [Manifest Data](https://github.com/syd711/vpin-studio/wiki/Table-Backups#manifest-data)
+  * [Details](https://github.com/syd711/vpin-studio/wiki/Table-Backups#details)
+* [Backup Download](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-download)
+* [Backup Upload](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-upload)
+* [Backup Restore](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-restore)
 
 ## [System Manager](https://github.com/syd711/vpin-studio/wiki/System-Manager)
 * [Overview Tab](https://github.com/syd711/vpin-studio/wiki/System-Manager#overview)
