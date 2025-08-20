@@ -10,10 +10,16 @@ or the "Disconnect" button is pressed, the connection manager window is visible 
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/remote/connection-manager.png?raw=true" width="700" />
 
+_Connection Manager_
+
 You can create additional connections here by entering the matching IP of the cabinet the Studio should connect to.
 The connections are stored automatically, so that you can re-connect with one click the next time.
 
 ## Maintenance Mode
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/maintenance-btn?raw=true" width="700" />
+
+_Maintenance Mode Button_
 
 The maintenance mode can only be used when the VPin Studio is used from remote. If enabled, a full screen window will
 open indicating the maintenance mode. When entered, all VPX and PinUP processes will be terminated.
