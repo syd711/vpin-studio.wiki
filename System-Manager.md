@@ -18,21 +18,5 @@ Github artifacts from the component can be compared to your local installation. 
 
 **If the installation button is disabled, check the button tooltip. Some updates can only be performend on the cabinet!**
 
-Below a list of screenshot for the different components are shown.
 Depending on the component, green system buttons are shown that open tools from these components.
 So they are only enabled, when you work on the cabinet, not remote.
-
-### Visual Pinball
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/vpx.png?raw=true" width="800" />
-
-### VPin MAME
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/mame.png?raw=true" width="800" />
-
-### B2S Server
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/b2s.png?raw=true" width="800" />
-
-### Freezy
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/freezy.png?raw=true" width="800" />
-
-### FlexDMD
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/flexdmd.png?raw=true" width="800" />
