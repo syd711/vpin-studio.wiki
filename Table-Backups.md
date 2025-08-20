@@ -61,32 +61,14 @@ The backup details view shows the details of the manifest data:
 
 _Table Meta Data_
 
-### Details
+### Asset Details
 
 Additionally, the archive descriptor file contains information about it's own size and which assets have been added to the backup.
 This way, the user knows what the file contains before executing the actual import.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/details.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/asset-details.png" width="600" />
 
-_Archive File Details_
-
-
-## Bundle Download
-
-HTTP based repositores support the browsing of backups that can be downloaded from a server (e.g. your NAS) into your 
-local repository and also can be directly installed afterwards.
-
-You can selected multiple table archives and "bundle" them into one archive. 
-You can upload this bundle to your webserver later on.
-
-**Note that throught the _Export Host Id_ the table archives are bound to a table.**
-
-You can not distribute tables to other people this way!
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/download.png" width="800" />
-
-_Backup HTTP Download_
-
+_Backup Asset Details_
 
 ## Backup Upload
 
@@ -94,13 +76,13 @@ If you want to transfer backup files from one PC/VPin to another (e.g. prepage a
 you can use the upload function to upload backup files into the default repository. You can install the table afterwards
 or use the [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager) to install them out of PinUP Popper.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/upload.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/upload.png" width="600" />
 
 _Backup Upload_
 
 ## Backup Restore
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/install.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/install.png" width="600" />
 
 _Backup Restore_
 
