@@ -82,18 +82,11 @@ _Backup Upload_
 
 ## Backup Restore
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/install.png" width="600" />
+Restoring a backup is pretty self-explaining. You only need to determine the emulator and the assets that should be restored.
+Once the restoring is triggered, the job is triggered to unpack the backup.
+**Note that you have to refresh the table overview in order for the restored table to appear!**
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/restore.png" width="600" />
 
 _Backup Restore_
-
-
-## HTTP Repositories (Experimental)
-
-The preferences of the VPin Studio supports the configuration of additional table repositories.
-The idea of these repositories are, to provide backup locations for your tables on other servers or to prepare new table installations on another PCs to install these on your cabinet later on.
-
-The preferences for table repositories can be found in the preferences section: 
-[Table Repository Settings](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#repositories)
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/repositories.png" width="600" />
 
