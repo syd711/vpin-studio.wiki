@@ -26,6 +26,8 @@ So they are only enabled, when you work on the cabinet, not remote.
 
 ## Emulators
 
+_...still work in progress_
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/emulator-manager.png?raw=true" width="800" />
 
 _Emulators_
