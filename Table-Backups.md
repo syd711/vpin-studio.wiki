@@ -13,20 +13,31 @@ _Backups Overview_
 Before backups can be used, you have to configure an authentication provider which can be VPU or VPF.
 The authentication against one of these portals ensures that you backups have a unique signature.
 This should ensure that backups are not shared to the public.
+Once one of the providers is configured, all backup options are available.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/authentication-provider.png" width="600" />
 
-_Authentication Provider_
+_Authentication Provider Selection_
 
-The VPin Studio Server has one default repository where table are exported to. It is located under *./resources/archives* in
+## Backup Folders
+
+The VPin Studio Server has one default backup folder where tables are exported to. It is located under *./resources/vpa* in
 the installation folder of the VPin Studio Server.
 When the repository view is opened, this repository is selected by default:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/repositories/default-repository.png" width="500"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/default-repository.png" width="500"/>
 
-_Authentication Provider Selection_
+_Default Backup Folder_
 
-Once one of the providers is configured, all backup options are available.
+Additional backup folders can be configured in the preferences. The default folder is also listed there, but is not configurable.
+But if you plan to copy you backups to an USB stick, you can add the device data there and the Studio will detect the new backup location
+on reload in the backup manager.
+
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/backup-folders.png" width="600"/>
+
+_Backup Folder Management_
+
 
 ## Backup Tables
 
