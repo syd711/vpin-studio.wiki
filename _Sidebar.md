@@ -36,7 +36,6 @@
 * [Table Validations](https://github.com/syd711/vpin-studio/wiki/Table-Validations)
 * [Table Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager)
 * [Table Asset Manager](https://github.com/syd711/vpin-studio/wiki/Table-Asset-Manager)
-* [Backglass Manager](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#backglass-manager)
 * [Table Versions](https://github.com/syd711/vpin-studio/wiki/Tables#table-versions)
 * [Table Script Inspection](https://github.com/syd711/vpin-studio/wiki/Tables#table-script-inspection)
 * [Tables Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar)
