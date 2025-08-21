@@ -53,7 +53,7 @@
   * [VPin Mame](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#vpin-mame)  
   * [Virtual Pinball Spreadsheet](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#virtual-pinball-spreadsheet)  
 
-### [Backglass Manager] (https://github.com/syd711/vpin-studio/wiki/Backglass-Manager)
+### [Backglass Manager](https://github.com/syd711/vpin-studio/wiki/Backglass-Manager)
 
 ### [Playlists](https://github.com/syd711/vpin-studio/wiki/Playlists)
 
