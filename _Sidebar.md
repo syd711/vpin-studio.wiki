@@ -128,13 +128,12 @@
 
 ## [Highscore Cards](https://github.com/syd711/vpin-studio/wiki/Highscore-Cards)
 
-## [Preferences](https://github.com/syd711/vpin-studio/wiki/Preferences)
+## [Preferences](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences)
 
-* [VPin Studio Preferences](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences)
-  * [Client Settings](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences)
-  * [Server Settings](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#server-settings)
-  * [Overlay and Pause Menu](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#overlay--pause-menu-settings)
-  * [Repositories](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#repositories)
+* [Client Settings](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences)
+* [Server Settings](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#server-settings)
+* [Overlay and Pause Menu](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#overlay--pause-menu-settings)
+* [Repositories](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#repositories)
 * [3rd Party Preferences](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences)
   * [Backglass Server](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#backglass-server)
   * [Direct Output Framework](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#direct-output-framework)
