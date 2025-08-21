@@ -42,9 +42,3 @@ The global default settings for all MAME based settings can be setup here.
 If the settings are overwritten by the default settings, the values from this page are used.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/3rd/mame.png?raw=true" width="600" />
-
-## Visual Pinball Backup Manager
-
-The settings for the backup manager VPBM.
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/3rd/vpbm.png?raw=true" width="600" />
