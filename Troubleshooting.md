@@ -16,6 +16,7 @@
 - [The Visual Pinball Backup Manager (VPBM) does not find a .net installation](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#the-visual-pinball-backup-managervpbm-does-not-find-a-net-installation)
 - [ROM based highscores are not resolved!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#rom-based-highscores-are-not-resolved)
 - [My highscores are not submitted to the iScored Game Room!](https://github.com/syd711/vpin-studio/wiki/iScored#my-highscores-are-not-submitted-to-the-iscored-game-room)
+- [Hot to fix the auto-start of the VPin Studio Server](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-to-fix-the-auto-startup-of-the-vpin-server)
 
 ### Why does the Studio use so much CPU?
 
