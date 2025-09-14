@@ -187,7 +187,7 @@ If the file does not exist or is broken, download a clean copy here: https://git
 
 ## How to fix the auto-startup of the VPin Server
 
-In case the VPin Server does not start automatically usually, usually a critical error happened during the startup. But here might be cases where the registration for the autostart has failed. You can fix this problem manually on your cabinet by executing the following steps:
+In case the VPin Server does not start automatically, usually a critical error happened during the startup. But there might be cases where the registration for the autostart has failed (when there is not autostart entry in the autostart list of the task-manager). You can fix this problem manually on your cabinet by executing the following steps:
 
 - Press `Windows+R`
 - Enter the command `shell:startup` and press `Enter`
