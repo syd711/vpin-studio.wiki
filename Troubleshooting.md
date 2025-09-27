@@ -194,3 +194,7 @@ In case the VPin Server does not start automatically, usually a critical error h
 - The autostart folder of the cabinet users opens, copy the file `VPin-Studio-Server.bat` which is located in the installation directory of VPin-Studio into that folder.
 
 The VPin-Studio Server should launch then on the next reboot.
+
+## My dialogs are too small, the close button is not visible!
+
+Because the dialog size and position is always persisted, it may happen after updates that dialogs become too small. This happens because functionality of a dialog has been extended or redesigned and requires more space. The workaround here is to delete the file **config/settings.properties**, located in the installation directory of the client. This will reset all dialogs and fixes the problem.
