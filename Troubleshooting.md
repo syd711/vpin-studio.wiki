@@ -198,4 +198,4 @@ The VPin-Studio Server should launch then on the next reboot.
 
 ## My dialogs are too small, the close button is not visible!
 
-Because the dialog size and position is always persisted, it may happen after updates that dialogs become too small. This happens because functionality of a dialog has been extended or redesigned and requires more space. The workaround here is to delete the file **config/settings.properties**, located in the installation directory of the client. This will reset all dialogs and fixes the problem.
+Because the dialog size and position is always persisted, it may happen after updates that dialogs become too small. This happens because functionality of a dialog has been extended or redesigned and requires more space. The workaround here is to delete the file **config/settings.properties**, located in the installation directory of the client. This will reset all dialogs and fixes the problem. **This fix is also applicable when the Studio window is not visible anymore, but shown in the taskbar.**
