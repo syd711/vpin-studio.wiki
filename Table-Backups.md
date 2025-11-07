@@ -98,3 +98,10 @@ Once the restoring is triggered, the job is triggered to unpack the backup.
 
 _Backup Restore_
 
+The question raises how the files are extracted and if existing files are overwritten. The sections below describe more detailled how files are written.
+
+### .vpx Files
+
+The .vpx file is the base of every backup. Without it, no backup is created. Note that the Studio supports creating backups from .vpx files that are located in a subfolder. So when you backup a table from a subfolder, it will be restored this way too.
+
+### .directb2s Files
