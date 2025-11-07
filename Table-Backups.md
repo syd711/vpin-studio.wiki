@@ -98,10 +98,37 @@ Once the restoring is triggered, the job is triggered to unpack the backup.
 
 _Backup Restore_
 
-The question raises how the files are extracted and if existing files are overwritten. The sections below describe more detailled how files are written.
+## File Details
+
+The question raises how the files are restored and if existing files are overwritten. The sections below describe more detailled how files are written.
+In general, restoring backup behaves the same way the upload .vpx files dialog does. It uses the "upload and import" strategy which will avoid overwriting existing game files and will create a copy instead.
 
 ### .vpx Files
 
 The .vpx file is the base of every backup. Without it, no backup is created. Note that the Studio supports creating backups from .vpx files that are located in a subfolder. So when you backup a table from a subfolder, it will be restored this way too.
 
 ### .directb2s Files
+
+The Studio supports multiple .directb2s files for tables. During a backup, all .directb2s files will be added to the backup and all will be restored.
+
+### .ini, .pov, .res Files
+
+These file types must reside next to the .vpx file and must have the same name. They will be backed up and restored together with the VPX file.
+
+### VPinMAME Settings
+
+The VPinMAME settings for a game will be exported in JSON format and added to the backup. When a backup is restored, the entries will be written into the windows registry too.
+
+### ALIAS Mappings
+
+Aliased ROM names will be backed up and restored too, when a corresponding entry has been found in the MAME settings.
+
+### B2STableSettings.xml
+
+The B2STableSettings.xml file is usually located in the "Tables" folder of VPX and contains additional configurations for the backglass server. It contains global configuration settings and table specific ones. By default, the backglass server assumes that this file is located next to the .vpx file that is executed. The Studio will check this when a table is backed up:
+- When the default B2STableSettings.xml file contains a setting for the table, the settings are backed up and restored.
+- When the .vpx file is located inside a subfolder, the B2STableSettings.xml file itself is added to the backup and restored too.
+
+### NVRam and ROMs
+
+The files will be backed up and restored too, when the corresponding files have been found - depending on the ROM name that is set.
