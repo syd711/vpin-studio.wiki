@@ -132,3 +132,8 @@ The B2STableSettings.xml file is usually located in the "Tables" folder of VPX a
 ### NVRam and ROMs
 
 The files will be backed up and restored too, when the corresponding files have been found - depending on the ROM name that is set.
+
+## Music
+
+Music files are difficult to backup. The audio files for a table may be located directly in the "music" folder of VPX or a subfolder of it.
+Note that only subfolders of the "music" folder are backed up. So in general, it is a good strategy to have separate backup of the VPX installation anyway.
