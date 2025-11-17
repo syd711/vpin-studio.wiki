@@ -89,3 +89,4 @@ The highscore submission to iScored may fail for various reasons.
 
 For an easier troubleshooting, go to the table overview and select **Event Log** from the table you want to check the highscore for.
 It will show the log of the last "session" with this table and should reveal why or why not a score was posted to iScored.
+<img width="760" height="542" alt="image" src="https://github.com/user-attachments/assets/e41b4708-59bc-49b6-9e72-8e418d2c876b" />
