@@ -82,6 +82,7 @@ iScored allows a player to submit multiple scores. If you want to multi-score su
 ## My highscores are not submitted to the iScored Game Room!
 
 The highscore submission to iScored may fail for various reasons. 
+- You must have created a player in the players section. **This player must have the initials of your highscore.**
 - You need to create a new highscore. So once you see the highscore on the newly generated highscore card or you see the corresponding notification on table exit, the iScored highscore submission is triggered too.
 - The highscore submission to iScored is skipped if you already have a higher score on the Game Room board **and** the multi-scoring is not enabled (default)...
 - **or** the highscore submission to iScored is skipped if only a single score submission is allowed.
