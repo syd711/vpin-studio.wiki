@@ -193,7 +193,7 @@ In case the VPin Server does not start automatically, usually a critical error h
 - Press `Windows+R`
 - Enter the command `shell:startup` and press `Enter`
 - The autostart folder of the cabinet users opens, copy the file `VPin-Studio-Server.bat` which is located in the installation directory of VPin-Studio into that folder.
-- Make sure that the vie `server.vbs` is located in the installation folder of the server. If not, create a new file and paste the code below into it:
+- Make sure that the file `server.vbs` is located in the installation folder of the server. If not, create a new file and paste the code below into it:
 
 ```
 Dim WShell
@@ -202,7 +202,7 @@ WShell.CurrentDirectory = "C:\vPinball\VPin-Studio\."
 WShell.Run "VPin-Studio-Server.exe", 0
 Set WShell = Nothing
 ```
-
+- Ensure that the path inside it matches with your installation folder.
 
 The VPin-Studio Server should launch then on the next reboot.
 
