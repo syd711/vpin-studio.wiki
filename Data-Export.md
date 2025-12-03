@@ -22,6 +22,9 @@ the frontend (Popper/PinballX) that is configured for it.
 | escape |  |    The character used to escape characters for the CSV export, defaults to '\\'. |
 | emulatorId |   | If applied, only games for the given emulator will be exported. | 
 | gameId |   | If applied, only the game with the given id will be exported. |
+| filepath |   | Custom filename and path for export. This can include a path relative to the server, such as a network share.|
+| filetype |*html*/*csv*|(csv is default). HTML exports an HTML table with sortable columns and additional features. |
+
 
 
 
@@ -32,6 +35,7 @@ the frontend (Popper/PinballX) that is configured for it.
 - Download frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export/tables?source=frontend&gameId=3,17
 - Show frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17
 - Show frontend data for game with id '3' and '17' with delimiter '\*': [http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17&delimiter=,](http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17&delimiter=,)
+- Export all table data to HTML file on network share: http://localhost:8089/api/v1/export/tables?filepath=//share/path/to/webserver/tables.html&filetype=html
 
 
 ***
