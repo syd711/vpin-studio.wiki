@@ -37,6 +37,7 @@ the frontend (Popper/PinballX) that is configured for it.
 - Show frontend data for game with id '3' and '17' with delimiter '\*': [http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17&delimiter=,](http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17&delimiter=,)
 - Export all table data to HTML file on network share: http://localhost:8089/api/v1/export/tables?filepath=//share/path/to/webserver/tables.html&filetype=html
 <img width="1080" height="463" alt="Table Export" src="https://github.com/user-attachments/assets/605b3b62-482c-42e3-9ebf-9aafe04460e2" />
+
 ***
 
 
