@@ -23,7 +23,7 @@ the frontend (Popper/PinballX) that is configured for it.
 | emulatorId |   | If applied, only games for the given emulator will be exported. | 
 | gameId |   | If applied, only the game with the given id will be exported. |
 | filepath |   | Custom filename and path for export. This can include a path relative to the server, such as a network share.|
-| filetype |*html*/*csv*|(csv is default). HTML exports an HTML table with sortable columns and additional features. |
+| filetype |*html*/*csv*|(csv is default). HTML exports an HTML table with sortable columns and additional features. See image below. |
 
 
 
@@ -36,8 +36,7 @@ the frontend (Popper/PinballX) that is configured for it.
 - Show frontend data for game with id '3' and '17': http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17
 - Show frontend data for game with id '3' and '17' with delimiter '\*': [http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17&delimiter=,](http://localhost:8089/api/v1/export/tables/plain?source=frontend&gameId=3,17&delimiter=,)
 - Export all table data to HTML file on network share: http://localhost:8089/api/v1/export/tables?filepath=//share/path/to/webserver/tables.html&filetype=html
-
-
+<img width="1080" height="463" alt="Table Export" src="https://github.com/user-attachments/assets/605b3b62-482c-42e3-9ebf-9aafe04460e2" />
 ***
 
 
