@@ -184,6 +184,8 @@ In case no highscore is resolved for a ROM based table (where the highscore reso
 Check that you have a valid **pinemhi.ini** file located in the installation folder of the server in **<VPIN_STUDIO_INSTALLATION>/resources/pinemhi/**.
 If the file does not exist or is broken, download a clean copy here: https://github.com/syd711/vpin-studio/blob/main/resources/pinemhi/pinemhi.ini
 
+Another reason for the pinemhi not working is that a virus scanner blocks the **pinemhi.ini** file. You should exclude the VPin Studio installation from the virus scanner to solve other possible issues too: https://github.com/syd711/vpin-studio/wiki/Troubleshooting#the-server-is-causing-high-cpu-usage-by-windows-defender
+
 **The server needs to be restarted after the file has been replaced or updated!**.
 
 ## How to fix the auto-startup of the VPin Server
