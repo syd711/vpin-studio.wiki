@@ -1,6 +1,6 @@
 If you have received a dropbox download link with a test version of the VPin-Studio, please follow the steps below to install it.
 
-- Download the .zip file from the provivded link.
+- Download the .zip file from the provided link.
 - Shutdown the Studio client on the cabinet and all other remote clients.
 - Shutdown the VPin Studio Server via the tray icon in the Window taskbar on the cabinet.
 
