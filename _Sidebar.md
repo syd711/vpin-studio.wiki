@@ -21,6 +21,7 @@
 * [VPin Studio Server Status Updates](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Server-Status-Updates)
 * [Taking Screenshots](https://github.com/syd711/vpin-studio/wiki/Taking-Screenshots)
 * [Importing Visual Pinball Archives](https://github.com/syd711/vpin-studio/wiki/Importing-Visual-Pinball-Archives)
+* [How To Install Test Versions](https://github.com/syd711/vpin-studio/wiki/How-To-Install-Test-Versions)
 
 ## [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
 
