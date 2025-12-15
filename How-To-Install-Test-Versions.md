@@ -2,7 +2,7 @@ If you have received a dropbox download link with a test version of the VPin-Stu
 
 - Download the .zip file from the provided link.
 - Shutdown the Studio client on the cabinet and all other remote clients.
-- Shutdown the VPin Studio Server via the tray icon in the Window taskbar on the cabinet.
+- Shutdown the VPin Studio Server via the tray icon in the Windows taskbar on the cabinet.
 
   <img width="497" height="320" alt="image" src="https://github.com/user-attachments/assets/336658f6-410f-4432-9214-1ff4a4748bb4" />
 
