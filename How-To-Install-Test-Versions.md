@@ -9,5 +9,5 @@ If you have received a dropbox download link with a test version of the VPin-Stu
 - Extract the files from the downloaded .zip file.
 - Replace (!) the existing .exe files with the one in the installation folder of the VPin Studio.
 
-You can now double-click the **VPin-Studio-Server.exe** file to launch the server again. **It will be started windows**, but that's ok for now. During the next cabinet reboot, it will be launched minimized as usual again.
+You can now double-click the **VPin-Studio-Server.exe** file to launch the server again. **It will be started windowed**, but that's ok for now. During the next cabinet reboot, it will be launched minimized as usual again.
 
