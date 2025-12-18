@@ -50,7 +50,9 @@ _The VPin Studio Server Tray_
 
 - Download the corresponding zip file for the client or server (*VPin-Studio.zip* and *VPin-Studio-Server.zip*) from the [releases](https://github.com/syd711/vpin-studio/releases) page of this repository.
 
-- Unzip the zip file and restart the client or server.
+- Replace the corresponding files in the installation directory of the VPin Studio.
+- Restart the server by double-clicking on the **VPin-Studio-Server.exe** file. The server starts windows this way, but this should not bother you. Just minimize it afterwards.
+- Start the Studio client, it should connect to the new server instance now.
 
 ## Donate 
 
