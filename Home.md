@@ -54,6 +54,8 @@ _The VPin Studio Server Tray_
 - Restart the server by double-clicking on the **VPin-Studio-Server.exe** file. The server starts windows this way, but this should not bother you. Just minimize it afterwards.
 - Start the Studio client, it should connect to the new server instance now.
 
+**If the updater is broken you need to install the fixed version manually, so that (again) for the next version the updater works as expected.**
+
 ## Donate 
 
 Creating and maintaining the VPin Studio takes a lot of time and resources. Please consider donating through ko-fi.com to support the development.
