@@ -40,7 +40,7 @@ The Studio will indicate that a new update is available by showing a download bu
 
 ### Manual Updates
 
-If for some reason the update process failed, you can easily update the server or client manually:
+**If for some reason the update process failed or the automatic update is broken for the installed version, you can easily update the server or client manually**:
 
 - Terminate the VPin Studio Server. This can easily be done by right-clicking the Windows tray icon of the VPin Studio Server:
 
