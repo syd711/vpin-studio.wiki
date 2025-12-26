@@ -48,7 +48,7 @@ The Studio will indicate that a new update is available by showing a download bu
 
 _The VPin Studio Server Tray_
 
-- Download the corresponding zip file for the client or server (*VPin-Studio.zip* and *VPin-Studio-Server.zip*) from the [releases](https://github.com/syd711/vpin-studio/releases) page of this repository.
+- Download the corresponding zip file for the client or server (*VPin-Studio.zip* and *VPin-Studio-Server.zip*) from the [releases](https://github.com/syd711/vpin-studio/releases) page of this repository. **If not mentioned otherwise, it is sufficient to replace the VPin-Studio-Server.exe file, the client can then be updated automatically!**
 
 - Replace the corresponding files in the installation directory of the VPin Studio.
 - Restart the server by double-clicking on the **VPin-Studio-Server.exe** file. The server starts windows this way, but this should not bother you. Just minimize it afterwards.
