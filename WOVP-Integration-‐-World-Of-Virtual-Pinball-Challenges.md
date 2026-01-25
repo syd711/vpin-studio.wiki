@@ -68,4 +68,15 @@ Note that you do not need to add tables to the challenges yourself. The matching
 
 ## Table Mapping and Troubleshooting
 
+The matching between your tables and the tables that are competed on WOVP are linked by the Virtual Pinball Spreadsheet database: https://virtualpinballspreadsheet.github.io/
 
+In order to detect if your cabinet has the corresponding table installed, **the table needs to have the correct VPS mapping set!**
+Below you find an example for JP's Deadpool. The VPS mapping matches with the one on the WOVP website, therefore the table is automatically "activated" and part of the challenges.
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/fd00d686-6576-41d5-8cf6-3e88005b971a" />
+
+**If you have selected the correct VPS entry and your table is still not matching**, then you very likely have not downloaded the correct VPX file for this table. An additional check is performed on the script source of every table, if it matches with the one that is expected. 
+
+To sum this up. A table matches for the WOVP challenge if...
+- it has the correct VPS matching.
+- it has the correct table script / is the correct VPX file.
