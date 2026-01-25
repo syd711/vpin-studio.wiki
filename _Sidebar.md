@@ -128,13 +128,14 @@
 * [Table Subscriptions](https://github.com/syd711/vpin-studio/wiki/Competitions#table-subscriptions)
 
 ## [World Of Virtual Pinball Challenges](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges)
-* [https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#get-an-api-key](Get an API Key)
-* [https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#configure-wovp-in-studio](Configure WOVP in Studio)
-* [https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#configure-pause-menu](Configure Pause Menu)
-* [https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#real-dmd-support](Real DMD Support)
-* [https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#configure-challenged-tables](Configure Tables)
-* [https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#submit-scores](Submit Scores)
-* [https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#table-mapping-and-troubleshooting](Troubleshooting)
+
+* [Get an API Key](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#get-an-api-key)
+* [Configure WOVP in Studio](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#configure-wovp-in-studio)
+* [Configure Pause Menu](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#configure-pause-menu)
+* [Real DMD Support](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#real-dmd-support)
+* [Configure Tables](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#configure-challenged-tables)
+* [Submit Scores](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#submit-scores)
+* [Troubleshooting](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges#table-mapping-and-troubleshooting)
 
 ## [Highscore Cards](https://github.com/syd711/vpin-studio/wiki/Highscore-Cards)
 
