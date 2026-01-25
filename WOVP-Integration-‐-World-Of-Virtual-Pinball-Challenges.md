@@ -77,6 +77,14 @@ Below you find an example for JP's Deadpool. The VPS mapping matches with the on
 
 **If you have selected the correct VPS entry and your table is still not matching**, then you very likely have not downloaded the correct VPX file for this table. An additional check is performed on the script source of every table, if it matches with the one that is expected. 
 
+## Submit Scores
+
+Highscores are submitted by the pause menu. Sending them is very easy.
+**When you game is finished AND the highscore is visible on any screen, press the pause menu button**.
+The pause menu takes a screenshot then and shows it in the WOVP pause menu item entry.
+You can submit it from the by pressing the start button.
+
+
 To sum this up. A table matches for the WOVP challenge if...
 - it has the correct VPS matching.
 - it has the correct table script / is the correct VPX file.
