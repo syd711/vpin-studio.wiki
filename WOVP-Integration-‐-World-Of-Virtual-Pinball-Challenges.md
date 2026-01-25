@@ -66,6 +66,16 @@ Note that you do not need to add tables to the challenges yourself. The matching
 
 > **You can always press the reload button on the WOVP competitions view to synchronize the view again!**
 
+
+## Submit Scores
+
+Highscores are submitted by the pause menu. Sending them is very easy.
+**When you game is finished AND the highscore is visible on any screen, press the pause menu button**.
+The pause menu takes a screenshot then and shows it in the WOVP pause menu item entry.
+You can submit it from the by pressing the start button.
+If you have multiple players set up, you can also choose for which player you would like to submit the score for.
+
+
 ## Table Mapping and Troubleshooting
 
 The matching between your tables and the tables that are competed on WOVP are linked by the Virtual Pinball Spreadsheet database: https://virtualpinballspreadsheet.github.io/
@@ -76,13 +86,6 @@ Below you find an example for JP's Deadpool. The VPS mapping matches with the on
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/fd00d686-6576-41d5-8cf6-3e88005b971a" />
 
 **If you have selected the correct VPS entry and your table is still not matching**, then you very likely have not downloaded the correct VPX file for this table. An additional check is performed on the script source of every table, if it matches with the one that is expected. 
-
-## Submit Scores
-
-Highscores are submitted by the pause menu. Sending them is very easy.
-**When you game is finished AND the highscore is visible on any screen, press the pause menu button**.
-The pause menu takes a screenshot then and shows it in the WOVP pause menu item entry.
-You can submit it from the by pressing the start button.
 
 
 To sum this up. A table matches for the WOVP challenge if...
