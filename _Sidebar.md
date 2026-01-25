@@ -127,6 +127,8 @@
 * [Competition Badges](https://github.com/syd711/vpin-studio/wiki/Competitions#competition-badges)
 * [Table Subscriptions](https://github.com/syd711/vpin-studio/wiki/Competitions#table-subscriptions)
 
+## [World Of Virtual Pinball Challenges](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges)
+
 ## [Highscore Cards](https://github.com/syd711/vpin-studio/wiki/Highscore-Cards)
 
 ## [Preferences](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences)
