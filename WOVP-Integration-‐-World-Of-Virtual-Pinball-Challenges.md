@@ -27,8 +27,33 @@ When a table is used for a WOVP challenge and the scores are resetted, a backup 
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/8186766b-6b79-4cf1-872f-ee6719483580" />
 
-
-
 ## Configure Pause Menu
+
+You highcores are submitted via the Pause Menu. We need to configure these next.
+Note that you find a link to the "Pause Menu Preferences" also on the preferences page of WOVP.
+
+Before configuring the Pause Menu, make sure you have configured the controller bindings in the section **Controller Setup**.
+
+<img width="700"  alt="image" src="https://github.com/user-attachments/assets/8fee5271-da7b-43a0-84fe-8470179d40de" />
+
+When configuring the Pause Menu, take care of the preferences how screenshots are taken.
+Depending on your setup, you may only want to take a screenshot of the primary window (desktop mode) or from all screens.
+The important thing here, is that the screen contains the highscore you achieved.
+
+> **Highscores are send to WOVP via screenshots. An AI analysis the screenshot for the numeric score value and submit them by identifying
+your account by the API key that was used.**
+
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/692819ff-3c3d-4b87-b18e-296e99587a0b" />
+
+## Real DMD Support
+
+If you have a read DMD on your cabinet, no screenshot can be taken from this of course.
+But thanks to the freezy DMD device software, the VPin Studio can grep grep the frames from the DMD and use these as screenshot.
+To allow the Studio to read these frame captures, you need to enable the network stream in the **DMD Device** preferences.
+You screenshots created in the pause menu should contain your DMD then too!
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/f60eda16-d259-4861-86f3-d1d55f4bff49" />
+
 
 ## Configure Challenged Tables
