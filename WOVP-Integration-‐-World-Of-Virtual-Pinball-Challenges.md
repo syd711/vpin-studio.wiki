@@ -57,3 +57,15 @@ You screenshots created in the pause menu should contain your DMD then too!
 
 
 ## Configure Challenged Tables
+
+Once everything is set up, you find the new competitions tab "WOVP competitions in the **Competition** area of the Studio.
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/450ed308-80e3-4f01-bddf-3388eae9f730" />
+
+Note that you do not need to add tables to the challenges yourself. The matching happens automatically and is explained in the next section.
+
+> **You can always press the reload button on the WOVP competitions view to synchronize the view again!**
+
+## Table Mapping and Troubleshooting
+
+
