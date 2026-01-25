@@ -1,0 +1,1 @@
+This articles describes how to setup the VPin Studio so that you can participate in World Of Virtual Pinball challenges.
