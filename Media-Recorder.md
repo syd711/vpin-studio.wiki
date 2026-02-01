@@ -49,5 +49,5 @@ In cause you are having troubles or stuttering during the recording, you can man
 
 E.g. the given examples are taken from users:
 
-- [NVENC encoder on Nvidia GPU]: `ffmpeg.exe -y -video_size [width]x[height] -offset_x [x] -offset_y [y] -rtbufsize 100M -f gdigrab -framerate 30 -t [duration] -draw_mouse 0 -i desktop -c:v libx264 -r 30 -preset ultrafast -tune zerolatency -crf 25 -pix_fmt yuv420p`
+- [30 FPS recording using NVENC / H.264]: `fmpeg.exe -y -video_size [width]x[height] -offset_x [x] -offset_y [y] -rtbufsize 150M -f gdigrab -framerate 30 -t [duration] -draw_mouse 0 -i desktop -c:v h264_nvenc -preset p4 -tune hq -rc vbr -cq 28 -b:v 5M -maxrate 7M -bufsize 7M -pix_fmt yuv420p`
 
