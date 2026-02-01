@@ -63,6 +63,7 @@
 
 * [Table Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder#recording-tables)
 * [In-Game Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder#in-game-recorder)
+* [Expert Settings](https://github.com/syd711/vpin-studio/wiki/Media-Recorder#expert-settings)
   
 ### [Table Backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups)
 
