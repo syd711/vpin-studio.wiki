@@ -109,9 +109,6 @@
 ## [iScored Integration](https://github.com/syd711/vpin-studio/wiki/iScored)
 
 ## [VPin Mania](https://github.com/syd711/vpin-studio/wiki/Mania)
-
-* [Cabinet Registration](https://github.com/syd711/vpin-studio/wiki/Friends-Menu#cabient-registration)
-
   
 
 ## [Dashboard / Overlay App](https://github.com/syd711/vpin-studio/wiki/Dashboard)
