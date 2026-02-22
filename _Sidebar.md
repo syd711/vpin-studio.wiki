@@ -59,6 +59,10 @@
 
 ### [Table Statistics](https://github.com/syd711/vpin-studio/wiki/Table-Statistics)
 
+### [VPXZ Files](https://github.com/syd711/vpin-studio/wiki/VPXZ-Files)
+  * [Bundle VPXZ Files](https://github.com/syd711/vpin-studio/wiki/VPXZ-Files#bundle-vpxz-files)  
+  * [Install VPXZ Files](https://github.com/syd711/vpin-studio/wiki/VPXZ-Files#install-vpxz-files)  
+
 ### [Media Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder)
 
 * [Table Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder#recording-tables)
