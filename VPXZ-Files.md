@@ -30,4 +30,10 @@ After pressing "Create" the vpxz file is bundled.
 
 ## Install VPXZ Files
 
+The installation of the vpxz files on your mobile device if pretty easy. You see in the bottom status bar if your device is connected.
+You can press then the "Install on Device" button and the file is uploaded and installed.
+The status icon for the vpzx file should switch to green, indicating that the installation was successful.
+
+**The table will be availabe on you device using the wheel icon of the table** and you should be able to play it.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/vpxz/vpxz-view.png?raw=true" width="800" />
