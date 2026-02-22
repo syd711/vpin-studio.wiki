@@ -28,6 +28,6 @@ After pressing "Create" the vpxz file is bundled.
 
 
 
-## Bundle VPXZ Files
+## Install VPXZ Files
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/vpxz/vpxz-view.png?raw=true" width="800" />
