@@ -60,6 +60,7 @@
 ### [Table Statistics](https://github.com/syd711/vpin-studio/wiki/Table-Statistics)
 
 ### [VPXZ Files](https://github.com/syd711/vpin-studio/wiki/VPXZ-Files)
+  * [Enable VPXZ File Support](https://github.com/syd711/vpin-studio/wiki/VPXZ-Files#enable-vpxz-file-support
   * [Bundle VPXZ Files](https://github.com/syd711/vpin-studio/wiki/VPXZ-Files#bundle-vpxz-files)  
   * [Install VPXZ Files](https://github.com/syd711/vpin-studio/wiki/VPXZ-Files#install-vpxz-files)  
 
