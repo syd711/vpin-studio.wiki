@@ -11,7 +11,6 @@ The services include:
 - global player rankings
 - global table highscore rankings
 - tables ranked by popularity
-- online tournaments
 
 This section describes these **services** in detail.
 
