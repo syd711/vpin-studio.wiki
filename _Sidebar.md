@@ -108,6 +108,8 @@
 
 ## [iScored Integration](https://github.com/syd711/vpin-studio/wiki/iScored)
 
+## [VR Support](https://github.com/syd711/vpin-studio/wiki/VR-Support)
+
 ## [VPin Mania](https://github.com/syd711/vpin-studio/wiki/Mania)
   
 
