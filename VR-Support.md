@@ -8,7 +8,7 @@ VPin Studio includes experimental VR mode support that allows you to run your pi
 
 The VR preferences panel is where you configure VR support for your cabinet. It is accessible from the main preferences dialog.
 
-![VR Preferences Panel](vr-preferences.png)
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/vr/vr-preferences.png?raw=true" width="650" />
 
 ### Enabling VR Support
 
@@ -37,7 +37,7 @@ The **Configure Controller Inputs** button opens the button recorder dialog, whe
 
 The toolbar contains a **VR Mode** toggle button that lets you enable or disable VR mode with a single click.
 
-![VR Mode Toolbar Button](vr-toolbar-button.png)
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/vr/vr-button.png?raw=true" width="450" />
 
 The button is only visible when VR support has been enabled in the VR preferences. Its icon changes color to reflect the current state:
 
@@ -54,7 +54,7 @@ Clicking the button triggers the full VR toggle sequence (see [What Happens When
 
 Each VPX emulator in the emulator settings panel has an additional **VR Launch Script** tab alongside the standard **Launch Script** and **Exit Script** tabs.
 
-![VR Launch Script Tab](vr-launch-script-tab.png)
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/vr/vr-emulator.png?raw=true" width="650" />
 
 This tab contains a script editor (identical in structure to the regular Launch Script tab) where you define the launch command used when VR mode is active. A typical VR launch script points VPinball X to a VR-specific executable or passes VR-specific command-line arguments.
 
