@@ -8,7 +8,7 @@ VPin Studio includes experimental VR mode support that allows you to run your pi
 
 The VR preferences panel is where you configure VR support for your cabinet. It is accessible from the main preferences dialog.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/vr/vr-settings.png?raw=true" width="650" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/vr/vr-settings.png?raw=true" width="750" />
 
 ### Enabling VR Support
 
