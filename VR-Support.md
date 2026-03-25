@@ -1,5 +1,3 @@
-# VR Mode
-
 VPin Studio includes experimental VR mode support that allows you to run your pinball tables in a VR headset. When VR mode is active, the application automatically swaps the emulator launch script and key configuration files so that VPinball X starts in VR rather than desktop mode.
 
 > **Note:** VR support is currently in an experimental state and requires additional testing. Use with care on production cabinets.
