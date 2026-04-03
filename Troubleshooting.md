@@ -18,7 +18,7 @@
 - [My highscores are not submitted to the iScored Game Room!](https://github.com/syd711/vpin-studio/wiki/iScored#my-highscores-are-not-submitted-to-the-iscored-game-room)
 - [Hot to fix the auto-start of the VPin Studio Server](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-to-fix-the-auto-startup-of-the-vpin-server)
 - [Some dialogs are too small and the close button is not visible!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#my-dialogs-are-too-small-the-close-button-is-not-visible)
-- [My VPinMAME folder is not resoled correctly]()
+- [My VPinMAME folder is not resoled correctly](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#my-vpinmame-folder-is-not-resolved-correctly)
 
 ### Why does the Studio use so much CPU?
 
