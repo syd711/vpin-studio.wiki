@@ -217,7 +217,7 @@ Because the dialog size and position is always persisted, it may happen after up
 
 The workaround here is to delete the file **config/settings.properties**, located in the installation directory of the client. This will reset all dialogs and fixes the problem. **This fix is also applicable when the Studio window is not visible anymore, but shown in the taskbar.**
 
-## My VPXfolder is not resolved correctly.
+## My VPX folder is not resolved correctly.
 
 The path is resolved through registry entries of VPX. If these entries are missing a fallback path is used as best guess which might not match the one of your system.
 The workaround is to open the file _system.properties_ and add the following entry there:
