@@ -18,6 +18,7 @@
 - [My highscores are not submitted to the iScored Game Room!](https://github.com/syd711/vpin-studio/wiki/iScored#my-highscores-are-not-submitted-to-the-iscored-game-room)
 - [Hot to fix the auto-start of the VPin Studio Server](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-to-fix-the-auto-startup-of-the-vpin-server)
 - [Some dialogs are too small and the close button is not visible!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#my-dialogs-are-too-small-the-close-button-is-not-visible)
+- [My VPinMAME folder is not resoled correctly]()
 
 ### Why does the Studio use so much CPU?
 
@@ -215,3 +216,12 @@ Because the dialog size and position is always persisted, it may happen after up
 **Open "Preferences" -> "Client Settings". You will find a button at the bottom to reset the dialogs.** If this doesn't help, follow the steps below.
 
 The workaround here is to delete the file **config/settings.properties**, located in the installation directory of the client. This will reset all dialogs and fixes the problem. **This fix is also applicable when the Studio window is not visible anymore, but shown in the taskbar.**
+
+## My VPinMAME folder is not resolved correctly.
+
+The path is resolved through registry entries of VPX. If these entries are missing a fallback path is used as best guess which might not match the one of your system.
+The workaround is to open the file _system.properties_ and add the following entry there:
+
+```vpinmame.installationDir=C:\\vPinball\\VisualPinball\\VPinMAME```
+
+Change the path so that is matches with your system and restart the server so that the folder is read.
