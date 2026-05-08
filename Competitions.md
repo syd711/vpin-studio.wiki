@@ -71,7 +71,7 @@ An example for this can be seen in the screenshot below.
 Here you see that the bot actually represents 2x of your players: one with the initials **MFA** and another one with the initials **MFB**.
 **The bot can represent multiple players by adding the player initials in a comma separate value format (without whitespaces!)**.
 
-The player doesn't need to have a Discord account or be a member of the server for this. Your bot can represents your whole family this way and post scores for all players created in the VPin Studio.
+The player doesn't need to have a Discord account or be a member of the server for this. Your bot represents your whole family this way and post scores for all players that have been created in the VPin Studio.
 
 
 
