@@ -60,7 +60,7 @@ Read more about how to [reset and restore highscores](https://github.com/syd711/
 
 Bots work as a proxy for your cabinet on a Discord channel. When a new highscore is created, the initials of your bot are checked and if
 these match, the new highscore is published on the configured Discord channel. To make this matching work your bot must have
-the name pattern **<NAME> | [<INITIALS>]**.
+the name pattern **&lt;NAME&gt; | [&lt;INITIALS&gt;]**.
 
 For example: Your bot has the name **Matthias | [MFA]**. When you create a new highscore on your cabinet with a player that has the initials **MFA** the Studio server will detect that you have a bot with these initials and emit the highscore.
 
