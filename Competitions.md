@@ -64,6 +64,8 @@ the name pattern **&lt;NAME&gt; | [&lt;INITIALS&gt;]**.
 
 For example: Your bot has the name **Matthias | [MFA]**. When you create a new highscore on your cabinet with a player that has the initials **MFA**, the Studio server will detect that you have a bot with these initials and emit the highscore.
 
+**You can change the nickname of your bot to this format by right-clicking on it in Discord and select "Change Nickname"**.
+
 An example of this can be seen in the screenshot below.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-naming.png?raw=true" width="400" />
