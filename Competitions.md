@@ -66,7 +66,7 @@ For example: Your bot has the name **Matthias | [MFA]**. When you create a new h
 
 An example for this can be seen in the screenshot below.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/competitions/bot-naming.png?raw=true" width="400" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-naming.png?raw=true" width="400" />
 
 Here you see that the bot actually represents 2x of your players: one with the initials **MFA** and another one with the initials **MFB**.
 **The bot can represent multiple players by adding the player initials in a comma separate value format (without whitespaces!)**.
