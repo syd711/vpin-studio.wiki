@@ -6,7 +6,7 @@ For that, you have to change the server and all clients.
 
 To start the VPin Studio Server on a different port, execute the folling steps **on your cabinet**.
 
-- kill the VPin Studio Server via the tray icon.
+- Terminate the VPin Studio Server via the tray icon ("Terminate").
 - In the VPin Studio installation folder, open the file **VPin-Studio-Server.l4j.ini**.
 - Add the line **-Dserver.port=YOUR PORT NUMBER**.
 - Save the file and double click the **VPin-Studio-Server.exe**. It should start in a console window. The console should stay open and not auto-close itself.
@@ -15,7 +15,8 @@ To start the VPin Studio Server on a different port, execute the folling steps *
 
 To change the default port the client is using, define a new environement variable **studio.server.port** which has the value of the new port to use.
 
-## Check the Emulator Start/Exit Scripts
+## Emulator Start/Exit Scripts
 
-The VPin Studio Server generated **curl** curls into the start and exit scripts of the frontend.
-After the restart of the VPin Studio Server, re-check these script and remove deprecated or duplicated calls manually.
+The VPin Studio Server generates **curl** calls into the start and exit scripts of the frontend using the currently
+configured port. These are checked and, if necessary, rewritten automatically every time the server starts, so a
+port change no longer requires manually editing or cleaning up these scripts.

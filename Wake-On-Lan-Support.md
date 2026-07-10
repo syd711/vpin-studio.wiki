@@ -1,4 +1,16 @@
-The **VPin Studio Launcher** provides a Wake-on-LAN (WOL) functionality using a Magic Packet to power on any VPin Studio Servers that are in sleep mode. To enable WOL, follow these steps:
+The **VPin Studio Launcher** provides a Wake-on-LAN (WOL) functionality using a Magic Packet to power on any VPin Studio Servers that are in sleep mode.
+
+## Configuring WOL in the Launcher
+
+Each saved connection in the [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager) can
+store the MAC address and magic packet port of the cabinet it points to. If the Launcher detects that a saved
+connection is unreachable and may just be asleep, a Wake-on-LAN button appears next to it - clicking it sends the
+magic packet and re-checks the connection. This requires WOL to be enabled and configured on the target cabinet
+itself, as described below.
+
+## Enabling WOL On The Cabinet
+
+To enable WOL on the cabinet so it can be woken up, follow these steps:
   1. **Enable Wake-on-LAN in BIOS**:
      - Restart your computer and enter the BIOS/UEFI settings (typically by pressing **DEL** or **F2** during boot).
      - Navigate to the **Advanced Settings** or **Power Management** section.

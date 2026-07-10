@@ -8,7 +8,7 @@ In this section we will explain how you can create .vpxz files via Studio and in
 ## Enable VPXZ File Support
 
 The management view for .vpxz files is disabled by default. You need to enable them in the preferences.
-You find the 3rd party preferences section, named "VPXZ Mobile Settings". You need to enable the file support there.
+You find the 3rd party preferences section, named "VPX Mobile Settings". You need to enable the file support there.
 
 In order to let the Studio communicate with the VPX mobile app, you need to enable the webserver settings there too.
 You find the IP address in the preferences of the VPX app.

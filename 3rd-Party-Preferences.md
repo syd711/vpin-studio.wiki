@@ -63,6 +63,12 @@ The VPin Studio does integrate PinVOL so that you launch PinVOL together with th
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/3rd/pinvol.png?raw=true" width="600" />
 
+## VPX Mobile Settings
+
+This section enables and configures **.vpxz** file support, used to package tables for installation on the VPX
+mobile app. See [VPXZ Files](https://github.com/syd711/vpin-studio/wiki/VPXZ-Files) for the full workflow of
+bundling and installing tables on a mobile device.
+
 ## VPin MAME
 
 The global default settings for all MAME based settings can be setup here.

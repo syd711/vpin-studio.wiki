@@ -14,6 +14,11 @@ _Connection Manager_
 
 You can create additional connections here by entering the matching IP of the cabinet the Studio should connect to.
 The connections are stored automatically, so that you can re-connect with one click the next time.
+Cabinets on the same network are also auto-discovered and offered here.
+
+If a saved connection appears to be asleep, a Wake-on-LAN button shows up for it so you can power the cabinet back
+on remotely - see [Wake-On-Lan Support](https://github.com/syd711/vpin-studio/wiki/Wake-On-Lan-Support) for how to
+configure this.
 
 ## Maintenance Mode
 

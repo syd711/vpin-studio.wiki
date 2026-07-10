@@ -155,17 +155,16 @@ The menu item are created using the existing assets from the "help", "other2" an
 Note that **all** assets from these folders are loaded and provided as individual menu items in the menu.
 These assets can be images or videos. The menu will show or play them once the menu is selected.
 
-Additionally, the Virtual-Pinball-Spreadsheet is used to look up available tutorials for the table and provide YouTube menu entries for them.
+Additionally, the Virtual-Pinball-Spreadsheet is used to look up available tutorials for the table and provide tutorial menu entries for them.
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/preferences/pause-menu.png?raw=true" width="700" />
 
-Note that it is recommended to have Chrome installed on the VPin in order for the YouTube videos to be played.
-You can use the internal browser instead but there is currently the issue, that the loading spinner of YouTube won't disappear in this browser.
-
 #### Pause Menu & Tutorial Videos
 
-The pause menu can embed tutorial videos from YouTube.
-In order for these video to appear in the pause menu navigation, you have to make sure, that the VPS mapping table is set.
+Tutorial videos are streamed and played natively inside the pause menu itself - there is no
+dependency on Chrome or any other browser being installed on the VPin, and no separate browser
+process is launched for them.
+In order for these videos to appear in the pause menu navigation, you have to make sure, that the VPS mapping table is set.
 You can do that inside the **Table Data Manager** or in the VPS sidebar section, because these tutorial videos are mapped
 in the Virtual Pinball Spreadsheet.
 

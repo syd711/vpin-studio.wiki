@@ -7,3 +7,8 @@ Sub Table1_Exit
     Controller.stop
 End Sub
 ```
+
+Note that the VPin Studio's [Table Validation](https://github.com/syd711/vpin-studio/wiki/Table-Validations) now
+automatically detects and flags a missing **Controller.stop** call as a validation issue during the table scan. It
+doesn't fix the script for you, but it's a quick way to find every table affected by this without checking scripts
+manually.

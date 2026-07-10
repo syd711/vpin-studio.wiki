@@ -8,6 +8,7 @@ Note that the VPin Studio importer supports the following formats:
 - .rar files
 - .zip files
 - .7z files
+- .vpa files (the VPin Studio's own export/bundle format)
 
 # Assets Types and Matching
 
@@ -84,7 +85,7 @@ The rules for frontend media are a bit more complex, so we start with.
 - The filename must match with the target screen. In addition to this rule, the following keywords are resolved.
   - Files with the keywords **rule**, **card** or **help** will be copied to the "GameHelp" screen.
   - Files with the keywords **flyer** will be copied to the "GameInfo" screen.
-  - Files with the keywords **apron** or **fulldmd** will be copied to the "Apron" screen.
+  - Files with the keywords **apron** or **fulldmd** will be copied to the "Apron/Full DMD" screen (internally still named "Menu").
 
 
 

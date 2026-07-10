@@ -179,6 +179,7 @@
   * [DOFLinx](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#doflinx)
   * [PinEMHi](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#pinemhi)
   * [PinVOL](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#pinvol)
+  * [VPX Mobile Settings](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#vpx-mobile-settings)
   * [PinMAME](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#vpin-mame)
   * [Virtual Pinball Spreadsheet](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#virtual-pinball-spreadsheet)
   * [DMD Device Settings](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#dmd-device-settings)

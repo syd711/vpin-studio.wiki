@@ -17,6 +17,8 @@ The list below shows the endpoint webhooks can be registered for.
 | Players            | CREATE  | POST            | If a player is created, a registered webhook is called with a POST request and an "id" parameter which contains the id of the new player. |
 | Players            | UPDATE  | PUT             | If a player is updated, a registered webhook is called with a POST request and an "id" parameter which contains the id of the player. |
 | Players            | DELETE  | DELETE          | If a player is deleted, a registered webhook is called with a DELETE request and an "id" parameter which is appended as URL segment to the registered webhook URL.   |
+| Pause              | UPDATE  | PUT             | If a table is paused (pause menu opened), a registered webhook is called with a PUT request and an "id" parameter which contains the game id of the paused table. |
+| Unpause            | UPDATE  | PUT             | If a table is unpaused (pause menu closed), a registered webhook is called with a PUT request and an "id" parameter which contains the game id of the table. |
 
 
 ## Webhook Registration (UI)
@@ -69,6 +71,10 @@ via a POST call:
     }
 } 
 ```
+
+The "pause" and "unpause" webhook types follow the same structure as "games"/"players" (an "endpoint", optional
+"parameters" and a "subscribe" list) and can be added to the same JSON payload if you want to be notified when a
+table is paused or resumed via the pause menu.
 
 You can delete webhooks using a DELETE request with the given URL and the UUID of the set to delete: **http://_HOST_:8089/api/v1/webhooks/{uuid}** 
 
