@@ -8,26 +8,10 @@ _Table Overview_
 
 ## Table Scans
 
-Right after the installation of the VPin Studio Service, an initial table scan is triggered.
-This table scan has three main task:
+Right after the installation of the VPin Studio Service, an initial table scan is triggered for every table,
+resolving its ROM name, highscore type and default background image and detecting any configuration issues.
 
-- evaluate the ROM name of the table (or "alt. ROM name" for older EM tables) out of the VPX file
-- scan the current highscore type and value and store it into the database for new highscore comparisons
-- determine the default image that should be used for highscore cards and competitions
-
-Once the scan is finished, the overall table status is visualized using a green icon if everything is fine
-or a red one if one of the validators ound an issue (see also next section "Table Validation").
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/validation-states.png?raw=true" width="360" />
-
-_Overall Table Status Icon_
-
-A table can be rescanned everytime using the "Scan" button from the toolbar.
-The action supports multi-selection, so you can re-scan multiple tables at once.
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-scan.png?raw=true" width="300" />
-
-_Table Scan Button_
+See [Table Scans](https://github.com/syd711/vpin-studio/wiki/Table-Scans) for the full details on what a scan does and how to trigger one manually.
 
 ## Table Uploads
 
@@ -45,46 +29,14 @@ The table upload itself comes with a set of options and allows to replace existi
 The Table Data Manager is the center where all table meta-data sources are gathered.
 It helps you to configure every table correctly so that the highscores can be extracted (if supported).
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/propper-naming.png?raw=true" width="650" />
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-manager2.png?raw=true" width="650" />
-
-### Auto-Filled Fields
-
-When the auto-fill action of the Table Data Manager is used, the following fields will be filled:
-
-- Game Year
-- Author
-- Game Version
-- Numer of Players
-- URL
-- IPDB Number
-- Game Theme
-- Designed By
-- Manufacturer
-- Game Type
-- Details
-- Tags
-
+See [Table Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager) for the auto-fill fields and the manager's sub-tabs.
 
 ## Table Validations
 
 The table validation ensures that all tables are configured properly and gives you hints
-what configuration or assets are missing or should be adjusted. 
-If specific validators do not apply to your VPin,
-you can disable them in the preferences. Additionally, you can disable validations
-for every table. The colored icon in front of every table indicates the overall validation state
-of the table. If the icon is green, no issue was found. Otherwise check the footer information
-and take the required action.
+what configuration or assets are missing or should be adjusted.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/validation-error.png?raw=true" width="600" />
-
-_Validation Issue Example_
-
-The validation state can be resetted by pressing the "Validate" button. This will reset
-the previously dismissed messages.
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/table-validate.png?raw=true" width="600" />
-
+See [Table Validations](https://github.com/syd711/vpin-studio/wiki/Table-Validations) for how validation states are shown and reset.
 
 ## Table Versions
 
@@ -119,4 +71,3 @@ You can either use the internal editor to edit the script or use the system defa
 Personally, I prefer **Visual Studio** for VBS file editing, but you can simply choose Notepad++ or any other editor of your choice and operating system.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/script-editor.png?raw=true" width="800" />
-

@@ -49,8 +49,8 @@ Depending on the features you are using, different widgets are shown for each la
 
 ### External Page
 
-Embedding external pages into the dashboard is usedfull when you use a software like iScored.
-You can embed your iScored scoreboard then and show it together with the dashbaord.
+Embedding external pages into the dashboard is useful when you use a software like iScored.
+You can embed your iScored scoreboard then and show it together with the dashboard.
 
 ### Latest Highscore Widget
 
@@ -63,7 +63,7 @@ _Latest Highscore Widget_
 
 ### Player Ranking Widget
 
-The player ranking widget calculates the players rank, depending on how namy first, second
+The player ranking widget calculates the players rank, depending on how many first, second
 and third places the player has achieved. 
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/player-ranks-widget.png?raw=true" width="700" />

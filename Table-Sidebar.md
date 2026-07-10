@@ -66,7 +66,22 @@ The ALT sound can be enabled/disabled there, so you don't have to start VPX to c
 Additionally, the VPin Studio comes with a ALT sound CSV editor. You mainly can adjust the "duck" and "gain" values there 
 to adjust the volume of the table's sound effects.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/alt-sound-editor.png?raw=true" width="800"/>
+<img src="screenshots/alt-sound-editor.png" width="800"/>
+
+#### AltSound2 Editor
+
+Newer ALT sound packages use the **g-sound** format instead of the classic CSV format, and open in a different,
+more structured editor. Instead of a flat spreadsheet, entries are shown in a table with inline audio preview
+playback, and can be organized using two concepts:
+
+- **Sample Types** - every sound belongs to one of five channels: **music**, **callout**, **sfx**, **solo** or
+  **overlay**. Each channel has its own volume and can be configured to duck, pause or stop other channels while it
+  plays (e.g. a callout ducking the music).
+- **Ducking Profiles** - named, reusable volume-reduction presets that can be assigned to individual sounds, so you
+  don't have to configure ducking amounts sound-by-sound.
+
+You can filter and multi-select entries to bulk-edit their sample type, ducking profile or gain. If the table hasn't
+been played yet, you'll be asked to play it once first so the necessary configuration files can be generated.
 
 ### ALT Color
 
@@ -83,7 +98,7 @@ and shows some metadata about the files.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/dmd-view.png?raw=true" width="600"/>
 
-### Table .ini File 
+### Table INI File
 
 VPX stores table settings into a .ini file, matching the name of the .vpx filename.
 The VPin Studio supports editing these files for existing values.
@@ -125,7 +140,7 @@ The section has the additional actions:
 
 **Once the highscore has been deleted, it can only be restored if you have backed up your table! The VPin Studio supports the backup of tables, including their highscore. So you might want to create one before deleting your scores.**
 
-More information of how to backup and restore tables can be found in the section [Table Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Repositories).
+More information of how to backup and restore tables can be found in the section [Table Backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups).
 
 More information about highscores can be found in the section [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores).
 

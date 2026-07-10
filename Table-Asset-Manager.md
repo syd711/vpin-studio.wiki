@@ -25,7 +25,7 @@ The menu shows all available conversion scripts located inside the **PinUPSystem
 
 
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/asset-manager-video-conversion.png?raw=true" width="800" />
+<img src="screenshots/table-asset-manager-conversions.png" width="800" />
 
 ## Bulk Media Conversion
 

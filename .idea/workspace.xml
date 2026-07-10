@@ -4,30 +4,37 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b07e945d-0a03-4372-bf4f-9fbb9e81c88a" name="Changes" comment="doc">
-      <change afterPath="$PROJECT_DIR$/Mania-Tournaments.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Mania.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/iScored.md" afterDir="false" />
+    <list default="true" id="b07e945d-0a03-4372-bf4f-9fbb9e81c88a" name="Changes" comment="version 3 updates">
+      <change afterPath="$PROJECT_DIR$/Jobs.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Connection-Manager.md" beforeDir="false" afterPath="$PROJECT_DIR$/Connection-Manager.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/3rd-Party-Preferences.md" beforeDir="false" afterPath="$PROJECT_DIR$/3rd-Party-Preferences.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Backglass-Manager.md" beforeDir="false" afterPath="$PROJECT_DIR$/Backglass-Manager.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Competitions.md" beforeDir="false" afterPath="$PROJECT_DIR$/Competitions.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DMD-Positioning-on-Frontend-full-DMD-videos.md" beforeDir="false" afterPath="$PROJECT_DIR$/DMD-Positioning-on-Frontend-full-DMD-videos.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Dashboard.md" beforeDir="false" afterPath="$PROJECT_DIR$/Dashboard.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Discord-Integration.md" beforeDir="false" afterPath="$PROJECT_DIR$/Discord-Integration.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/FAQ.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Friends-Menu.md" beforeDir="false" afterPath="$PROJECT_DIR$/Friends-Menu.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Highscore-Cards.md" beforeDir="false" afterPath="$PROJECT_DIR$/Highscore-Cards.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Highscores.md" beforeDir="false" afterPath="$PROJECT_DIR$/Highscores.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PinUP-Popper-Preferences.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Players.md" beforeDir="false" afterPath="$PROJECT_DIR$/Players.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Mania.md" beforeDir="false" afterPath="$PROJECT_DIR$/Mania.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Media-Recorder.md" beforeDir="false" afterPath="$PROJECT_DIR$/Media-Recorder.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Playlists.md" beforeDir="false" afterPath="$PROJECT_DIR$/Playlists.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/System-Manager.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-Manager.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Table-Manager.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Table-Asset-Manager.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Asset-Manager.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Table-Backups.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Backups.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Table-Data-Manager.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Data-Manager.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Table-Overview.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Overview.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Table-Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Sidebar.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Table-Statistics.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Statistics.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Tables.md" beforeDir="false" afterPath="$PROJECT_DIR$/Tables.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Taking-Screenshots.md" beforeDir="false" afterPath="$PROJECT_DIR$/Taking-Screenshots.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Troubleshooting.md" beforeDir="false" afterPath="$PROJECT_DIR$/Troubleshooting.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/VPin-Studio-Preferences.md" beforeDir="false" afterPath="$PROJECT_DIR$/VPin-Studio-Preferences.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WOVP-Integration-‐-World-Of-Virtual-Pinball-Challenges.md" beforeDir="false" afterPath="$PROJECT_DIR$/WOVP-Integration-‐-World-Of-Virtual-Pinball-Challenges.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dashboard1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/images/webhook-competition-start.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tables1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/iScored.md" beforeDir="false" afterPath="$PROJECT_DIR$/iScored.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,6 +42,12 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="PUSH_TAGS">
+      <GitPushTagMode>
+        <option name="argument" value="--tags" />
+        <option name="title" value="All" />
+      </GitPushTagMode>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="MarkdownSettingsMigration">
@@ -60,6 +73,8 @@
   &quot;keyToString&quot;: {
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
@@ -91,7 +106,15 @@
       <option name="project" value="LOCAL" />
       <updated>1720936880694</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="version 3 updates">
+      <option name="closed" value="true" />
+      <created>1721995340839</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1721995340839</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -107,6 +130,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="doc" />
-    <option name="LAST_COMMIT_MESSAGE" value="doc" />
+    <MESSAGE value="version 3 updates" />
+    <option name="LAST_COMMIT_MESSAGE" value="version 3 updates" />
   </component>
 </project>

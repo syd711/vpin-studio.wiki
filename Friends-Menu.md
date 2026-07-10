@@ -1,3 +1,9 @@
+> **This page describes a feature that is no longer present in the current VPin Studio client.** The dedicated
+> "Friends" view (invite dialog, pending invites, friend cabinet cards) was removed from the codebase. The
+> "Cabinet Search Enabled" toggle in [Mania Privacy Settings](https://github.com/syd711/vpin-studio/wiki/Mania#privacy-settings)
+> is the only remaining trace of it. The content below is kept for historical reference in case the feature returns
+> in a future release - if you're looking for how to add a friend today, there currently isn't a way to do so from the UI.
+
 With the registration of your cabinet for the VPin Mania services, you can link your cabinet with the ones of your friends.
 In order to do so, select the "Friends" section in the VPin Mania preferences.
 

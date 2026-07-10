@@ -16,9 +16,9 @@
 - [The Visual Pinball Backup Manager (VPBM) does not find a .net installation](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#the-visual-pinball-backup-managervpbm-does-not-find-a-net-installation)
 - [ROM based highscores are not resolved!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#rom-based-highscores-are-not-resolved)
 - [My highscores are not submitted to the iScored Game Room!](https://github.com/syd711/vpin-studio/wiki/iScored#my-highscores-are-not-submitted-to-the-iscored-game-room)
-- [Hot to fix the auto-start of the VPin Studio Server](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-to-fix-the-auto-startup-of-the-vpin-server)
+- [How to fix the auto-start of the VPin Studio Server](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#how-to-fix-the-auto-startup-of-the-vpin-server)
 - [Some dialogs are too small and the close button is not visible!](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#my-dialogs-are-too-small-the-close-button-is-not-visible)
-- [My VPX folder is not resoled correctly](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#my-vpx-folder-is-not-resolved-correctly)
+- [My VPX folder is not resolved correctly](https://github.com/syd711/vpin-studio/wiki/Troubleshooting#my-vpx-folder-is-not-resolved-correctly)
 
 ### Why does the Studio use so much CPU?
 
@@ -94,7 +94,7 @@ This includes:
 After changing/settings these, make sure that you restart the server (you can terminate the Server using the system tray). 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/tray.png" width="400" />
 
-## Why do my transparent highscore cards have a black background?
+### Why do my transparent highscore cards have a black background?
 
 When showing the highscore cards via Popper, make sure that you have enabled the transparency in Popper.
 Open the "PinUP Popper Setup". Switch to tab "Popper Setup" and select "Screens/Theme".
@@ -102,7 +102,7 @@ The screen settings for the menu are shown by default. You can toggle the transp
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/popper-transparency.png" width="800" />
 
-## How can I select a screenshot in VPX?
+### How can I select a screenshot in VPX?
 
 Open a table and select the table details.
 
@@ -113,7 +113,7 @@ In the screenshots combo-box, search for an asset that seems to be the playfield
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/vpx-screenshot-2.png" width="650" />
 
 
-## I can't remote connect to my cabinet!
+### I can't remote connect to my cabinet!
 
 In the installation file, check the file vpin-studio-server.log. Search for a message like:
 > 10-09 19:04:41.803 INFO  [main]d.m.v.s.i.InputEventService - Server Address: DESKTOP-PV49J1G/192.168.178.129
@@ -126,7 +126,7 @@ Also, disable the firewall on you cabinet in case this one blocks the incoming r
 An additional issue some user experienced is that a Window update may have switched some firewall settings.
 Go into the Windows firewall settings and allow the port on the **private** network. It might be set to the public network only.
 
-## My controller and keyboard inputs are not detected!
+### My controller and keyboard inputs are not detected!
 
 The server uses its own library to detect keyboard and controller events.
 For this, an additional .dll file is automatically copied into into the runtime environment of the server.
@@ -135,7 +135,7 @@ Download the file https://github.com/syd711/vpin-studio/blob/main/resources/jvm/
 the **win32/java/bin** folder of the VPin Studio server. 
 Restart the server and the inputs should work afterwards.
 
-## Why is the Pause Menu not shown?
+### Why is the Pause Menu not shown?
 
 First, make sure that the pause menu is bound to a key mapping.
 Go to the preferences and configure the key bindings in the controller preferences.
@@ -172,13 +172,13 @@ curl -X POST --data-urlencode "table=[GAMEFULLNAME]" --data-urlencode "emu=[DIRE
 
 at the end of the game exit script.
 
-## The Visual Pinball Backup Manager(VPBM) does not find a .net installation
+### The Visual Pinball Backup Manager(VPBM) does not find a .net installation
 
 Download and install this version of the .net framework:
 
 https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.16-windows-x64-installer?cid=getdotnetcore
 
-## ROM based highscores are not resolved!
+### ROM based highscores are not resolved!
 
 In case no highscore is resolved for a ROM based table (where the highscore resolving is known to work), your pinemhi configuration may got broken. The result is, that only a blue hint box is shown in the highscore section and the event log of the table shows some error message from pinemhi.
 
@@ -189,7 +189,7 @@ Another reason for the pinemhi not working is that a virus scanner blocks the **
 
 **The server needs to be restarted after the file has been replaced or updated!**.
 
-## How to fix the auto-startup of the VPin Server
+### How to fix the auto-startup of the VPin Server
 
 In case the VPin Server does not start automatically, usually a critical error happened during the startup. But there might be cases where the registration for the autostart has failed (when there is not autostart entry in the autostart list of the task-manager). You can fix this problem manually on your cabinet by executing the following steps:
 
@@ -209,7 +209,7 @@ Set WShell = Nothing
 
 The VPin-Studio Server should launch then on the next reboot.
 
-## My dialogs are too small, the close button is not visible!
+### My dialogs are too small, the close button is not visible!
 
 Because the dialog size and position is always persisted, it may happen after updates that dialogs become too small. This happens because functionality of a dialog has been extended or redesigned and requires more space. 
 
@@ -217,7 +217,7 @@ Because the dialog size and position is always persisted, it may happen after up
 
 The workaround here is to delete the file **config/settings.properties**, located in the installation directory of the client. This will reset all dialogs and fixes the problem. **This fix is also applicable when the Studio window is not visible anymore, but shown in the taskbar.**
 
-## My VPX folder is not resolved correctly.
+### My VPX folder is not resolved correctly.
 
 The path is resolved through registry entries of VPX. If these entries are missing a fallback path is used as best guess which might not match the one of your system.
 The workaround is to open the file _system.properties_ and add the following entry there:

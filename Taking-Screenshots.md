@@ -28,3 +28,23 @@ If you do not wish or need all screens, you need to disable the screen in the **
 A bundle with the generated screenshot can be found on the VPin Studio server's installation folder **resources/screenshots**.
 
 > By the time of writing the screenshots must be downloaded manually from the cabinet. Note that a remote file browser is planned so that you can also access all screenshots later remotely.
+
+## Cabinet Monitor Controls
+
+Beyond the Screenshot button, the Cabinet Monitor toolbar has a few controls worth knowing about:
+
+<img src="screenshots/cabinet-monitor.png" width="700" />
+
+_Cabinet Monitor_
+
+- **Mode** - switch between **Frontend Screens** (shows the displays your frontend has configured, the default) and
+  **All Monitors** (shows every physical monitor Windows reports). The **Screens** menu for individually enabling/disabling
+  a preview only applies in Frontend Screens mode.
+- **Screens** - a checklist to show or hide individual screen previews; the ones you leave enabled are what get
+  included when you press Screenshot.
+- **Preview Refresh** - how often (1-60 seconds) the live previews update. Lower values are more responsive but more
+  CPU-intensive.
+- **Zoom in / out** - scales the preview canvas from 20% to 100%.
+- **Reload** (refresh icon, tooltip "Reload screen positioning") - re-reads your frontend's screen/monitor layout.
+  Use this after changing monitor or screen positions in your frontend's own setup, so the Cabinet Monitor picks up
+  the change without needing a server restart. It doesn't delete or affect any table media.

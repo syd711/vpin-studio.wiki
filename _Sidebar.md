@@ -28,17 +28,21 @@
 * [Remote Connections](https://github.com/syd711/vpin-studio/wiki/Connection-Manager#remote-connections)
 * [Maintenance Mode](https://github.com/syd711/vpin-studio/wiki/Connection-Manager#maintenance-mode)
 
+## [Jobs](https://github.com/syd711/vpin-studio/wiki/Jobs)
+
 ## [Tables](https://github.com/syd711/vpin-studio/wiki/Tables)
 
 * [Table Overview](https://github.com/syd711/vpin-studio/wiki/Table-Overview)
 * [Table Overview Settings](https://github.com/syd711/vpin-studio/wiki/Table-Overview-Settings)
-* [Table Scans](https://github.com/syd711/vpin-studio/wiki/table-scans)
+* [Table Scans](https://github.com/syd711/vpin-studio/wiki/Table-Scans)
 * [Table Uploads](https://github.com/syd711/vpin-studio/wiki/Tables#table-uploads)
 * [Table Validations](https://github.com/syd711/vpin-studio/wiki/Table-Validations)
-* [Table Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager)
 * [Table Asset Manager](https://github.com/syd711/vpin-studio/wiki/Table-Asset-Manager)
 * [Table Versions](https://github.com/syd711/vpin-studio/wiki/Tables#table-versions)
-* [Table Script Inspection](https://github.com/syd711/vpin-studio/wiki/Tables#table-script-inspection)
+* [Table Script Editor](https://github.com/syd711/vpin-studio/wiki/Tables#table-script-editor)
+* [Context Menu](https://github.com/syd711/vpin-studio/wiki/Table-Overview#context-menu)
+* [Tagging Tables](https://github.com/syd711/vpin-studio/wiki/Table-Overview#tagging-tables)
+* [Media Converter](https://github.com/syd711/vpin-studio/wiki/Table-Overview#media-converter)
 * [Tables Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar)
   * [Table Media](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#table-media)
   * [Backglass](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#directb2s)  
@@ -46,12 +50,19 @@
   * [ALT Sound](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#alt-sound)  
   * [ALT Color](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#alt-color)  
   * [DMD](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#dmd)
-  * [Table .ini File](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#table-.ini-file)
+  * [Table INI File](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#table-ini-file)
   * [Point of View (POV)](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#point-of-view-pov)
   * [Highscores](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#highscores)
   * [Script Details](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#script-details)  
   * [VPin Mame](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#vpin-mame)  
   * [Virtual Pinball Spreadsheet](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#virtual-pinball-spreadsheet)  
+  * [AltSound2 Editor](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#altsound2-editor)  
+
+### [Table Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager)
+
+* [Comments & Tags](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager#comments--tags)
+* [Screens](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager#screens)
+* [Script Options](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager#script-options)
 
 ### [Backglass Manager](https://github.com/syd711/vpin-studio/wiki/Backglass-Manager)
 
@@ -86,6 +97,7 @@
 * [Updates](https://github.com/syd711/vpin-studio/wiki/System-Manager#updates)
 * [Emulators](https://github.com/syd711/vpin-studio/wiki/System-Manager#emulators)
 * [Screens](https://github.com/syd711/vpin-studio/wiki/System-Manager#screens)
+* [DOF Tester](https://github.com/syd711/vpin-studio/wiki/System-Manager#dof-tester)
 
 ## [Players](https://github.com/syd711/vpin-studio/wiki/Players)
 * [Build-In Players](https://github.com/syd711/vpin-studio/wiki/Players#build-in-players)
@@ -93,15 +105,15 @@
 
 ## [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores)
 
-* [Highscore Types](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-types)
-* [Highscore Resolving](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-resolving)
+* [Highscore Types](https://github.com/syd711/vpin-studio/wiki/Highscores#configuring-highscores)
+* [Unsupported Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores#unsupported-highscores)
 * [Highscore Versioning](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-versioning)
 * [Highscore Filtering](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-filtering)
 * [Highscore Reset and Backup](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-reset-and-backup)
 
 ## [Discord Integration](https://github.com/syd711/vpin-studio/wiki/Discord-Integration)
 
-* [Bot Permissions](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-permissions)
+* [Discord Permissions](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#discord-permissions-for-adding-a-bot-to-your-server)
 * [Bot Setup (VPin Studio)](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-setup)
 * [Bot Commands](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#bot-commands)
 * [Notifications](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#discord-notifications)
@@ -111,12 +123,18 @@
 ## [VR Support](https://github.com/syd711/vpin-studio/wiki/VR-Support)
 
 ## [VPin Mania](https://github.com/syd711/vpin-studio/wiki/Mania)
-  
+
+* [Registering Your Cabinet](https://github.com/syd711/vpin-studio/wiki/Mania#registering-your-cabinet)
+* [Cabinet Settings](https://github.com/syd711/vpin-studio/wiki/Mania#cabinet-settings)
+* [Privacy Settings](https://github.com/syd711/vpin-studio/wiki/Mania#privacy-settings)
+* [Synchronizing Tables & Scores](https://github.com/syd711/vpin-studio/wiki/Mania#synchronizing-tables--scores)
+* [Player Ranking](https://github.com/syd711/vpin-studio/wiki/Mania#player-ranking)
+* [Table Ranking](https://github.com/syd711/vpin-studio/wiki/Mania#table-ranking)
 
 ## [Dashboard / Overlay App](https://github.com/syd711/vpin-studio/wiki/Dashboard)
 
 * [Dashboard Customization](https://github.com/syd711/vpin-studio/wiki/Dashboard#dashboard-customization)
-* [Latest Highscore Widget](https://github.com/syd711/vpin-studio/wiki/Dashboard#latest-highscores-widget)
+* [Latest Highscore Widget](https://github.com/syd711/vpin-studio/wiki/Dashboard#latest-highscore-widget)
 * [Player Ranking Widget](https://github.com/syd711/vpin-studio/wiki/Dashboard#player-ranking-widget)
 * [Competition Widgets](https://github.com/syd711/vpin-studio/wiki/Dashboard#offline--online-competition-widget)
 * [Player Highscores](https://github.com/syd711/vpin-studio/wiki/Players#player-highscores)
@@ -145,9 +163,16 @@
 ## [Preferences](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences)
 
 * [Client Settings](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences)
+* [Media Sources](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#media-sources)
 * [Server Settings](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#server-settings)
-* [Overlay and Pause Menu](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#overlay--pause-menu-settings)
-* [Repositories](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#repositories)
+* [Studio Backup & Restore](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#studio-backup--restore)
+* [Popper Settings](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#popper-settings)
+* [Pause Menu Preferences](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#pause-menu-preferences)
+* [Overlay Preferences](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#overlay-preferences)
+* [Notifications](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#notifications)
+* [Score Format](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#score-format)
+* [Shortcuts](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#shortcuts)
+* [Backup Repositories](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-folders)
 * [3rd Party Preferences](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences)
   * [Backglass Server](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#backglass-server)
   * [Direct Output Framework](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#direct-output-framework)
@@ -155,7 +180,8 @@
   * [PinEMHi](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#pinemhi)
   * [PinVOL](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#pinvol)
   * [PinMAME](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#vpin-mame)
-  * [Visual Pinball Backup Manager](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#visual-pinball-backup-manager)
+  * [Virtual Pinball Spreadsheet](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#virtual-pinball-spreadsheet)
+  * [DMD Device Settings](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#dmd-device-settings)
 
 ## [Data Export](https://github.com/syd711/vpin-studio/wiki/Data-Export)
 * [Tables Export](https://github.com/syd711/vpin-studio/wiki/Data-Export#tables-export)

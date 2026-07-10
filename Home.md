@@ -35,8 +35,8 @@ Visit the YouTube channel: https://www.youtube.com/@vpin-studio/videos
 ## Updates
 
 ### Automated Updates
-The VPin Studio comes with an automated updates.
-The Studio will indicate that a new update is available by showing a download button on the header toolbar:
+The VPin Studio comes with automated updates.
+The Studio will indicate that a new update is available by showing a download button on the header toolbar.
 
 ### Manual Updates
 
@@ -84,16 +84,6 @@ https://www.nailbuster.com/wikipinup/doku.php?id=start
 
 <img src="https://www.nailbuster.com/wikipinup/lib/exe/fetch.php?media=wiki:logo.png" width="64"/> 
 
-### Visual Pinball Backup Manager
-
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/vpbm-128.png?raw=true" width="64"/> 
-
-
-Download: https://github.com/mmattner/vPinBackupManagerApp/releases
-
-Documentation: https://github.com/mmattner/vPinBackupManagerApp/wiki 
-
-
 ### PINemHi and PINemHi Leaderboard
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/pinemhi.png?raw=true" width="64" />
@@ -107,6 +97,13 @@ Documentation: http://www.pinemhi.com/
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/misc/iscored.png?raw=true" width="150" />
 
 https://www.iscored.info/
+
+
+### World of Virtual Pinball (WOVP)
+
+<img src="https://worldofvirtualpinball.com/Apps/WorldOfVp/Content/img/logo.png" />
+
+https://worldofvirtualpinball.com/en
 
 
 ### Virtual Pinball Spreadsheet

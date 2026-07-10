@@ -3,7 +3,7 @@ and can be used by PinUP Popper and PinballX/Y users.
 
 > Note that the backups are only allowed for private backups. DO NOT SHARE OR PUBLISH THESE ARCHIVES.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/overview.png" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/overview.png?raw=true" />
 
 _Backups Overview_
 
@@ -15,7 +15,7 @@ The authentication against one of these portals ensures that you backups have a 
 This should ensure that backups are not shared to the public.
 Once one of the providers is configured, all backup options are available.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/authentication-provider.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/authentication-provider.png?raw=true" width="600" />
 
 _Authentication Provider Selection_
 
@@ -25,7 +25,7 @@ The VPin Studio Server has one default backup folder where tables are exported t
 the installation folder of the VPin Studio Server.
 When the repository view is opened, this repository is selected by default:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/default-repository.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/default-repository.png?raw=true" width="600"/>
 
 _Default Backup Folder_
 
@@ -34,7 +34,7 @@ But if you plan to copy you backups to an USB stick, you can add the device data
 on reload in the backup manager.
 
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/backup-folders.png" width="600"/>
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/backup-folders.png?raw=true" width="600"/>
 
 _Backup Folder Management_
 
@@ -57,7 +57,7 @@ For backup contains an additional JSON file contains the metadata of the table.
 This metadata contains the complete game info (manifest) which will be written to PinUP Popper when the archive is imported.
 The backup details view shows the details of the manifest data:
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/table-details.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/table-details.png?raw=true" width="600" />
 
 _Table Meta Data_
 
@@ -66,7 +66,7 @@ _Table Meta Data_
 Additionally, the archive descriptor file contains information about it's own size and which assets have been added to the backup.
 This way, the user knows what the file contains before executing the actual import.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/asset-details.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/asset-details.png?raw=true" width="600" />
 
 _Backup Asset Details_
 
@@ -74,9 +74,9 @@ _Backup Asset Details_
 
 If you want to transfer backup files from one PC/VPin to another (e.g. prepage a table on your PC and transfer it to your VPin),
 you can use the upload function to upload backup files into the default repository. You can install the table afterwards
-or use the [Table Manager](https://github.com/syd711/vpin-studio/wiki/Table-Manager) to install them out of PinUP Popper.
+or use the [table upload](https://github.com/syd711/vpin-studio/wiki/Tables#table-uploads) feature to install them out of PinUP Popper.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/upload.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/upload.png?raw=true" width="600" />
 
 _Backup Upload_
 
@@ -86,7 +86,7 @@ Backup can be triggered from the table overview. You can bulk backup a set of ta
 Once the backup is started, you will noticed that the tables are backed-up one after another. 
 The progress can be seen in the jobs drop-down menu in the upper right corner of the Studio window.
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/backup.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/backup.png?raw=true" width="600" />
 
 ## Restore Backups
 
@@ -94,7 +94,7 @@ Restoring a backup is pretty self-explaining. You only need to determine the emu
 Once the restoring is triggered, the job is triggered to unpack the backup.
 **Note that you have to refresh the table overview in order for the restored table to appear!**
 
-<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/restore.png" width="600" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/backups/restore.png?raw=true" width="600" />
 
 _Backup Restore_
 

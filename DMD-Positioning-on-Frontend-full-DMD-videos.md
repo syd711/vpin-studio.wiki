@@ -1,5 +1,8 @@
-To position DMD on Full DMD videos of the frontend (Popper, pinballX or pinballY), several parameters must be set :
-- you first need a full DMD video, seems obvious :)
+This guide covers positioning the DMD overlay on full-DMD videos played by the frontend (Popper, PinballX or
+PinballY) - useful for tables whose DMD content is baked into a backglass/DMD video rather than emulated live.
+Several parameters must be set:
+
+- You first need a full DMD video for the table.
 ![image](https://github.com/user-attachments/assets/80e10777-0400-480a-b314-594ba9d19e16)
 
 - The B2S DMD image must be hidden in backglass manager.

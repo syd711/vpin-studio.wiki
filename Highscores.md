@@ -87,7 +87,7 @@ When a game is exited from the frontend (PinUP Popper, PinballX or PinballY), a 
 with a delay of a few seconds (to avoid concurrent write access to highscore files).
 After the highscore has been extracted, the current score is stored into the database.
 If the player has created a new highscore, the current score is compared with the one in the database
-and corresponding change events ([Discord Notifications](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#notifications)) are "fired".
+and corresponding change events ([Discord Notifications](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#discord-notifications)) are "fired".
 Additionally, the "old" highscore is versioned.
 
 ## Highscore Versioning

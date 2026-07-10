@@ -2,16 +2,18 @@ Another core feature and focus of development of the VPin Studio is the integrat
 
 A complete guilde of how to setup the VPin Studio Discord bot can be found in the preferences of the VPin Studio.
 
-_(This section is subject to change and is not fully verified yet.)_
-
-
 When a Discord bot should be added to a server, a list of permission can be configured which allows the bot to access
 the different services of a server. The given screenshots are showing the flags to set for the VPin Studio bot.
 
 ## Discord Permissions (for adding a bot to YOUR server)
 
-If you want add a bot to your own Discord server server, it must have "administrator" rights in order to create Discord
-competitions and channel subscriptions. The given screenshots show which flags to check for that.
+When you add the bot to your own Discord server, it needs enough permissions to create competition/subscription channels
+and post messages there. The simplest way to guarantee this is to grant the bot the Discord **Administrator** permission,
+which is what the screenshots below show. If you'd rather not grant full admin, the bot needs at least **View Channel**,
+**Send Messages**, **Manage Messages**, **Embed Links**, **Attach Files** and **Read Message History** on the channels
+it posts to, plus **Manage Channels** if you want it to auto-create new channels for [Table Subscriptions](https://github.com/syd711/vpin-studio/wiki/Competitions#table-subscriptions).
+Use the **Validate Settings** button on the Discord bot preferences page to check whether the current permissions are
+sufficient - it will warn you explicitly if the bot is missing channel-management rights.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-permissions-1.png?raw=true" width="900" /><br/>
 _Bot Scope Flag_
@@ -54,11 +56,20 @@ Once the bot/the bot token has been setup properly, the bot will come online on 
 to when your VPin has been started. You can now send bot commands by sending **slash commands** as a private message to the bot.
 Start with with the **/commands** command to get an overview of supported commands.
 
+| Command | Description |
+|---|---|
+| `/competitions` | Returns the list and status of active competitions. |
+| `/find <TERM>` | Returns the list of tables matching the given search term, including their id. |
+| `/hs <TABLE NAME \| ID>` | Returns the highscore for the table matching the given name or id. |
+| `/ranks` | Returns the overall player ranking. |
+| `/recent` | Returns the latest highscores. |
+| `/player <PLAYER_INITIALS>` | Returns all data of this player. |
+
+Send **/commands** or **/help** at any time to get this list from the bot itself.
+
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/commands.png?raw=true" width="900" />
 
 _Discord Bot Commands_
-
-_**Note that this list may not be up-to-date and is subject to change.**_
 
 _**Unlike other bots, the commands for this bot can only be send as private messages. The bot will not respond if the command is executed
 on a channel. The reason for this is the support for multiple VPin bots on one Discord server to support multiplayer/multi-vpin challanges.**_

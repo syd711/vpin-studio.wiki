@@ -13,13 +13,64 @@ The editor supports multiple editing options, like font types, font sizes, headl
 The check if the layout works, the editor provides a sample selectors which shows all tables that currently have 
 a highscore.
 
+### Layer Editor
+
+The card layout is built from independent layers, each with its own settings panel and an eye icon to toggle its
+visibility. Most layers share a **position sub-editor** (X/Y position, width/height, and horizontal/vertical
+alignment) which you can also adjust by dragging the layer directly on the card preview.
+
+- **Background** - a solid color, the table's [default background](#default-background), or a fallback image of
+  your choice, with optional grayscale, alpha, brighten/darken and blur post-processing.
+
+  <img src="screenshots/layer-editor-background-layer.png" width="300" />
+
+- **Frame** - an optional border (size, radius, color) and margins around the card, plus zoom/pan controls for the
+  background image and an optional frame overlay image.
+
+  <img src="screenshots/layer-editor-frame-layer.png" width="300" />
+
+- **Manufacturer** - the manufacturer logo, with options to use the historical (year-appropriate) logo and to keep
+  its aspect ratio.
+
+  <img src="screenshots/layer-editor-manufacturer-layer.png" width="300" />
+
+- **Other Media** - embeds one of the table's other frontend media screens (e.g. DMD, Topper, GameInfo) as an
+  additional image on the card.
+
+  <img src="screenshots/layer-editor-other-media-layer.png" width="300" />
+
+- **Overlay** - plays a full-card video/image (e.g. a table's DMD screen) as an animated overlay while the card is shown.
+
+  <img src="screenshots/layer-editor-overlay-layer.png" width="300" />
+
+- **Scores** - the highscore list itself: font and color (with a separate color for friends' scores if
+  [VPin Mania](https://github.com/syd711/vpin-studio/wiki/Mania) social features are enabled), row spacing, maximum
+  number of scores shown, and toggles for rendering raw/unformatted scores, friends' highscores, rank positions and score dates.
+
+  <img src="screenshots/layer-editor-scores-layer.png" width="300" />
+
+- **Table Name** - font and color (or match the score color automatically), and whether to use the VPS name instead
+  of the display name, optionally including manufacturer and year.
+
+  <img src="screenshots/layer-editor-table-name-layer.png" width="300" />
+
+- **Title** - a free-text title with its own font and color.
+
+  <img src="screenshots/layer-editor-title-layer.png" width="300" />
+
+- **Wheel** - size and position of the table's wheel icon (always kept square).
+
+  <img src="screenshots/layer-editor-wheel-layer.png" width="300" />
+
+Use the **"Apply selected font settings to all templates"** option next to the Scores/Table Name/Title font pickers
+to copy a font choice across every template at once instead of one by one.
+
 > Note that for newly installed tables no highscore may be available until the table is played for the first time.
 
 If you still miss a table here, check the "Tables" metadata section if the ROM name is configured properly and highscore data is available.
 
 By default, the VPin Studio tries to resolve a default picture for every table.
-For more details about this resolving, see section [Default Backgrounds](https://github.com/syd711/vpin-studio/wiki/Tables#default-background)
-int the [Tables](https://github.com/syd711/vpin-studio/wiki/Tables) section.
+For more details about this resolving, see the [Default Background](#default-background) section below.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/cards/default-background.png?raw=true" width="600" />
 
@@ -32,6 +83,13 @@ To enable the highscore generation, a valid frontend target screen must be selec
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/cards/preferences.png?raw=true" width="600" />
 
+The card resolution is also configured here. It determines the output size of highscore cards and the background
+images extracted from backglass files and other media - changing it re-generates the default background of every
+table and may break existing highscore card layouts.
+
+<img src="screenshots/preferences-highscore-card-format.png" width="600" />
+
+_Highscore Card Resolution_
 
 ### Default Background
 

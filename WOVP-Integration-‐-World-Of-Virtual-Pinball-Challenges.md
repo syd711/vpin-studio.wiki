@@ -48,8 +48,8 @@ your account by the API key that was used.**
 
 ## Real DMD Support
 
-If you have a read DMD on your cabinet, no screenshot can be taken from this of course.
-But thanks to the freezy DMD device software, the VPin Studio can grep grep the frames from the DMD and use these as screenshot.
+If you have a real DMD on your cabinet, no screenshot can be taken from this of course.
+But thanks to the freezy DMD device software, the VPin Studio can grab the frames from the DMD and use these as screenshot.
 To allow the Studio to read these frame captures, you need to enable the network stream in the **DMD Device** preferences.
 You screenshots created in the pause menu should contain your DMD then too!
 

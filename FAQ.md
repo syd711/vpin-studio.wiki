@@ -1,1 +1,0 @@
-See https://github.com/syd711/vpin-studio/wiki/Troubleshooting

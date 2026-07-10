@@ -20,7 +20,7 @@ _Offline Competition Overview_
 If a Discord channel has been selected, a notification is sent once the competition starts.
 Another one is sent once the competition is finished, including the announcement of the winner.
 
-When new highscores are submitted, the initials of the player are mapped against the [built-in players](https://github.com/syd711/vpin-studio/wiki/Players#build-in-users) **and** the [Discord players](https://github.com/syd711/vpin-studio/wiki/Players#discord-users) of the server which has been selected for notifications.
+When new highscores are submitted, the initials of the player are mapped against the [built-in players](https://github.com/syd711/vpin-studio/wiki/Players#build-in-players) **and** the [Discord players](https://github.com/syd711/vpin-studio/wiki/Players#discord-players) of the server which has been selected for notifications.
 
 Note that only tables are supported for selection which have a recorded highscore. So either the nvram extraction with pinemhi must have been executed successfully at least once, or the table must have an EM or VPReg.stg entry.
 

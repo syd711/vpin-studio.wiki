@@ -16,8 +16,6 @@ The important part here are the **tags**.
 To configure this mapping, you have to copy the VPS link of a table into the **tags** field of the iScored table.
 You find the copy button for this URL in various parts of the VPin Studio.
 
-> 
-
 **Do not copy the original VPS URL from the browser. Only the VPin-Studio URLs contains the table version(!) information.**
 
 **Table Asset Manager**
