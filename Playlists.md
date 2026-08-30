@@ -1,6 +1,5 @@
 The playlist manager screen is accessible from the [Table Overview](https://github.com/syd711/vpin-studio/wiki/Tables) toolbar.
 Click this icon to open the Playlist Manager window.  
-<img width="38" alt="Screenshot 2025-05-23 at 1 59 00 PM" src="https://github.com/user-attachments/assets/014379d0-e496-4d60-a384-a3d6d334125a" />
 
 In this window you can manage the playlists. 
 Vpin Studio contains some unique icons for playlists with specific names. Any playlists with other names not in this list will default to an icon with the first letter of the playlist name. 
@@ -21,6 +20,8 @@ The text is anywhere in the playlist name. ("added" will match Just Added, Recen
 |00s|![Aughts](https://github.com/user-attachments/assets/e5d65fac-6b8c-4a99-b28b-f8b2c786c6de)|"aught"|Prefix|
 |10s|![10s](https://github.com/user-attachments/assets/a44cab3b-f7a6-4176-82c8-8b88f5f46bb8)|"10"|Anywhere|
 |10s|![10s](https://github.com/user-attachments/assets/a44cab3b-f7a6-4176-82c8-8b88f5f46bb8)|"tens"|Prefix|
+|20s|![20s](https://github.com/user-attachments/assets/917d9cd2-4252-4583-9a27-06b2b200d49a)|"2020"|Anywhere|
+|20s|![20s](https://github.com/user-attachments/assets/917d9cd2-4252-4583-9a27-06b2b200d49a)|"twent"|Prefix|
 |50s|![Fifties](https://github.com/user-attachments/assets/c1c585dd-b28b-484e-827f-0e5d100421a2)|"50"|Anywhere|
 |50s|![Fifties](https://github.com/user-attachments/assets/c1c585dd-b28b-484e-827f-0e5d100421a2)|"fift"|Prefix|
 |60s|![Sixties](https://github.com/user-attachments/assets/13807a68-503c-4f8a-9f70-b63e24414cdd)|"60"|Anywhere|
@@ -31,6 +32,7 @@ The text is anywhere in the playlist name. ("added" will match Just Added, Recen
 |80s|![Eighties](https://github.com/user-attachments/assets/3f7722bc-c9a0-471b-8bdd-d6bac66c8e41)|"eight"|Prefix|
 |90s|![Nineties](https://github.com/user-attachments/assets/357d9361-0a2e-42b4-a110-2f6615a2c6cc)|"90"|Anywhere|
 |90s|![Nineties](https://github.com/user-attachments/assets/357d9361-0a2e-42b4-a110-2f6615a2c6cc)|"nine"|Prefix|
+|Now|![Now](https://github.com/user-attachments/assets/3bf529cf-ebeb-4567-bdd3-868e3aa42f59)|"now"|Anywhere|
 |A to Z|![AtoZ](https://github.com/user-attachments/assets/7a304692-4d44-40b0-91e3-da43b6afe51c)|"a to z"|Exact|
 |A to Z|![AtoZ](https://github.com/user-attachments/assets/7a304692-4d44-40b0-91e3-da43b6afe51c)|"atoz"|Exact|
 |A to Z|![AtoZ](https://github.com/user-attachments/assets/7a304692-4d44-40b0-91e3-da43b6afe51c)|"a2z"|Exact|
