@@ -89,7 +89,7 @@ E.g. you can add the tag _Syd711_ and create a new SQL playlist with:
 
 This allows you to create separate playlists for every iScored Game Room.
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/6c9be51c-a323-410e-9d7b-c3abdf6278b9" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/6c9be51c-a323-410e-9d7b-c3abdf6278b9" />
 
 
 
