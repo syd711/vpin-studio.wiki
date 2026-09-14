@@ -85,7 +85,7 @@ iScored Game Rooms can be configured with tags. This means you can auto-tag tabl
 
 E.g. you can add the tag _Syd711_ and create a new SQL playlist with _SELECT * FROM Games WHERE visible=1 AND EMUID = 1 AND tags like '%Syd711%' AND TourneyID like '%iscored%' ORDER BY GameDisplay_. This allows you to create separate playlists for every iScored Game Room.
 
-<img width="700" height="1066" alt="image" src="https://github.com/user-attachments/assets/6c9be51c-a323-410e-9d7b-c3abdf6278b9" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/6c9be51c-a323-410e-9d7b-c3abdf6278b9" />
 
 
 
