@@ -77,6 +77,18 @@ If you want to allow only score submission for a table for every user, you can a
 
 iScored allows a player to submit multiple scores. If you want to multi-score submission for a table for every user, you can add the tag **vps:multiscore** to the list of tags in the lineup section of iScored. The VPin Studio will skip the check if the user has an existing score then.
 
+## iScored Playlists
+
+iScored Game Rooms can be configured with tags. This means you can auto-tag tables that are matched against one of the Game Rooms. The configuration dialog for a Game Room has an additional "Tags" field. These table tags are added or removed when the game room is synchronized. 
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/ef1e9316-ab95-4236-a390-9f202fde9bf3" />
+
+E.g. you can add the tag _Syd711_ and create a new SQL playlist with _SELECT * FROM Games WHERE visible=1 AND EMUID = 1 AND tags like '%Syd711%' AND TourneyID like '%iscored%' ORDER BY GameDisplay_. This allows you to create separate playlists for every iScored Game Room.
+
+<img width="700" height="1066" alt="image" src="https://github.com/user-attachments/assets/6c9be51c-a323-410e-9d7b-c3abdf6278b9" />
+
+
+
 ## My highscores are not submitted to the iScored Game Room!
 
 The highscore submission to iScored may fail for various reasons. 
