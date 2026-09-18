@@ -197,6 +197,6 @@
 ## [Preference Menu Hooks](https://github.com/syd711/vpin-studio/wiki/Preferences-Hooks)
 
 ## [Theming](https://github.com/syd711/vpin-studio/wiki/Theming)
-* [Notifications]()
-* [Pause Menu]()
+* [Notifications](https://github.com/syd711/vpin-studio/wiki/Theming#notification-theme)
+* [Pause Menu](https://github.com/syd711/vpin-studio/wiki/Theming#pause-menu-theme)
 
