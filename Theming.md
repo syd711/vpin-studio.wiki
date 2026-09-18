@@ -1,6 +1,6 @@
 # Notification Theme
 
-This folder lets you re-skin the on-screen notification popup (the overlay
+The folder `resources/themes/` lets you re-skin the on-screen notification popup (the overlay
 shown for events like a new highscore, table added, etc.) without rebuilding
 VPin Studio. This theming mechanism is **implemented and working**.
 
@@ -43,7 +43,7 @@ just delete your custom files from this folder).
 
 # Pause Menu Theme
 
-This folder lets you re-skin the persistent chrome of the in-game pause menu
+The folder `resources/themes/` lets you re-skin the persistent chrome of the in-game pause menu
 (the overlay shown when you pause a running table) without rebuilding VPin
 Studio.
 
