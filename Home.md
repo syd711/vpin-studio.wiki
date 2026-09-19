@@ -26,7 +26,13 @@ That's why every release comes with two different installers:
 
 **The other artifacts are only required for updates.**
 
-[Mac OS Install Instructions](https://github.com/syd711/vpin-studio/wiki/MacOS-Install-Instructions)
+## Mac OS Install Instructions
+
+You can find installation instructions for Mac OS here: [Mac OS Install Instructions](https://github.com/syd711/vpin-studio/wiki/MacOS-Install-Instructions)
+
+## Linux Install Instructions (Server)
+
+You can find installation instructions for the server running on Linux here: [Linux Server Install Instructions](https://github.com/syd711/vpin-studio/wiki/Linux-Server-Installation-Instructions)
 
 ## Getting Started
 
