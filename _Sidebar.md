@@ -130,6 +130,9 @@
 * [Synchronizing Tables & Scores](https://github.com/syd711/vpin-studio/wiki/Mania#synchronizing-tables--scores)
 * [Player Ranking](https://github.com/syd711/vpin-studio/wiki/Mania#player-ranking)
 * [Table Ranking](https://github.com/syd711/vpin-studio/wiki/Mania#table-ranking)
+* [VPin Mania Discord Bot](https://github.com/syd711/vpin-studio/wiki/VPin-Mania-Discord-Bot)
+  * [Server Admins](https://github.com/syd711/vpin-studio/wiki/VPin-Mania-Discord-Bot#for-discord-server-admins)
+  * [Players](https://github.com/syd711/vpin-studio/wiki/VPin-Mania-Discord-Bot#for-players)
 
 ## [Dashboard / Overlay App](https://github.com/syd711/vpin-studio/wiki/Dashboard)
 
