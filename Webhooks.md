@@ -1,43 +1,45 @@
-The VPin Studio server allows 3rd party integrations by using webhooks. 
+The VPin Studio server supports 3rd-party integrations through webhooks.
 This page shows which webhook events are available and how you can register them.
 
 
 ## Webhook Events
 
-The list below shows the endpoint webhooks can be registered for.
-**Note that currently only unauthorized HTTP calls are provided.**
+The list below shows the endpoints that webhooks can be registered for.
+**Note that currently only unauthenticated HTTP calls are supported.**
 
 
 | Endpoint           | Event   | Request Method  | Description                     |
 | ------------------ | --------| ----------------| --------------------------------|
-| Highscores         | UPDATE  | PUT             | If a highscore is updated, a registered webhook is called with a PUT request and an "id" parameter which contains the game id of the updated score.  |
-| Games              | CREATE  | POST            | If a game is imported to the frontend, a registered webhook is called with a POST request and an "id" parameter which contains the id of the new game. |
-| Games              | UPDATE  | PUT             | If a game is updated, a registered webhook is called with a PUT request and an "id" parameter which contains the game id of the updated game.  |
-| Games              | DELETE  | DELETE          | If a game is deleted, a registered webhook is called with a DELETE request and an "id" parameter which is appended as URL segment to the registered webhook URL.   |
-| Players            | CREATE  | POST            | If a player is created, a registered webhook is called with a POST request and an "id" parameter which contains the id of the new player. |
-| Players            | UPDATE  | PUT             | If a player is updated, a registered webhook is called with a POST request and an "id" parameter which contains the id of the player. |
-| Players            | DELETE  | DELETE          | If a player is deleted, a registered webhook is called with a DELETE request and an "id" parameter which is appended as URL segment to the registered webhook URL.   |
-| Pause              | UPDATE  | PUT             | If a table is paused (pause menu opened), a registered webhook is called with a PUT request and an "id" parameter which contains the game id of the paused table. |
-| Unpause            | UPDATE  | PUT             | If a table is unpaused (pause menu closed), a registered webhook is called with a PUT request and an "id" parameter which contains the game id of the table. |
+| Highscores         | UPDATE  | PUT             | If a highscore is updated, a registered webhook is called with a PUT request and an "id" parameter that contains the game id of the updated score. |
+| Games              | CREATE  | POST            | If a game is imported into the frontend, a registered webhook is called with a POST request and an "id" parameter that contains the id of the new game. |
+| Games              | UPDATE  | PUT             | If a game is updated, a registered webhook is called with a PUT request and an "id" parameter that contains the game id of the updated game. |
+| Games              | DELETE  | DELETE          | If a game is deleted, a registered webhook is called with a DELETE request. The game id is appended as a URL segment to the registered webhook URL. |
+| Players            | CREATE  | POST            | If a player is created, a registered webhook is called with a POST request and an "id" parameter that contains the id of the new player. |
+| Players            | UPDATE  | PUT             | If a player is updated, a registered webhook is called with a PUT request and an "id" parameter that contains the id of the player. |
+| Players            | DELETE  | DELETE          | If a player is deleted, a registered webhook is called with a DELETE request. The player id is appended as a URL segment to the registered webhook URL. |
+| Pause              | UPDATE  | PUT             | If a table is paused (pause menu opened), a registered webhook is called with a PUT request and an "id" parameter that contains the game id of the paused table. |
+| Unpause            | UPDATE  | PUT             | If a table is unpaused (pause menu closed), a registered webhook is called with a PUT request and an "id" parameter that contains the game id of the table. |
+| Launch             | UPDATE  | PUT             | If a table is launched, a registered webhook is called with a PUT request and an "id" parameter that contains the game id of the launched table. |
+| Exit               | UPDATE  | PUT             | If a table is exited, a registered webhook is called with a PUT request and an "id" parameter that contains the game id of the exited table. |
 
 
 ## Webhook Registration (UI)
 
 Webhooks can be registered via the UI by opening the corresponding preferences.
-**Note that the webhook sets passed via REST API are also shown here.**
+**Note that webhook sets registered via the REST API are also shown here.**
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/webhooks.png?raw=true" width="700" />
 
-The preference manage different sets of webhooks, including the optional static parameters.
+The preferences let you manage different sets of webhooks, including their optional static parameters.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/webhooks-dialog.png?raw=true" width="600" />
 
 ## Webhook Registration (Programmatically)
 
 In addition to the manual setup, webhooks can also be registered via a REST call to the Studio server.
-The example below shows an example of the JSON that needs to be passed to the REST endpoint 
+The example below shows the JSON that needs to be passed to the REST endpoint
 
-**http://_HOST_:8089/api/v1/webhooks** 
+**http://_HOST_:8089/api/v1/webhooks**
 
 via a POST call:
 
@@ -49,7 +51,7 @@ via a POST call:
     "scores": {
         "endpoint": "http://localhost:8080/webhook/addScore",
         "parameters": {
-            "roomID": 1, 
+            "roomID": 1,
             "customKey": "customValue"
         },
         "subscribe": ["update"]
@@ -68,40 +70,54 @@ via a POST call:
             "playerGroup": "VIP"
         },
         "subscribe": ["update", "delete", "create"]
+    },
+    "launch": {
+        "endpoint": "http://localhost:8080/webhook/tableLaunched",
+        "parameters": {
+            "roomID": 1
+        },
+        "subscribe": ["update"]
+    },
+    "exit": {
+        "endpoint": "http://localhost:8080/webhook/tableExited",
+        "parameters": {
+            "roomID": 1
+        },
+        "subscribe": ["update"]
     }
-} 
+}
 ```
 
-The "pause" and "unpause" webhook types follow the same structure as "games"/"players" (an "endpoint", optional
-"parameters" and a "subscribe" list) and can be added to the same JSON payload if you want to be notified when a
-table is paused or resumed via the pause menu.
+The "pause", "unpause", "launch" and "exit" webhook types follow the same structure as "games"/"players" (an "endpoint",
+optional "parameters" and a "subscribe" list) and can be added to the same JSON payload. Use "pause" and "unpause" if you
+want to be notified when a table is paused or resumed via the pause menu, and "launch" and "exit" if you want to be
+notified when a table is started or closed.
 
-You can delete webhooks using a DELETE request with the given URL and the UUID of the set to delete: **http://_HOST_:8089/api/v1/webhooks/{uuid}** 
+You can delete a webhook set using a DELETE request with the given URL and the UUID of the set to delete: **http://_HOST_:8089/api/v1/webhooks/{uuid}**
 
 ### Field Details
 
 | Field(s)           | Description                     |
 | ------------------ | --------------------------------|
-| name               | The name of the webhook set, select a meaningful name here since the result is also editable in the UI. |
-| uuid               | The unique id of the webhook. If a set with the given id exists, it will be overwritten. |
-| endpoint           | The webhook URL to be called |
-| parameters         | An optional map of fix parameters. This will be passed to all PUT and POST requests. |
-| subscribe          | The possible event types to register the webhook for: update, delete and create |
+| name               | The name of the webhook set. Choose a meaningful name, since it is also shown and editable in the UI. |
+| uuid               | The unique id of the webhook set. If a set with the given id already exists, it will be overwritten. |
+| endpoint           | The webhook URL to be called. |
+| parameters         | An optional map of fixed parameters. These are passed with all PUT and POST requests. |
+| subscribe          | The event types to register the webhook for: update, delete and create. |
 
-Note that the highscore webhook is only called for update events.
+Note that the highscore, pause, unpause, launch and exit webhooks are only called for update events.
 
 
 ## Public API Endpoints
 
-Since only ids are passed to the webhooks, these need a "return call" to retrieve the actual data.
-The list below shows the endpoints that can be used to retrieve the actual data for the events that have been fired.
+Since only ids are passed to the webhooks, a callback is required to retrieve the actual data.
+The list below shows the endpoints that can be used to retrieve the data for the events that have been fired.
 
 
 | URL                                             | Request Method   | Description                     | Status |
 | ----------------------------------------------- | -----------------| --------------------------------| ------ |
-| http://localhost:8089/api/v1/games              | GET              | Gets the list of all games registered at the frontend.  | TBD: payload too large |
-| http://localhost:8089/api/v1/games/{id}         | GET              | Gets the game with the given id.| TBD: playload too large |
+| http://localhost:8089/api/v1/games              | GET              | Gets the list of all games registered in the frontend. | TBD: payload too large |
+| http://localhost:8089/api/v1/games/{id}         | GET              | Gets the game with the given id. | TBD: payload too large |
 | http://localhost:8089/api/v1/players            | GET              | Gets the list of all players. | |
-| http://localhost:8089/api/v1/players/{id}       | GET              | Gets the player with the given id.| |
-| http://localhost:8089/api/v1/games/scores/{id}  | GET              | Gets the latest highscore for the game with the given id.| |
-
+| http://localhost:8089/api/v1/players/{id}       | GET              | Gets the player with the given id. | |
+| http://localhost:8089/api/v1/games/scores/{id}  | GET              | Gets the latest highscore for the game with the given id. | |
