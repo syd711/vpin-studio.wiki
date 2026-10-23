@@ -131,7 +131,7 @@ Sharing your activity is **disabled by default**. To enable it, open the VPin St
 the header toolbar and select **Data & Privacy Settings**. In the section **Discord Settings**, enable
 **Share my activity**.
 
-<img src="screenshots/vpin-mania-privacy-settings.png" width="600" />
+<img src="screenshots/mania/discord-privacy.png" width="700" />
 
 _Mania Privacy Settings_
 
