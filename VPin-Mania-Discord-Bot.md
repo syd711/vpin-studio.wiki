@@ -5,12 +5,15 @@ Unlike the [VPin Studio Discord bot](https://github.com/syd711/vpin-studio/wiki/
 create your own Discord application or bot token: a Discord server admin adds the bot once, and every member with a
 linked VPin Mania account can use it.
 
-The bot offers two features:
+The bot offers three features:
 
 - **Now Playing** - when a member starts a table on their cabinet, the bot posts the table into a configured channel.
   When the table is exited, the message is updated with the play duration.
-- **Challenges** - the server admin creates a challenge for a table and a duration. Every linked member who plays the
-  table during the challenge automatically takes part and the leaderboard in Discord is updated with every new score.
+- **Challenges** - the server admin creates a challenge for a table, with an end date or open-ended. Every linked member
+  who plays the table during the challenge automatically takes part and the leaderboard in Discord is updated with every
+  new score.
+- **Subscriptions** - the server admin posts a permanent leaderboard of a table into a channel. It shows the top places
+  of the regular VPin Mania highscores and is updated whenever they change.
 
 ## How It Works
 
@@ -20,6 +23,7 @@ VPin Studio (cabinet)            VPin Mania (app.vpin-mania.net)          Discor
 table started         ───────►   active table + start time       ───────► "Now Playing" message
 table exited          ───────►   play duration                   ───────► message updated
 new highscore         ───────►   score matches a challenge?      ───────► challenge leaderboard updated
+                                 top places of the table changed? ──────► subscription leaderboard updated
 ```
 
 The VPin Studio only talks to VPin Mania, using the same authentication as your registered cabinet. The bot token is
@@ -66,32 +70,102 @@ You can configure more than one channel, e.g. one per server category.
 
 ### Creating a Challenge
 
-Challenges are table competitions that run for a fixed number of days. Only members with the **Manage Server**
-permission can create or cancel challenges.
+Challenges are table competitions that start immediately and run until their end date, or until an admin finishes
+them. Only members with the **Manage Server** permission can create, finish or cancel challenges.
 
 Go into the channel where the challenge should be announced and run:
 
 ```
-/challenge create table:<table> days:<n> version:<version>
+/challenge create table:<table> version:<version> end:<end date>
 ```
 
 | Option | Description |
 |---|---|
 | `table` | The table to play. Start typing and select the table from the autocomplete list (based on the [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io/)). |
-| `days` | The duration of the challenge in days. The challenge starts immediately. |
-| `version` | The table version. Select it from the autocomplete list after you have selected the table. Scores of different table versions and ROMs are often not comparable, so all players should play the same version. |
+| `version` | The table version. Select it from the autocomplete list after you have selected the table, or select **Any version** to accept scores of all versions. Scores of different table versions and ROMs are often not comparable, so all players should play the same version. |
+| `end` | The last day of the challenge. Select a date from the suggestions, or type a date (`YYYY-MM-DD` or `DD.MM.YYYY`) or a number of days, up to 90 days ahead. The challenge ends at the end of that day. Select **No end date** for an open-ended challenge (see below). |
 
 The bot posts an announcement together with an (empty) leaderboard. Every time a participant achieves a new highscore
-on the challenge table, the leaderboard message is updated. When the challenge has expired, the bot posts the final
-results and closes the challenge.
+on the challenge table, the leaderboard message is updated. Three days before the end date, the bot posts a reminder (only for challenges that have been running for more than
+three days already).
+When the challenge has expired, the bot posts the final results and closes the challenge.
 
-Further commands:
+#### Open-ended Challenges
+
+A challenge created with **No end date** runs until an admin finishes it, e.g. for a permanent "table of the month"
+leaderboard. Its leaderboard shows _Open-ended, runs until it is finished_, and no reminder is posted. To close it and
+announce the winner, run:
+
+```
+/challenge finish id:<challenge id>
+```
+
+`/challenge finish` also works for challenges with an end date, to end them early.
+
+#### Further Commands
 
 | Command | Who | Description |
 |---|---|---|
-| `/challenge list` | everyone | Lists the active challenges of this server. |
+| `/challenge list` | everyone | Lists the active challenges of this server with their end date. |
 | `/challenge leaderboard` | everyone | Shows the current leaderboard of a challenge. |
+| `/challenge finish` | admins | Finishes a running challenge now and posts the final results. |
 | `/challenge cancel` | admins | Cancels a running challenge. No final results are posted. |
+
+#### Notifications and Announcement Channels
+
+A challenge doesn't flood your members with notifications. New scores only **edit** the existing leaderboard message,
+and Discord never notifies about edits. The players mentioned on the leaderboard are not pinged either.
+Only three new messages are posted per challenge:
+
+1. the announcement with the leaderboard when the challenge is created,
+2. the reminder three days before the end (if any),
+3. the final results, which ping only the winner.
+
+Whether members get a notification for these messages depends only on their notification settings for the channel,
+taking part in the challenge doesn't change this.
+
+Challenges can also be created in an **announcement channel**. Note that:
+
+- The bot needs the **Send Messages** and **Embed Links** permissions in that channel, which are usually restricted to
+  moderators.
+- The bot doesn't publish its messages, so servers that follow the channel don't receive them. Publishing the
+  leaderboard manually doesn't help either: the copy on the following servers doesn't receive the leaderboard updates.
+
+### Creating a Subscription
+
+A subscription monitors the VPin Mania highscores of a table. Unlike a challenge, it has no duration and no own
+scores: it shows the regular VPin Mania leaderboard of the table, the same one you see on https://app.vpin-mania.net/.
+Every score that is submitted to VPin Mania counts, no matter when it was achieved and whether the player is a member of
+your Discord server. Only members with the **Manage Server** permission can create or delete subscriptions.
+
+Go into the channel where the leaderboard should be posted and run:
+
+```
+/subscription create table:<table> version:<version> places:<number of places>
+```
+
+| Option | Description |
+|---|---|
+| `table` | The table to monitor. Start typing and select the table from the autocomplete list. |
+| `version` | The table version. Select it from the autocomplete list after you have selected the table, or select **Any version** to combine the scores of all versions. With **Any version**, every player is listed once with their best score of all versions. |
+| `places` | Optional, the number of places shown on the leaderboard, from 3 to 25. The default is 10. |
+
+The bot posts the leaderboard with the current top places. Whenever they change (a new score makes it into the top
+places, a player improves or a score is removed), the bot edits the message. The footer shows when the top places last
+changed. Like challenge leaderboards, the updates only edit the message, so nobody gets notified and nobody is pinged.
+Players are listed with their VPin Mania player name, linking a Discord account is not needed.
+
+Only scores that are also visible on the VPin Mania website are shown: scores of hidden or blocked players and denied
+scores don't show up.
+
+A server can have up to 25 subscriptions, and a channel can only have one subscription per table and version.
+
+| Command | Who | Description |
+|---|---|---|
+| `/subscription list` | everyone | Lists the subscriptions of this server with their channel. |
+| `/subscription delete` | admins | Stops a subscription. The leaderboard message is kept, but marked as stopped and no longer updated. |
+
+If the leaderboard message or its channel is deleted, the subscription is stopped automatically.
 
 ### Tips for Fair Challenges
 
@@ -157,8 +231,19 @@ soon as they play the challenge table. For this to work:
 - Use `/challenge list` and `/challenge leaderboard` on the Discord server to see the active challenges and your
   current position.
 
-If you don't want to take part in Discord challenges automatically, disable the corresponding option in your settings
-on https://app.vpin-mania.net/.
+#### Opting Out of Challenges
+
+You can choose where you take part in challenges in your **Settings** on https://app.vpin-mania.net/ (only shown while
+your Discord account is linked):
+
+- **Participate in Discord challenges** - turns challenges off completely, on all Discord servers.
+- **Challenge Servers & Channels** - lists the Discord servers with the VPin Mania bot that you are a member of, together
+  with the channels that have challenges and how many challenges are running there. Turn off **All challenges** of a
+  server, or the switch of a single channel, to stop taking part there.
+
+When you opt out of a server or channel, your scores in its **running** challenges are removed from the leaderboards.
+Results of finished challenges are kept. If you turn a server or channel back on, only the scores you achieve from then
+on count. Your opt-outs are kept when you disconnect and reconnect your Discord account.
 
 ---
 
@@ -169,5 +254,9 @@ on https://app.vpin-mania.net/.
 | The slash commands don't show up. | Wait a few minutes after adding the bot and restart your Discord client. Check that the bot is still a member of the server. |
 | "Now Playing" isn't posted. | Check that **Share my activity** is enabled in the Studio, that your Discord account is linked on vpin-mania.net, that `/nowplaying setup` has been run in the channel and that the bot is allowed to post there. |
 | The posted table has no image or a wrong name. | Check the VPS mapping of the table in the [Table Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#virtual-pinball-spreadsheet). |
-| My score doesn't show up in the challenge leaderboard. | Check that **Submit All Highscores** is enabled, that the score made it onto the local highscore list of the table and that it was achieved after the challenge start. You can trigger a sync for the table in the highscores section of the [Table Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#highscores). |
-| `/challenge create` is rejected. | You need the **Manage Server** permission on the Discord server. |
+| My score doesn't show up in the challenge leaderboard. | Check that **Submit All Highscores** is enabled, that the score made it onto the local highscore list of the table and that it was achieved after the challenge start. Also check in your [settings](#opting-out-of-challenges) that you haven't opted out of the challenges of that server or channel. You can trigger a sync for the table in the highscores section of the [Table Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#highscores). |
+| A Discord server is missing in **Challenge Servers & Channels**. | Only servers that have the VPin Mania bot installed and that your linked Discord account is a member of are listed. A channel only shows up once a challenge has been created in it. |
+| `/challenge create`, `finish` or `cancel` is rejected. | You need the **Manage Server** permission on the Discord server. |
+| A subscription leaderboard doesn't show a score. | The leaderboard shows the regular VPin Mania highscores: check that the score is listed on the table page at https://app.vpin-mania.net/ and that the subscription is for the version the score was achieved with. Removed scores and blocked players can take up to five minutes to disappear from the leaderboard. |
+| `/subscription create` or `delete` is rejected. | You need the **Manage Server** permission on the Discord server. |
+| An open-ended challenge never ends. | That's intended. Run `/challenge finish id:<challenge id>` to close it and post the results. |
