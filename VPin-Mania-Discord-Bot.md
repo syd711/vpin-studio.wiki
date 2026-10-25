@@ -60,13 +60,15 @@ cabinet (provided they have [linked their account and enabled sharing](#for-play
 the wheel or VPS image and a live "started X minutes ago" timestamp. When the table is exited, the message is updated
 with the final play duration.
 
-To stop the "Now Playing" posts in a channel, run in that channel:
+A server has one "Now Playing" channel: running `/nowplaying setup` in another channel moves the posts there.
+To stop the "Now Playing" posts on your server, run:
 
 ```
 /nowplaying disable
 ```
 
-You can configure more than one channel, e.g. one per server category.
+If the channel is deleted or the bot is removed from the server, the setup is removed automatically. Run
+`/nowplaying setup` again in a new channel to continue.
 
 ### Creating a Challenge
 
@@ -110,6 +112,16 @@ announce the winner, run:
 | `/challenge leaderboard` | everyone | Shows the current leaderboard of a challenge. |
 | `/challenge finish` | admins | Finishes a running challenge now and posts the final results. |
 | `/challenge cancel` | admins | Cancels a running challenge. No final results are posted. |
+
+#### Deleted Channels and Servers
+
+If the channel of a running challenge is deleted, the challenge is canceled automatically. The same happens to all
+running challenges of a server when the server is deleted or the bot is removed from it. This is detected within about
+an hour, or right away when the bot fails to update the leaderboard. The scores are kept, so players still find the
+challenge in their history on vpin-mania.net.
+
+If only the leaderboard message is deleted, the challenge keeps running and the final results are still posted into the
+channel. The leaderboard itself is gone though, use `/challenge leaderboard` to see the current standings.
 
 #### Notifications and Announcement Channels
 
@@ -165,7 +177,10 @@ A server can have up to 25 subscriptions, and a channel can only have one subscr
 | `/subscription list` | everyone | Lists the subscriptions of this server with their channel. |
 | `/subscription delete` | admins | Stops a subscription. The leaderboard message is kept, but marked as stopped and no longer updated. |
 
-If the leaderboard message or its channel is deleted, the subscription is stopped automatically.
+If the leaderboard message or its channel is deleted, the subscription is stopped automatically. The same happens to all
+subscriptions of a server when the server is deleted or the bot is removed from it. A stopped subscription no longer
+counts towards the limit of 25. If the bot can't post the leaderboard when you create a subscription (e.g. because it
+is missing permissions in the channel), no subscription is created.
 
 ### Tips for Fair Challenges
 
@@ -255,8 +270,9 @@ on count. Your opt-outs are kept when you disconnect and reconnect your Discord 
 | "Now Playing" isn't posted. | Check that **Share my activity** is enabled in the Studio, that your Discord account is linked on vpin-mania.net, that `/nowplaying setup` has been run in the channel and that the bot is allowed to post there. |
 | The posted table has no image or a wrong name. | Check the VPS mapping of the table in the [Table Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#virtual-pinball-spreadsheet). |
 | My score doesn't show up in the challenge leaderboard. | Check that **Submit All Highscores** is enabled, that the score made it onto the local highscore list of the table and that it was achieved after the challenge start. Also check in your [settings](#opting-out-of-challenges) that you haven't opted out of the challenges of that server or channel. You can trigger a sync for the table in the highscores section of the [Table Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#highscores). |
-| A Discord server is missing in **Challenge Servers & Channels**. | Only servers that have the VPin Mania bot installed and that your linked Discord account is a member of are listed. A channel only shows up once a challenge has been created in it. |
+| A Discord server is missing in **Challenge Servers & Channels**. | Only servers that have the VPin Mania bot installed and that your linked Discord account is a member of are listed. A channel only shows up once a challenge has been created in it. Deleted channels are only listed while you have opted out of them. |
 | `/challenge create`, `finish` or `cancel` is rejected. | You need the **Manage Server** permission on the Discord server. |
 | A subscription leaderboard doesn't show a score. | The leaderboard shows the regular VPin Mania highscores: check that the score is listed on the table page at https://app.vpin-mania.net/ and that the subscription is for the version the score was achieved with. Removed scores and blocked players can take up to five minutes to disappear from the leaderboard. |
 | `/subscription create` or `delete` is rejected. | You need the **Manage Server** permission on the Discord server. |
+| A challenge or subscription is gone from `/challenge list` or `/subscription list`. | Its channel was deleted or the bot was removed from the server, see [Deleted Channels and Servers](#deleted-channels-and-servers). |
 | An open-ended challenge never ends. | That's intended. Run `/challenge finish id:<challenge id>` to close it and post the results. |
