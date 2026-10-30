@@ -122,6 +122,8 @@
 
 ## [VR Support](https://github.com/syd711/vpin-studio/wiki/VR-Support)
 
+* [VR Table .ini Files](https://github.com/syd711/vpin-studio/wiki/VR-Support#vr-table-ini-files)
+
 ## [VPin Mania](https://github.com/syd711/vpin-studio/wiki/Mania)
 
 * [Registering Your Cabinet](https://github.com/syd711/vpin-studio/wiki/Mania#registering-your-cabinet)

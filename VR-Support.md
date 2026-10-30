@@ -66,6 +66,67 @@ This tab contains a script editor (identical in structure to the regular Launch 
 
 ---
 
+## VR Table .ini Files
+
+VPinball X reads table settings from the `.ini` file next to the table (`<table>.ini`). Settings that work on the desktop, e.g. for the camera or the playfield view, often don't work in VR. You can give a table its own VR `.ini` file, which is used instead of the table's `.ini` file while VR mode is on.
+
+The VR `.ini` file is stored next to the table as `<table>.vr.ini`. VPinball X itself never reads this file. VPin Studio puts it in place when the table is started in VR mode.
+
+### Creating a VR .ini File
+
+When VR support is enabled, the table data section of the table sidebar shows the **VR .ini File** entry below the `.ini`, `.res` and `.pov` files:
+
+| Button | Action |
+|--------|--------|
+| **Copy** | Creates `<table>.vr.ini` as a copy of the table's `.ini` file. If the table has no `.ini` file, an empty file is created. |
+| **Edit** | Opens the VR `.ini` file in the text editor. |
+| **Delete** | Deletes the VR `.ini` file. |
+
+The VR `.ini` file can't be created or deleted while the table is being played in VR mode.
+
+### Table Launch and Exit
+
+The VR `.ini` file is only used when VR support is enabled, VR mode is on, the table is a VPX table and the table has a `<table>.vr.ini` file. In all other cases, the table is started with its `.ini` file as usual.
+
+When the table is started:
+
+1. The table's `.ini` file is renamed to `<table>.ini.desktop`.
+2. The VR `.ini` file `<table>.vr.ini` is renamed to `<table>.ini`.
+
+This happens before the frontend starts VPinball X, so the table always starts with the VR settings.
+
+When the table is exited, the files are renamed back:
+
+1. The active `<table>.ini` (the VR version) is renamed to `<table>.vr.ini`. Changes that VPinball X saved during the VR session are kept in the VR `.ini` file.
+2. `<table>.ini.desktop` is renamed back to `<table>.ini`.
+
+The exit is handled even if VR mode was turned off while the table was running.
+
+Tables started from VPin Studio with the play button also get their VR `.ini` file. There is no exit event for these tables, so their `.ini` file is restored in one of the ways described below.
+
+### Recovery
+
+VPin Studio keeps a list of all tables whose VR `.ini` file is in place in `resources/vr/active-table-ini-swaps.txt`. If the exit event is missed, e.g. because VPinball X crashed, the original `.ini` files are restored:
+
+- when VR mode is turned off,
+- when the frontend is started, exited or restarted, as long as no table is running,
+- when another table is started,
+- when the VPin Studio Server is started.
+
+### Table Operations and Backups
+
+The VR `.ini` file belongs to its table:
+
+- Renaming, cloning, moving and deleting a table also renames, clones, moves and deletes its VR `.ini` file. It is deleted together with the table's `.ini` file.
+- Table backups include the VR `.ini` file when the `.ini` option is enabled in the backup settings. When the backup is restored, the file is restored as `<table>.vr.ini` and doesn't replace the table's `.ini` file. A backup that is created while the table is played in VR mode still contains both files with their correct names.
+- Uploading a file that ends with `.vr.ini` as the `.ini` file of a table installs it as the table's VR `.ini` file.
+
+### Logging
+
+Every file that is renamed, copied or deleted when VR mode is toggled or a table is started or exited is written to the server log, together with the reason when a file is skipped. The entries for the table `.ini` files start with `[VR ini]`.
+
+---
+
 ## What Happens When VR Mode Is Toggled
 
 Toggling VR mode triggers an automated sequence that reconfigures all VPX emulators simultaneously. The steps are:
@@ -92,7 +153,8 @@ Toggling VR mode triggers an automated sequence that reconfigures all VPX emulat
    - The backup `dmddevice.ini.vr` is renamed back to `dmddevice.ini`.
    - The same process is applied to `vpinballx.ini`.
 4. **Emulator cache cleared.**
-5. **UI updated** — The toolbar button icon returns to gray. The emulator editor becomes editable again.
+5. **Table .ini files restored** — Tables whose VR `.ini` file is still in place get their original `.ini` file back (see [Recovery](#recovery)).
+6. **UI updated** — The toolbar button icon returns to gray. The emulator editor becomes editable again.
 
 ---
 
@@ -103,6 +165,7 @@ VR replacement files are stored under the VPin Studio resources directory:
 ```
 resources/
 └── vr/
+    ├── active-table-ini-swaps.txt  ← tables whose VR .ini file is in place (exists only while one is)
     └── {emulatorId}/
         ├── dmddevice.ini      ← uploaded VR version
         └── vpinballx.ini      ← uploaded VR version
@@ -116,4 +179,14 @@ Backups created when VR mode is enabled:
 ├── dmddevice.ini.vr           ← backup of original (exists only while VR is on)
 ├── vpinballx.ini              ← active file (VR version while VR is on)
 └── vpinballx.ini.vr           ← backup of original (exists only while VR is on)
+```
+
+Table `.ini` files, next to the table:
+
+```
+<tables folder>/
+├── <table>.vpx
+├── <table>.ini                ← table settings (VR version while the table is played in VR)
+├── <table>.vr.ini             ← VR version (renamed to <table>.ini while the table is played in VR)
+└── <table>.ini.desktop        ← original <table>.ini (exists only while the table is played in VR)
 ```
