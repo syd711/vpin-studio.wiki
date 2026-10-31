@@ -106,7 +106,7 @@ This way, you only see the scores of your users on Discord notifications and the
 
 ## Highscore Reset and Backup
 
-The VPin Studio allows to reset highscores and even requires it for [online competitions on Discord](https://github.com/syd711/vpin-studio/wiki/Discord-Integration#multiplayer-competitions).
+The VPin Studio allows to reset highscores, e.g. before starting a competition.
 Of course, no one wants to loose their highscores, that's why the VPin Studio backups of highscores.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/highscores/backups.png?raw=true" width="600" />

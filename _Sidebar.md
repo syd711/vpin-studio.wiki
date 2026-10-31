@@ -148,10 +148,7 @@
 ## [Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions)
 
 * [Offline Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions#offline-competitions)
-* [Discord Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions#discord-competitions)
-* [How Discord Competitions Work](https://github.com/syd711/vpin-studio/wiki/Competitions#how-discord-competitions-work)
 * [Competition Badges](https://github.com/syd711/vpin-studio/wiki/Competitions#competition-badges)
-* [Table Subscriptions](https://github.com/syd711/vpin-studio/wiki/Competitions#table-subscriptions)
 
 ## [World Of Virtual Pinball Challenges](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges)
 

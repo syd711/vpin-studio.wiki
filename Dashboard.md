@@ -82,8 +82,7 @@ _Player Ranking Points_
 
 ### Offline / Online Competition Widget
 
-The dashboard shows two type of competition widgets: offline competition and Discord (online) competition.
-The widgets shows all mandatory information about an active competition such as the name, start- and end-date and
+The competition widget shows all mandatory information about an active competition such as the name, start- and end-date and
 the current highscore.
 
 When the widget is used on for the VPin overlay, the widgets shows an additionial row with the first place and some other additional data:

@@ -190,8 +190,7 @@ is missing permissions in the channel), no subscription is created.
   Grand Champion) can be detected. Ask your players to back up and reset the highscores of the challenge table before
   they start, see [Highscore Reset and Backup](https://github.com/syd711/vpin-studio/wiki/Highscores#highscore-reset-and-backup).
 - **Only new scores count.** Scores achieved before the challenge start are ignored.
-- **Table settings can't be verified.** Balls per game, difficulty etc. are trust-based, just like with the
-  [Discord Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions#discord-competitions). Mention the
+- **Table settings can't be verified.** Balls per game, difficulty etc. are trust-based. Mention the
   expected settings in your announcement.
 
 ---

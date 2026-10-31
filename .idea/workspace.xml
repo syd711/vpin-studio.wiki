@@ -4,8 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b07e945d-0a03-4372-bf4f-9fbb9e81c88a" name="Changes" comment="">
+    <list default="true" id="b07e945d-0a03-4372-bf4f-9fbb9e81c88a" name="Changes" comment="mania community app">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Competitions.md" beforeDir="false" afterPath="$PROJECT_DIR$/Competitions.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dashboard.md" beforeDir="false" afterPath="$PROJECT_DIR$/Dashboard.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Discord-Integration.md" beforeDir="false" afterPath="$PROJECT_DIR$/Discord-Integration.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Highscores.md" beforeDir="false" afterPath="$PROJECT_DIR$/Highscores.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/VPin-Mania-Discord-Bot.md" beforeDir="false" afterPath="$PROJECT_DIR$/VPin-Mania-Discord-Bot.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -117,7 +123,15 @@
       <option name="project" value="LOCAL" />
       <updated>1792908539352</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="mania community app">
+      <option name="closed" value="true" />
+      <created>1793357087642</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1793357087642</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
