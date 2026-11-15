@@ -93,6 +93,11 @@
 * [Create Backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups#create-backups)
 * [Restore backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups#restore-backups)
 
+## [VPX 10.8.1 Migration](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration)
+* [Move Table…](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#move-table)
+* [Which files are moved where?](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#which-files-are-moved-where)
+* [VPX 10.8.1 Folder Structure](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#vpx-1081-folder-structure)
+
 ## [System Manager](https://github.com/syd711/vpin-studio/wiki/System-Manager)
 * [Updates](https://github.com/syd711/vpin-studio/wiki/System-Manager#updates)
 * [Emulators](https://github.com/syd711/vpin-studio/wiki/System-Manager#emulators)

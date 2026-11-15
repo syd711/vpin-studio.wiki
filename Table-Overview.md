@@ -126,6 +126,7 @@ _PinVol Settings_
 - **Launch** (Ctrl+L) - starts the table.
 - **Backup Table(s)** (Ctrl+B) *(bulk)* - see [Table Backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups).
 - **Tag Table(s)** (Ctrl+T) *(bulk)* - see [Tagging Tables](#tagging-tables) below.
+- **Move Table(s)** (Shift+F6) / **Clone Table(s)** (Shift+F7) *(bulk)* - moves or copies tables to another VPX emulator, only shown if more than one VPX emulator is configured. See [VPX 10.8.1 Migration](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration).
 - **Delete** (Delete key) *(bulk)*
 
 The full shortcut list is also available under **Preferences -> Shortcuts**.

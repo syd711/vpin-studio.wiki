@@ -109,9 +109,25 @@ announce the winner, run:
 | Command | Who | Description |
 |---|---|---|
 | `/challenge list` | everyone | Lists the active challenges of this server with their end date. |
-| `/challenge leaderboard` | everyone | Shows the current leaderboard of a challenge. |
+| `/challenge leaderboard` | everyone | Shows the current leaderboard of a challenge. This is a snapshot that is not updated. |
 | `/challenge finish` | admins | Finishes a running challenge now and posts the final results. |
 | `/challenge cancel` | admins | Cancels a running challenge. No final results are posted. |
+| `/challenge move` | admins | Moves the leaderboard of a running challenge into another channel, see below. |
+
+#### Moving a Challenge into Another Channel
+
+Only the leaderboard message the bot posted itself is updated. A forwarded or copied leaderboard, or the output of
+`/challenge leaderboard`, is not updated. To show a running challenge in another channel, move it:
+
+```
+/challenge move id:<challenge id> channel:<channel>
+```
+
+Without `channel`, the challenge is moved into the channel where you run the command. The bot posts a new leaderboard
+into the new channel and deletes the old leaderboard message. The scores are kept. From then on, the reminder and the
+final results are posted into the new channel. [Channel opt-outs](#opting-out-of-challenges) of the new channel apply
+to new scores. The bot needs the **Send Messages** and **Embed Links** permissions in the new channel, otherwise the
+challenge stays where it is.
 
 #### Deleted Channels and Servers
 
@@ -211,7 +227,60 @@ To show up in "Now Playing" posts and to take part in challenges, you need:
 VPin Mania only requests the `identify` scope, i.e. it only stores your Discord user id and user name. It can't read
 your messages or servers. A Discord account can only be linked to one VPin Mania account.
 
-To unlink your account, click **Disconnect Discord** in the same settings.
+To unlink your account, click **Disconnect Discord** in the same settings. This removes the challenge scores of all
+players that take part with your Discord account, players with an own Discord account (see below) keep theirs.
+
+### Several Players on One Cabinet
+
+The Discord account you link in your settings belongs to your VPin Mania login, i.e. to the cabinet owner. **All
+highscores of all players of your cabinet(s) are posted into Discord challenges under your Discord account**, until an
+additional player has linked their own Discord account. The leaderboard then shows e.g. `@you (Player 2)` for scores
+of another player, and when that player wins, you are pinged.
+
+Additional players need to link their Discord account separately. They don't need an own VPin Mania login for this:
+
+1. Log in at https://app.vpin-mania.net/ and open **My Cabinet**.
+2. Select the player in the **Player Settings**.
+3. In the **Discord** section, click **Create Invite Link** and copy the link.
+4. Send the link to the player (e.g. as a Discord direct message).
+5. The player opens the link, clicks **Link with Discord** and authorizes VPin Mania with **their own** Discord
+   account.
+
+> Open the invite link on the player's own device, or log out of Discord in the browser first. If the browser is
+> logged in to Discord with your account, Discord shows your account in the authorization dialog. The link refuses
+> the cabinet owner's Discord account, so nothing is linked by mistake, and the player can simply try again.
+
+An invite link is valid for 7 days and can be used once. Creating a new link makes the previous one invalid. The
+**Discord** section of the player shows the linked Discord account, a pending invite link (to copy it again), and
+**Remove Discord Account** / **Cancel Invite**. A Discord account can only be linked to one player of a cabinet.
+
+From then on, the scores of that player count with the player's Discord account:
+
+- The player must be a member of the Discord server of the challenge, your membership doesn't matter for this player.
+- The leaderboards of running challenges are updated right away and mention the player's account instead of yours.
+  Scores the player already achieved in running challenges are kept.
+- The player can check the link with `/mania status`.
+- **Participate in Discord challenges** in your settings still turns challenges off for all players of your cabinets.
+  Your [server and channel opt-outs](#opting-out-of-challenges) only apply to the players that use your Discord
+  account.
+
+#### Only Posting the Scores of Your Own Player
+
+If other people play on your cabinet but don't want to link a Discord account, you can make sure their highscores are
+not posted under your Discord name: select the player in **My Cabinet** and uncheck **Post the highscores of this
+player into Discord challenges under my Discord account** in the **Discord** section. Do this for every player except
+your own main player.
+
+- New highscores of that player are not posted into challenges any more.
+- The player's scores already posted under your Discord account are removed from running challenges, the leaderboards
+  are updated right away. Finished challenges are not changed.
+- If the player links an own Discord account later, their scores count with that account as described above. The
+  option only applies while the player has no own Discord account.
+
+If you remove the Discord account of a player, the player takes part with your Discord account again (unless you
+unchecked the option above) and keeps their challenge scores. Deleting the player removes the link and the player's challenge scores.
+
+"Now Playing" posts are made per cabinet and always mention the Discord account of the cabinet owner.
 
 ### Sharing Your Activity ("Now Playing")
 
@@ -240,7 +309,9 @@ soon as they play the challenge table. For this to work:
 
 - **Submit All Highscores** must be enabled in the [Mania Privacy Settings](https://github.com/syd711/vpin-studio/wiki/Mania#data-submission),
   because the challenge leaderboard is built from the scores your cabinet submits to VPin Mania.
-- The player who achieved the score must be a registered VPin Mania player of your cabinet.
+- The player who achieved the score must be a registered VPin Mania player of your cabinet. The score is posted under
+  the player's own Discord account if one is linked, otherwise under yours (see
+  [Several Players on One Cabinet](#several-players-on-one-cabinet)).
 - You should play the table version that was selected for the challenge.
 - Use `/challenge list` and `/challenge leaderboard` on the Discord server to see the active challenges and your
   current position.
@@ -268,7 +339,13 @@ on count. Your opt-outs are kept when you disconnect and reconnect your Discord 
 | The slash commands don't show up. | Wait a few minutes after adding the bot and restart your Discord client. Check that the bot is still a member of the server. |
 | "Now Playing" isn't posted. | Check that **Share my activity** is enabled in the Studio, that your Discord account is linked on vpin-mania.net, that `/nowplaying setup` has been run in the channel and that the bot is allowed to post there. |
 | The posted table has no image or a wrong name. | Check the VPS mapping of the table in the [Table Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#virtual-pinball-spreadsheet). |
+| The challenge leaderboard in another channel isn't updated. | Only the leaderboard message the bot posted is updated, forwarded or copied leaderboards and `/challenge leaderboard` are snapshots. Use [`/challenge move`](#moving-a-challenge-into-another-channel) to move the challenge into the other channel. |
 | My score doesn't show up in the challenge leaderboard. | Check that **Submit All Highscores** is enabled, that the score made it onto the local highscore list of the table and that it was achieved after the challenge start. Also check in your [settings](#opting-out-of-challenges) that you haven't opted out of the challenges of that server or channel. You can trigger a sync for the table in the highscores section of the [Table Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar#highscores). |
+| The scores of another player of my cabinet show up under my Discord account. | That's the default: all players use the Discord account of the cabinet owner. Send the player an [invite link](#several-players-on-one-cabinet), or [stop posting that player's scores](#only-posting-the-scores-of-your-own-player). |
+| The scores of a player of my cabinet don't show up in a challenge at all. | Check in **My Cabinet** that **Post the highscores of this player into Discord challenges under my Discord account** is checked for that player. |
+| The invite link says "This is the Discord account of the cabinet owner". | The browser is logged in to Discord with the owner's account. Open the link on the player's own device or log out of Discord first, then click **Link with Discord** again. |
+| The invite link is invalid or has expired. | Invite links are valid for 7 days and can be used once. Create a new one in **My Cabinet**. |
+| The scores of a player with an own Discord account don't show up in a challenge. | The player's Discord account must be a member of the challenge's Discord server. |
 | A Discord server is missing in **Challenge Servers & Channels**. | Only servers that have the VPin Mania bot installed and that your linked Discord account is a member of are listed. A channel only shows up once a challenge has been created in it. Deleted channels are only listed while you have opted out of them. |
 | `/challenge create`, `finish` or `cancel` is rejected. | You need the **Manage Server** permission on the Discord server. |
 | A subscription leaderboard doesn't show a score. | The leaderboard shows the regular VPin Mania highscores: check that the score is listed on the table page at https://app.vpin-mania.net/ and that the subscription is for the version the score was achieved with. Removed scores and blocked players can take up to five minutes to disappear from the leaderboard. |
