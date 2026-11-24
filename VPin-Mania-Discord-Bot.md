@@ -186,6 +186,9 @@ Players are listed with their VPin Mania player name, linking a Discord account 
 Only scores that are also visible on the VPin Mania website are shown: scores of hidden or blocked players and denied
 scores don't show up.
 
+If a cabinet owner enabled **Merge players with the same initials on my cabinets** in the VPin Mania settings, the
+player is listed only once, with their best score from all of the owner's cabinets.
+
 A server can have up to 25 subscriptions, and a channel can only have one subscription per table and version.
 
 | Command | Who | Description |
