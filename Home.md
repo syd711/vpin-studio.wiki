@@ -9,6 +9,9 @@ The VPin Studio is a toolbox for Visual Pinball tables. It provides various feat
 - Discord integration
 - highscore card generation
 - competitions
+- achievements, badges and levels
+- media recording
+- webhooks and AI assistant (MCP) integration
 
 
 ## Download & Installation
@@ -35,6 +38,8 @@ You can find installation instructions for Mac OS here: [Mac OS Install Instruct
 You can find installation instructions for the server running on Linux here: [Linux Server Install Instructions](https://github.com/syd711/vpin-studio/wiki/Linux-Server-Installation-Instructions)
 
 ## Getting Started
+
+New to the VPin Studio? Follow the [Get Started](https://github.com/syd711/vpin-studio/wiki/Get-Started) guide.
 
 Visit the YouTube channel: https://www.youtube.com/@vpin-studio/videos
 
@@ -81,6 +86,19 @@ You have feedback or want to report a bug? Join the VPin Studio Discord server!
 Please do not hesitate to report bugs of feature requests on Github.
 https://github.com/syd711/vpin-studio/issues
 You can also get in contact using the Discord server above.
+
+## Features
+
+| Area | Pages |
+|---|---|
+| Tables | [Table Overview](https://github.com/syd711/vpin-studio/wiki/Table-Overview), [Table Sidebar](https://github.com/syd711/vpin-studio/wiki/Table-Sidebar), [Table Data Manager](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager), [Table Asset Manager](https://github.com/syd711/vpin-studio/wiki/Table-Asset-Manager), [Table Validations](https://github.com/syd711/vpin-studio/wiki/Table-Validations), [Table Scans](https://github.com/syd711/vpin-studio/wiki/Table-Scans), [Playlists](https://github.com/syd711/vpin-studio/wiki/Playlists), [Table Statistics](https://github.com/syd711/vpin-studio/wiki/Table-Statistics) |
+| Backglasses and media | [Backglass Manager](https://github.com/syd711/vpin-studio/wiki/Backglass-Manager), [Media Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder), [Importing Visual Pinball Archives](https://github.com/syd711/vpin-studio/wiki/Importing-Visual-Pinball-Archives) |
+| Backups and files | [Table Backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups), [VPXZ Files](https://github.com/syd711/vpin-studio/wiki/VPXZ-Files), [VPX 10.8.1 Migration](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration), [Data Export](https://github.com/syd711/vpin-studio/wiki/Data-Export) |
+| Highscores and players | [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores), [Highscore Cards](https://github.com/syd711/vpin-studio/wiki/Highscore-Cards), [Players](https://github.com/syd711/vpin-studio/wiki/Players), [Achievements](https://github.com/syd711/vpin-studio/wiki/Achievements) |
+| Competitions | [Competitions](https://github.com/syd711/vpin-studio/wiki/Competitions), [iScored](https://github.com/syd711/vpin-studio/wiki/iScored), [World of Virtual Pinball](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges), [VPin Mania](https://github.com/syd711/vpin-studio/wiki/Mania) |
+| On the cabinet | [Dashboard / Overlay](https://github.com/syd711/vpin-studio/wiki/Dashboard), [Pause Menu](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#pause-menu-preferences), [Notifications](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#notifications), [VR Support](https://github.com/syd711/vpin-studio/wiki/VR-Support) |
+| System | [System Manager](https://github.com/syd711/vpin-studio/wiki/System-Manager), [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager), [Jobs](https://github.com/syd711/vpin-studio/wiki/Jobs), [Preferences](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences), [Theming](https://github.com/syd711/vpin-studio/wiki/Theming) |
+| Integrations | [Discord](https://github.com/syd711/vpin-studio/wiki/Discord-Integration), [Webhooks](https://github.com/syd711/vpin-studio/wiki/Webhooks), [AI Assistants (MCP)](https://github.com/syd711/vpin-studio/wiki/AI-Assistants), [Preference Menu Hooks](https://github.com/syd711/vpin-studio/wiki/Preferences-Hooks) |
 
 ## Third Party Integrations
 

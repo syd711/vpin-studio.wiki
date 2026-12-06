@@ -1,123 +1,146 @@
-The VPin Studio server supports 3rd-party integrations through webhooks.
-This page shows which webhook events are available and how you can register them.
+Webhooks send an HTTP call to your own endpoint whenever something happens on the cabinet. Use them to integrate
+VPin Studio with home automation (Home Assistant, Node-RED, n8n, IFTTT, …) or your own services.
 
-
-## Webhook Events
-
-The list below shows the endpoints that webhooks can be registered for.
-**Note that currently only unauthenticated HTTP calls are supported.**
-
-
-| Endpoint           | Event   | Request Method  | Description                     |
-| ------------------ | --------| ----------------| --------------------------------|
-| Highscores         | UPDATE  | PUT             | If a highscore is updated, a registered webhook is called with a PUT request and an "id" parameter that contains the game id of the updated score. |
-| Games              | CREATE  | POST            | If a game is imported into the frontend, a registered webhook is called with a POST request and an "id" parameter that contains the id of the new game. |
-| Games              | UPDATE  | PUT             | If a game is updated, a registered webhook is called with a PUT request and an "id" parameter that contains the game id of the updated game. |
-| Games              | DELETE  | DELETE          | If a game is deleted, a registered webhook is called with a DELETE request. The game id is appended as a URL segment to the registered webhook URL. |
-| Players            | CREATE  | POST            | If a player is created, a registered webhook is called with a POST request and an "id" parameter that contains the id of the new player. |
-| Players            | UPDATE  | PUT             | If a player is updated, a registered webhook is called with a PUT request and an "id" parameter that contains the id of the player. |
-| Players            | DELETE  | DELETE          | If a player is deleted, a registered webhook is called with a DELETE request. The player id is appended as a URL segment to the registered webhook URL. |
-| Pause              | UPDATE  | PUT             | If a table is paused (pause menu opened), a registered webhook is called with a PUT request and an "id" parameter that contains the game id of the paused table. |
-| Unpause            | UPDATE  | PUT             | If a table is unpaused (pause menu closed), a registered webhook is called with a PUT request and an "id" parameter that contains the game id of the table. |
-| Launch             | UPDATE  | PUT             | If a table is launched, a registered webhook is called with a PUT request and an "id" parameter that contains the game id of the launched table. |
-| Exit               | UPDATE  | PUT             | If a table is exited, a registered webhook is called with a PUT request and an "id" parameter that contains the game id of the exited table. |
-
+Webhooks are configured in **Preferences → Integrations**. A **webhook set** has a name, an "Enabled" flag and one
+webhook per event source. Disabled sets and webhooks without endpoint URL are not called.
 
 ## Webhook Registration (UI)
 
-Webhooks can be registered via the UI by opening the corresponding preferences.
-**Note that webhook sets registered via the REST API are also shown here.**
+Webhook sets registered via the REST API are also shown here.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/webhooks.png?raw=true" width="700" />
 
-The preferences let you manage different sets of webhooks, including their optional static parameters.
-
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/webhooks-dialog.png?raw=true" width="600" />
 
-## Webhook Registration (Programmatically)
+## Event sources
 
-In addition to the manual setup, webhooks can also be registered via a REST call to the Studio server.
-The example below shows the JSON that needs to be passed to the REST endpoint
+| Webhook | `type` | Events | `id` |
+|---|---|---|---|
+| Games | `game` | create (new table found or uploaded), update (you saved the table data, the VPS link or the version), delete (table deleted from the frontend) | game id |
+| Highscores | `score` | update, once per changed highscore position | **game id** |
+| Players | `player` | create, update, delete | player id |
+| Game Pause / Unpause | `pause` / `unpause` | update (pause menu shown / hidden) | game id |
+| Table Launch / Exit | `launch` / `exit` | update | game id |
 
-**http://_HOST_:8089/api/v1/webhooks**
+Only the event types checked for a webhook are sent. Internal updates of a table (highscore event logs, VPS update
+checks, launches) don't send a "game update".
 
-via a POST call:
+## Requests
 
-```
+| Event | Method | URL | Body |
+|---|---|---|---|
+| create | `POST` | endpoint | JSON payload |
+| update | `PUT` (or `POST`, see "Update Method") | endpoint | JSON payload |
+| delete | `DELETE` | `<endpoint>/<id>`, custom parameters as query parameters | none |
+
+Each webhook can add **custom parameters** (`key=value;key=value`, sent in the payload) and **HTTP headers**
+(`Name=Value;…`, e.g. `Authorization=Bearer <token>`). A value may contain `=`.
+
+A call counts as successful if the endpoint answers with a 2xx status, the response body is ignored. Connect timeout
+is 5 s, the request timeout 10 s. A receiver that can't be reached is retried once after 2 s. Calls to the same
+endpoint are sent one after another in event order.
+
+Use **Send Test** to send a sample call (`"test": true`, `"id": 0`). The result of the last call of every webhook is
+shown below it.
+
+## Payload
+
+```json
 {
-    "name": "my webhooks",
-    "uuid": "1234567890",
-    "enabled": true,
-    "scores": {
-        "endpoint": "http://localhost:8080/webhook/addScore",
-        "parameters": {
-            "roomID": 1,
-            "customKey": "customValue"
-        },
-        "subscribe": ["update"]
+  "type": "score",
+  "event": "update",
+  "timestamp": "2026-11-29T14:20:00.123Z",
+  "webhookSet": "Home Assistant",
+  "data": {
+    "game": {
+      "id": 42,
+      "name": "Attack from Mars",
+      "gameName": "Attack from Mars (Bally 1995)",
+      "fileName": "Attack from Mars (Bally 1995).vpx",
+      "rom": "afm_113b",
+      "emulatorId": 1,
+      "emulator": "Visual Pinball X",
+      "vpsTableId": "…",
+      "vpsVersionId": "…"
     },
-    "games": {
-        "endpoint": "http://localhost:8080/webhook/games",
-        "parameters": {
-            "roomID": 1,
-            "gameCategory": "arcade"
-        },
-        "subscribe": ["update", "delete", "create"]
-    },
-    "players": {
-        "endpoint": "http://localhost:8080/webhook/players",
-        "parameters": {
-            "playerGroup": "VIP"
-        },
-        "subscribe": ["update", "delete", "create"]
-    },
-    "launch": {
-        "endpoint": "http://localhost:8080/webhook/tableLaunched",
-        "parameters": {
-            "roomID": 1
-        },
-        "subscribe": ["update"]
-    },
-    "exit": {
-        "endpoint": "http://localhost:8080/webhook/tableExited",
-        "parameters": {
-            "roomID": 1
-        },
-        "subscribe": ["update"]
-    }
+    "position": 1,
+    "score": 7500000000,
+    "formattedScore": "7.500.000.000",
+    "initials": "ABC",
+    "player": "Alice",
+    "oldScore": 6200000000,
+    "oldInitials": "XYZ",
+    "scoreCount": 4,
+    "origin": "USER_INITIATED"
+  },
+  "token": "my-custom-parameter",
+  "id": 42
 }
 ```
 
-The "pause", "unpause", "launch" and "exit" webhook types follow the same structure as "games"/"players" (an "endpoint",
-optional "parameters" and a "subscribe" list) and can be added to the same JSON payload. Use "pause" and "unpause" if you
-want to be notified when a table is paused or resumed via the pause menu, and "launch" and "exit" if you want to be
-notified when a table is started or closed.
+- `id` and the custom parameters are sent exactly as in older versions. `type`, `event`, `timestamp`, `webhookSet`,
+  `data` (and `test`) were added in a later version.
+- A custom parameter with the name of an added field wins over that field. `id` always wins.
+- `data` for `game`, `pause`, `unpause`, `launch` and `exit` contains the game fields shown above, for `player` the
+  fields `id`, `name` and `initials`. Delete calls have no `data`.
 
-You can delete a webhook set using a DELETE request with the given URL and the UUID of the set to delete: **http://_HOST_:8089/api/v1/webhooks/{uuid}**
+## Webhook Registration (Programmatically)
 
-### Field Details
+Webhook sets can also be managed with REST calls to the VPin Studio Server, e.g. from a setup script:
 
-| Field(s)           | Description                     |
-| ------------------ | --------------------------------|
-| name               | The name of the webhook set. Choose a meaningful name, since it is also shown and editable in the UI. |
-| uuid               | The unique id of the webhook set. If a set with the given id already exists, it will be overwritten. |
-| endpoint           | The webhook URL to be called. |
-| parameters         | An optional map of fixed parameters. These are passed with all PUT and POST requests. |
-| subscribe          | The event types to register the webhook for: update, delete and create. |
+| Method | Path | Description |
+|---|---|---|
+| `GET` | `/api/v1/webhooks` | All webhook sets |
+| `POST` | `/api/v1/webhooks` | Create or replace a set (matched by `uuid`, generated when missing; `name` is required) |
+| `DELETE` | `/api/v1/webhooks/{uuid}` | Delete a set, `false` if it doesn't exist |
+| `POST` | `/api/v1/webhooks/test` | Send a sample call: `{"type": "game", "eventType": "update", "webhook": {…}}` |
+| `GET` | `/api/v1/webhooks/status` | The result of the last call of every webhook since the server start |
 
-Note that the highscore, pause, unpause, launch and exit webhooks are only called for update events.
+Example for `POST http://<host>:8089/api/v1/webhooks`:
 
+```json
+{
+  "name": "Home Assistant",
+  "uuid": "1234567890",
+  "enabled": true,
+  "scores": {
+    "endpoint": "http://homeassistant:8123/api/webhook/vpin-score",
+    "parameters": { "roomID": 1 },
+    "headers": { "Authorization": "Bearer <token>" },
+    "subscribe": ["update"]
+  },
+  "games": {
+    "endpoint": "http://localhost:8080/webhook/games",
+    "subscribe": ["create", "update", "delete"],
+    "updateMethod": "POST"
+  },
+  "players": { "endpoint": "http://localhost:8080/webhook/players", "subscribe": ["create", "update", "delete"] },
+  "launch": { "endpoint": "http://localhost:8080/webhook/tableLaunched", "subscribe": ["update"] },
+  "exit": { "endpoint": "http://localhost:8080/webhook/tableExited", "subscribe": ["update"] }
+}
+```
+
+| Field | Description |
+|---|---|
+| `name` | Name of the set, shown and editable in the preferences (required). |
+| `uuid` | Id of the set. An existing set with the same id is replaced; generated when missing. |
+| `enabled` | Disabled sets are not called. |
+| `scores`, `games`, `players`, `pause`, `unpause`, `launch`, `exit` | One webhook per event source, all optional. |
+| `endpoint` | The URL to call. |
+| `parameters` | Optional custom parameters, added to the payload (query parameters for delete calls). |
+| `headers` | Optional HTTP headers, e.g. for authentication. |
+| `subscribe` | The event types to send: `create`, `update`, `delete`. Highscores, pause, unpause, launch and exit only have `update`. |
+| `updateMethod` | `PUT` (default) or `POST` for update calls. |
 
 ## Public API Endpoints
 
-Since only ids are passed to the webhooks, a callback is required to retrieve the actual data.
-The list below shows the endpoints that can be used to retrieve the data for the events that have been fired.
+The payload already contains the most important data. If you need more, these endpoints return the full objects:
 
+| Method | Path | Description |
+|---|---|---|
+| `GET` | `/api/v1/games/{id}` | The game with the given id |
+| `GET` | `/api/v1/games/scores/{id}` | The latest highscores of the game with the given id |
+| `GET` | `/api/v1/players` | All players |
+| `GET` | `/api/v1/players/{id}` | The player with the given id |
 
-| URL                                             | Request Method   | Description                     | Status |
-| ----------------------------------------------- | -----------------| --------------------------------| ------ |
-| http://localhost:8089/api/v1/games              | GET              | Gets the list of all games registered in the frontend. | TBD: payload too large |
-| http://localhost:8089/api/v1/games/{id}         | GET              | Gets the game with the given id. | TBD: payload too large |
-| http://localhost:8089/api/v1/players            | GET              | Gets the list of all players. | |
-| http://localhost:8089/api/v1/players/{id}       | GET              | Gets the player with the given id. | |
-| http://localhost:8089/api/v1/games/scores/{id}  | GET              | Gets the latest highscore for the game with the given id. | |
+Like the rest of the REST API, these calls are not authenticated: everybody in your network can use them.

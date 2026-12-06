@@ -12,7 +12,7 @@ The VR preferences panel is where you configure VR support for your cabinet. It 
 
 ### Enabling VR Support
 
-The **VR Support Enabled** checkbox activates the VR feature system-wide. When unchecked, the VR toggle button in the toolbar is hidden and VR mode cannot be activated. You must enable this before doing any other VR configuration.
+The **VR Support Enabled** checkbox activates the VR feature system-wide. When unchecked, the VR toggle button in the toolbar is hidden and VR mode cannot be activated. You must enable this before doing any other VR configuration. Unchecking it while VR mode is on turns VR mode off first.
 
 ### VR Mode Config Files
 
@@ -23,13 +23,13 @@ VR mode requires two emulator configuration files to be provided in their VR ver
 | `dmddevice.ini` | Controls DMD display behavior in VR mode |
 | `vpinballx.ini` | VPinball X settings optimized for VR |
 
-For each supported VPX emulator (selectable via the emulator dropdown), you upload a VR-specific version of these files using the **Upload** buttons. The original files on disk are shown alongside the VR replacements so you can verify which versions are in place.
+For each supported VPX emulator (selectable via the emulator dropdown), you upload a VR-specific version of these files using the **Upload** buttons. Only files with the expected name (`dmddevice.ini`, `VPinballX.ini`, case doesn't matter) are accepted. Each file is shown as **(not uploaded)** or, while the VR version is in place, as **(active)**. **Edit** opens the current VR version in the text editor. A file uploaded while VR mode is on is put in place right away.
 
-When VR mode is toggled on, VPin Studio renames the original file with a `.vr` backup suffix and copies the uploaded VR version in its place. When VR mode is toggled off, the backup is restored and the VR version is removed.
+When VR mode is toggled on, VPin Studio renames the original file to `<file>.desktop` and copies the uploaded VR version in its place. When VR mode is toggled off, the active VR file is copied back to the uploaded VR version (so changes VPinball X saved during the VR session are kept) and the original file is restored. Backups named `<file>.vr` from older versions are still restored.
 
 ### VR Mode Switch / Controller Input
 
-The **Configure Controller Inputs** button opens the button recorder dialog, where you can map a hardware button or controller input to trigger the VR mode toggle. This lets you switch between desktop and VR modes directly from your cabinet without touching the PC.
+The **Configure Controller Inputs** button opens the button recorder dialog, where you can map a hardware button or controller input to trigger the VR mode toggle. This lets you switch between desktop and VR modes directly from your cabinet without touching the PC. The key works while the frontend or a table is running; a notification shows the new mode.
 
 ---
 
@@ -61,7 +61,7 @@ This tab contains a script editor (identical in structure to the regular Launch 
 ### Behavior
 
 - The **VR Launch Script** tab is only available for VPX emulators. It is disabled (grayed out) for all other emulator types.
-- While VR mode is **active**, the tab becomes **read-only**. You must turn VR mode off before editing the VR launch script.
+- While VR mode is **active**, the regular **Launch Script** tab is **read-only** (its tab tooltip tells you why), because the VR launch script is in place. Changes of the VR launch script are applied right away.
 - The script is saved per emulator and stored in the VPin Studio database.
 
 ---
@@ -102,7 +102,7 @@ When the table is exited, the files are renamed back:
 
 The exit is handled even if VR mode was turned off while the table was running.
 
-Tables started from VPin Studio with the play button also get their VR `.ini` file. There is no exit event for these tables, so their `.ini` file is restored in one of the ways described below.
+Tables started from VPin Studio with the play button also get their VR `.ini` file. They are started directly with VPinball X, so the VR launch script of the frontend is not used for them (a warning is written to the server log in VR mode). There is no exit event for these tables, so their `.ini` file is restored in one of the ways described below.
 
 ### Recovery
 
@@ -138,23 +138,24 @@ Toggling VR mode triggers an automated sequence that reconfigures all VPX emulat
    - The current launch script is backed up internally (stored in `EmulatorDetails.originalLaunchScript`).
    - The VR launch script (stored in `EmulatorDetails.vrLaunchScript`) is applied as the active launch script.
 3. **Config files swapped** — For each VPX emulator, two files are replaced:
-   - The original `dmddevice.ini` is renamed to `dmddevice.ini.vr` (backup).
+   - The original `dmddevice.ini` is renamed to `dmddevice.ini.desktop`.
    - The uploaded VR version of `dmddevice.ini` is copied into place.
    - The same process is applied to `vpinballx.ini`.
+   - Every swap is recorded in `resources/vr/active-file-swaps.txt`, so it can be reverted even after a crash.
 4. **Emulator cache cleared** — The in-memory emulator cache is invalidated so all subsequent reads reflect the new configuration.
-5. **UI updated** — The toolbar button icon turns green. The emulator editor becomes read-only to prevent accidental changes while VR mode is running.
+5. **UI updated** — The toolbar button icon turns green. The regular launch script becomes read-only while VR mode is running.
 
 ### Disabling VR Mode
 
 1. **Preference saved** — `VRSettings.vrEnabled` is set to `false` and written to the database.
 2. **Launch script restored** — The backed-up original launch script is applied to each VPX emulator.
 3. **Config files restored** — For each VPX emulator:
-   - The current `dmddevice.ini` (VR version) is deleted.
-   - The backup `dmddevice.ini.vr` is renamed back to `dmddevice.ini`.
+   - The current `dmddevice.ini` (VR version) is copied back to the uploaded VR version and removed.
+   - `dmddevice.ini.desktop` is renamed back to `dmddevice.ini`.
    - The same process is applied to `vpinballx.ini`.
 4. **Emulator cache cleared.**
 5. **Table .ini files restored** — Tables whose VR `.ini` file is still in place get their original `.ini` file back (see [Recovery](#recovery)).
-6. **UI updated** — The toolbar button icon returns to gray. The emulator editor becomes editable again.
+6. **UI updated** — The toolbar button icon returns to gray. The launch script becomes editable again.
 
 ---
 
@@ -165,20 +166,21 @@ VR replacement files are stored under the VPin Studio resources directory:
 ```
 resources/
 └── vr/
+    ├── active-file-swaps.txt       ← emulator files whose VR version is in place
     ├── active-table-ini-swaps.txt  ← tables whose VR .ini file is in place (exists only while one is)
     └── {emulatorId}/
         ├── dmddevice.ini      ← uploaded VR version
         └── vpinballx.ini      ← uploaded VR version
 ```
 
-Backups created when VR mode is enabled:
+Emulator files while VR mode is on:
 
 ```
 <emulator install path>/
 ├── dmddevice.ini              ← active file (VR version while VR is on)
-├── dmddevice.ini.vr           ← backup of original (exists only while VR is on)
+├── dmddevice.ini.desktop      ← original file (exists only while VR is on)
 ├── vpinballx.ini              ← active file (VR version while VR is on)
-└── vpinballx.ini.vr           ← backup of original (exists only while VR is on)
+└── vpinballx.ini.desktop      ← original file (exists only while VR is on)
 ```
 
 Table `.ini` files, next to the table:

@@ -27,7 +27,9 @@ Open the filter panel (toggle button in the toolbar) to narrow the list down fur
 ## Uploading a Backglass
 
 Use the **Upload** button, or simply drag a `.zip`, `.rar`, `.7z` or `.directb2s` file onto the window to upload a new
-backglass for the selected table. **Rename** renames the backglass file, including all of its stored versions.
+backglass for the selected table. **Rename** renames the backglass file, including all of its stored versions (version suffixes like ` (1)` are
+kept, a 4-digit year stays part of the name). The `.res` file is renamed too unless a table still uses the old name;
+frame pictures are not renamed because the `.res` file references them by their full path.
 
 <img src="screenshots/backglass-manager-drop-in-progress.png" width="800" />
 
@@ -39,7 +41,8 @@ The **.res Editor** button opens the .res Generator, which creates the `screenre
 server uses to place the backglass and DMD on your cabinet's real screens. Choose whether the backglass should be
 stretched or centered, pick a **Frame Type** and an optional **Frame Picture**, and the generator computes the position
 and size of the backglass and DMD relative to the frame using the values from `screenres.txt`. If no `screenres.txt` is
-found yet, run `B2S_ScreenResIdentifier.exe` first and reload.
+found yet, run `B2S_ScreenResIdentifier.exe` first and reload. A DMD position stored for the table itself is kept; the global DMD position
+of `screenres.txt` is only used when the table has none.
 
 <img src="screenshots/backglass-manager-res-generator-dialog.png" width="400" />
 

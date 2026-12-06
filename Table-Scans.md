@@ -15,9 +15,9 @@ Pinball Spreadsheet, and stores everything it finds in the table's details. This
 - checking ALT Sound and ALT Color availability for the table
 - matching the table against the Virtual Pinball Spreadsheet to detect available version updates
 
-Once the scan is finished, a full table validation run is triggered and the overall table status is visualized
-using a green icon if everything is fine or a red one if one of the validators found an issue (see also next
-section "Table Validation").
+Once the scan is finished, a full table validation run is triggered. Tables are marked with a red icon if one of the
+validators found an issue. Tables without issues have no icon by default (see also
+[Table Validations](https://github.com/syd711/vpin-studio/wiki/Table-Validations)).
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/validation-states.png?raw=true" width="360" />
 

@@ -1,4 +1,4 @@
-This section provides additional preferences for the additional 3rd party software components that have been integrated through the Studio.
+The preferences of the integrated 3rd party components are in the **Tools** and **Online services** sections of the preferences. The VPX Mobile settings are in the **VPin Studio** section.
 
 ## Backglass Server
 

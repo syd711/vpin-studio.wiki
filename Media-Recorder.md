@@ -1,43 +1,71 @@
-With the VPin Studio, you can record the virtual screens of the frontend you play with, which can be PinUP Popper, PinballX or PinballY.
-The Studio comes with two different recording modes.
+With VPin Studio you can record the screens of your frontend (PinUP Popper, PinballX, PinballY, …) as table videos.
+There are two ways to record:
+
+- the **Media Recorder** view records many tables in one go, see [Recording Tables](#recording-tables)
+- the **in-game recorder** records the table you are playing when you press a button, see [In-Game Recorder](#in-game-recorder)
+
+Recordings use `ffmpeg`. On cabinets with an NVIDIA GPU the hardware encoder (NVENC) is used, otherwise (or if NVENC
+fails) the recording falls back to software encoding.
+
+**Recording is CPU and GPU intensive. Close other applications to avoid stuttering.**
 
 ## Recording Tables
 
-The table recorder is part of tables view and can be found under the tab name "Meda Recorder".
-There you an select the tables and screens you want to record.
-The recording will be executed sequentially per game, but parallel for every screen. 
-So once a recording is started for a game, all selected virtual screens of the game will be recorded in parallel.
+Open **Media Recorder** in the left navigation (`F8`). The entry is only shown when the frontend has screens that can
+be recorded. Select the tables and the screens you want to record. The options of every enabled screen are saved
+automatically:
 
-**Note that this process is CPU consuming, so make sure you have the right hardware to avoid stuttering.**
+| Option | Description |
+|---|---|
+| Record mode | **If Missing**: only record when the screen has no video yet. **Append**: add the recording as an additional video. **Overwrite**: replace all videos of the screen. |
+| Duration | Length of the recording in seconds. |
+| Initial delay | Seconds to wait after the table was loaded before the recording starts. |
+| Frame rate / Orientation | 30 or 60 fps, rotation of the video. |
+| In-game recording | Record this screen when the in-game record button is pressed. |
+| Expert settings | Use your own `ffmpeg` command, see [Expert Settings](#expert-settings). |
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/recorder.png" width="800" />
 
 _Media Recorder Overview_
 
-The recording is tracked by a modal dialog, so right now you can't execute the recording in the background.
-That is due to the problem that the database of the frontend can't be accessed in parallel and therefore this should protect the recording process.
+Press **Start** to open the recorder dialog. There you choose how the tables are launched:
+
+- **Emulator Recording** (default): the tables are started directly with their emulator. For VPX you can choose the
+  `.exe` and the "-Primary" parameter.
+- **Frontend Recording**: the tables are launched through the frontend, using the configured emulator.
+
+The tables are recorded one after another, all selected screens of a table in parallel. A table that does not start
+within 60 seconds is skipped and reported at the end, the other tables are still recorded. A recording is only stored
+if `ffmpeg` finished without error, so a broken clip never replaces an existing video.
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/recorder-dialog.png" width="700" />
 
 _Recorder Dialog_
 
+While a recording runs, the screen previews are paused and no second recording can be started. **Stop Recording**
+cancels the running recording; the videos of the tables recorded so far are kept.
+
 ## In-Game Recorder
 
-If you have selected a virtual screen of the frontend for in-game recording, this screen will be recorded once the mapped recorder button is pressed.
-The length of the recording and the inital delay will be applied for this too.
-So pressing the recording will not immediately start the recording but will be delayed using the configured value.
+Screens with **In-game recording** enabled are recorded when you press the record button while playing. The button
+is mapped in the controller bindings (**Preferences → Controller setup**):
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/preferences/controller-bindings.png" width="500" />
 
 _Controller Bindings for Recordings_
 
-To trigger in the in-game recording, the corresponding key must be mapped in the controller bindings of the Studio.
-
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/in-game-setting.png" width="500" />
 
 _In-Game Settings_
 
-Note that under the **Notification** settings, additional notifications can be enabled to indicate the start and end of in-game recordings.
+- Duration and initial delay of the screen are applied, so the recording starts after the delay.
+- The recording starts right away, even while other jobs (scans, backups, …) are running.
+- In-game recordings are always added to the table's videos (an existing video doesn't prevent the recording).
+- While a recording runs, the record button is ignored. The table keeps running when the recording finishes or is
+  cancelled.
+
+In the **Notifications** preferences you can enable notifications for the start and the end of in-game recordings. The
+recording then waits until the start notification has disappeared, so it is not part of the video.
 
 <img src="https://raw.githubusercontent.com/syd711/vpin-studio/main/documentation/recorder/notifications.png" width="500" />
 
@@ -45,9 +73,24 @@ _Recording Notification Settings_
 
 ## Expert Settings
 
-In cause you are having troubles or stuttering during the recording, you can manually customize the ffmpeg.exe command.
+If you have problems with the recording, e.g. stuttering or black videos, you can enter your own `ffmpeg` command for a
+screen (**Expert settings → Edit command**). The command supports these placeholders:
 
-E.g. the given examples are taken from users:
+| Placeholder | Value |
+|---|---|
+| `[width]`, `[height]` | Size of the screen |
+| `[x]`, `[y]` | Position of the screen |
+| `[duration]` | Duration of the recording in seconds |
 
-- [30 FPS recording using NVENC / H.264]: `ffmpeg.exe -y -video_size [width]x[height] -offset_x [x] -offset_y [y] -rtbufsize 150M -f gdigrab -framerate 30 -t [duration] -draw_mouse 0 -i desktop -c:v h264_nvenc -preset p4 -tune hq -rc vbr -cq 28 -b:v 5M -maxrate 7M -bufsize 7M -pix_fmt yuv420p`
+The target file name is appended to the command. Examples from users:
 
+- 30 FPS recording using NVENC / H.264:
+  `ffmpeg.exe -y -video_size [width]x[height] -offset_x [x] -offset_y [y] -rtbufsize 150M -f gdigrab -framerate 30 -t [duration] -draw_mouse 0 -i desktop -c:v h264_nvenc -preset p4 -tune hq -rc vbr -cq 28 -b:v 5M -maxrate 7M -bufsize 7M -pix_fmt yuv420p`
+
+In the recorder dialog, **Disable NVIDIA Hardware Encoding** always uses software encoding.
+
+Known limitations:
+
+- For the OpenGL version of Visual Pinball X, playfield recording is known not to work.
+- On monitors with Windows scaling other than 100 %, the preview can show the wrong area. The recording itself is not
+  affected.

@@ -4,7 +4,189 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b07e945d-0a03-4372-bf4f-9fbb9e81c88a" name="Changes" comment="migration" />
+    <list default="true" id="b07e945d-0a03-4372-bf4f-9fbb9e81c88a" name="Changes" comment="migration">
+      <change afterPath="$PROJECT_DIR$/AI-Assistants.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Achievements.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Get-Started.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/data-export/table-export.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/dmd-positioning-on-frontend-full-dmd-videos/b2s-dmd-hidden.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/dmd-positioning-on-frontend-full-dmd-videos/dmd-position-tool.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/dmd-positioning-on-frontend-full-dmd-videos/full-dmd-video.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/dmd-positioning-on-frontend-full-dmd-videos/keep-full-dmd-displayed.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/get-started-asset-view.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/get-started-client-settings.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/get-started-install-service.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/get-started-launcher.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/get-started-table-validators.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/how-to-install-test-versions/server-tray-menu.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/iscored/event-log-context-menu.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/iscored/game-room-tags.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/iscored/playlist-sql-tags.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/macos-install-instructions/dmg-install.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/macos-install-instructions/mac-enter-password.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/macos-install-instructions/mac-install-warning.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/macos-install-instructions/mac-open-anyway.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/macos-install-instructions/open-anyway.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/10s.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/20s.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/adult.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/atari.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/atoz.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/aughts.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/bally.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/capcom.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/chicago.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/children.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/clapper-board.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/data-east.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/eighties.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/em.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/fifties.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/future-pinball.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/fx3.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/gottlieb.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/iscored.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/mame.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/material-database-clock.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/material-home-home-circlepxd.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/material-play-box-multiple.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/midway.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/mod.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/muscle.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/music-accidental-sharp.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/music.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/nineties.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/now.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/pinball-flipper2.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/pinball-fx.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/pinball-m.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/pup.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/recentlyplayed.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/sega.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/seventies.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/sixties.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/soccer.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/solidstate.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/starwars.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/stern.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/television-classic.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/top-10.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/trophy-variant.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/update-6.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/vpw.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/vpx.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/vr.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/williams.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/yin-yang-filled.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/playlists/zaccaria.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/table-data-manager/table-data-manager.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/table-overview-settings/settings-button.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/table-overview-settings/table-overview-settings.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/table-overview/check-icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/table-overview/comment-icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/table-overview/pinvol-tooltip.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/table-overview/serum-update.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/table-overview/table-overview.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/table-overview/vps-status-updates-tooltip.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/vpin-studio-server-status-updates/pinbally-run-before-after.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/vpin-studio-server-status-updates/popper-emulator-scripts.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/vpin-studio-server-status-updates/popper-startup-script.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/wovp-integration/preferences-api-keys.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/wovp-integration/preferences-controller-setup.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/wovp-integration/preferences-dmd-device.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/wovp-integration/preferences-pause-menu.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/wovp-integration/preferences-subscription-settings.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/wovp-integration/vps-mapping.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/wovp-integration/wovp-api-key.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/wovp-integration/wovp-competitions-tab.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/wovp-integration/wovp-profile-settings.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/3rd-Party-Preferences.md" beforeDir="false" afterPath="$PROJECT_DIR$/3rd-Party-Preferences.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Backglass-Manager.md" beforeDir="false" afterPath="$PROJECT_DIR$/Backglass-Manager.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DMD-Positioning-on-Frontend-full-DMD-videos.md" beforeDir="false" afterPath="$PROJECT_DIR$/DMD-Positioning-on-Frontend-full-DMD-videos.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dashboard.md" beforeDir="false" afterPath="$PROJECT_DIR$/Dashboard.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Data-Export.md" beforeDir="false" afterPath="$PROJECT_DIR$/Data-Export.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Discord-Integration.md" beforeDir="false" afterPath="$PROJECT_DIR$/Discord-Integration.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Friends-Menu.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/How-To-Install-Test-Versions.md" beforeDir="false" afterPath="$PROJECT_DIR$/How-To-Install-Test-Versions.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Linux-Server-Installation-Instructions.md" beforeDir="false" afterPath="$PROJECT_DIR$/Linux-Server-Installation-Instructions.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MacOS-Install-Instructions.md" beforeDir="false" afterPath="$PROJECT_DIR$/MacOS-Install-Instructions.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Mania.md" beforeDir="false" afterPath="$PROJECT_DIR$/Mania.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Media-Recorder.md" beforeDir="false" afterPath="$PROJECT_DIR$/Media-Recorder.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Players.md" beforeDir="false" afterPath="$PROJECT_DIR$/Players.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Playlists.md" beforeDir="false" afterPath="$PROJECT_DIR$/Playlists.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/System-Manager.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-Manager.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Table-Data-Manager.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Data-Manager.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Table-Overview-Settings.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Overview-Settings.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Table-Overview.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Overview.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Table-Scans.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Scans.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Table-Validations.md" beforeDir="false" afterPath="$PROJECT_DIR$/Table-Validations.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/VPX-10.8.1-Migration.md" beforeDir="false" afterPath="$PROJECT_DIR$/VPX-10.8.1-Migration.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/VPXZ-Files.md" beforeDir="false" afterPath="$PROJECT_DIR$/VPXZ-Files.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/VPin-Mania-Discord-Bot.md" beforeDir="false" afterPath="$PROJECT_DIR$/VPin-Mania-Discord-Bot.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/VPin-Studio-Preferences.md" beforeDir="false" afterPath="$PROJECT_DIR$/VPin-Studio-Preferences.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/VPin-Studio-Server-Status-Updates.md" beforeDir="false" afterPath="$PROJECT_DIR$/VPin-Studio-Server-Status-Updates.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/VR-Support.md" beforeDir="false" afterPath="$PROJECT_DIR$/VR-Support.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WOVP-Integration-‐-World-Of-Virtual-Pinball-Challenges.md" beforeDir="false" afterPath="$PROJECT_DIR$/WOVP-Integration-‐-World-Of-Virtual-Pinball-Challenges.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Webhooks.md" beforeDir="false" afterPath="$PROJECT_DIR$/Webhooks.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/discord-sample.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/highscore-cards.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/iScored.md" beforeDir="false" afterPath="$PROJECT_DIR$/iScored.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/players-discord.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/backglass-manager-drop-in-progress.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/backglass-manager-drop-in-progress.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/backglass-manager-main-screen.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/backglass-manager-main-screen.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/backglass-manager-res-generator-dialog.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/backglass-manager-res-generator-dialog.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/cabinet-monitor.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/cabinet-monitor.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/jobs-jobs-panel.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/jobs-jobs-panel.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/layer-editor-background-layer.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/layer-editor-background-layer.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/layer-editor-frame-layer.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/layer-editor-frame-layer.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/layer-editor-manufacturer-layer.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/layer-editor-manufacturer-layer.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/layer-editor-other-media-layer.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/layer-editor-other-media-layer.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/layer-editor-overlay-layer.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/layer-editor-overlay-layer.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/layer-editor-scores-layer.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/layer-editor-scores-layer.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/layer-editor-table-name-layer.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/layer-editor-table-name-layer.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/layer-editor-title-layer.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/layer-editor-title-layer.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/layer-editor-wheel-layer.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/layer-editor-wheel-layer.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-backup-restore.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-backup-restore.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-drop-in-folder.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-drop-in-folder.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-full-screen.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-full-screen.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-highscore-card-format.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-highscore-card-format.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-media-sources-add-dialog.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-media-sources-add-dialog.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-media-sources.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-media-sources.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-notifications.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-notifications.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-pinemhi-friends-list.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-pinemhi-friends-list.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-pinemhi-scores.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-pinemhi-scores.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-popper-settings.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-popper-settings.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-shortcuts.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-shortcuts.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-studio-backup.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-studio-backup.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-table-overview-columns.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-table-overview-columns.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-virtual-dmd-settings.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-virtual-dmd-settings.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/preferences-vps-settings.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/preferences-vps-settings.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/system-manager-emulator-edit-dialog.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/system-manager-emulator-edit-dialog.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/system-manager-emulators-tab.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/system-manager-emulators-tab.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/system-manager-screens-tab-canvas-with-legend.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/system-manager-screens-tab-canvas-with-legend.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/system-manager-screens-tab-validation-errors.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/system-manager-screens-tab-validation-errors.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/system-manager-updates-tab.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/system-manager-updates-tab.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/table-asset-manager-conversions.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/table-asset-manager-conversions.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/table-data-manager-auto-fill.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/table-data-manager-auto-fill.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/table-data-manager-comments-tab.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/table-data-manager-comments-tab.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/table-data-manager-options-tab.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/table-data-manager-options-tab.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/table-data-manager-score-tab.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/table-data-manager-score-tab.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/table-data-manager-screens-tab.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/table-data-manager-screens-tab.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/table-data-manager-statistics-tab.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/table-data-manager-statistics-tab.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/table-overview-bulk-tagging.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/table-overview-bulk-tagging.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/table-overview-context-menu.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/table-overview-context-menu.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/table-overview-event-log.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/table-overview-event-log.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/table-overview-pinvol-settings.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/table-overview-pinvol-settings.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/vpin-mania-context-menu-entries.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/vpin-mania-context-menu-entries.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/vpin-mania-left-navigation.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/vpin-mania-left-navigation.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/vpin-mania-privacy-settings.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/vpin-mania-privacy-settings.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/vpin-mania-table-synchronization-results.png" beforeDir="false" afterPath="$PROJECT_DIR$/screenshots/vpin-mania-table-synchronization-results.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tables-validation.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vpin-dashboard.png" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -139,7 +321,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794748994886</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="migration">
+      <option name="closed" value="true" />
+      <created>1795537347971</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1795537347971</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">

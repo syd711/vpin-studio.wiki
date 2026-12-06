@@ -81,10 +81,8 @@ friends'. When disabled, the player's data stays private to your own cabinet.
 
 _Data & Privacy Settings_
 
-> **A note on Friends:** earlier versions of the VPin Studio had a dedicated Friends view for inviting other cabinets
-> and managing pending invites (see the old [Friends Menu](https://github.com/syd711/vpin-studio/wiki/Friends-Menu)
-> page). That view has been removed from the current client - the "Cabinet Search Enabled" toggle above is what
-> remains of it. If you're looking for the friend-invite flow described on that page, it is currently not available.
+> **A note on Friends:** earlier versions of the VPin Studio had a dedicated Friends view for inviting other cabinets.
+> That view has been removed; the "Cabinet Search Enabled" toggle above is what remains of it.
 
 ## Synchronizing Tables & Scores
 

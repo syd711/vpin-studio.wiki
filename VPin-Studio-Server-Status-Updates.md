@@ -19,7 +19,7 @@ VPin Studio automatically adds the curl commands to the frontend. Each frontend 
 ### Frontend launch/Exit Events
 The VPin Studio server automatically adds a **curl** call into the **StartUP** script of PinUP Popper, so the server knows when the frontend has been started. You can lookup this call e.g. in the **Global Settings** of PinUP Popper.
 
-<img src="https://github.com/user-attachments/assets/03bf706b-e679-43c4-ab06-ff7e14445034" width="800" />
+<img src="screenshots/vpin-studio-server-status-updates/popper-startup-script.png" width="800" />
 
 ### Table Launch/Exit Events
 
@@ -37,7 +37,7 @@ curl -X POST --data-urlencode "table=[GAMEFULLNAME]" --data-urlencode "emu=[DIRE
 
 at the end of the game exit script. The result should look like the screenshot below.
 
-![image](https://github.com/user-attachments/assets/d68ced30-056a-4ef2-bc10-718f806d4d93)
+![image](screenshots/vpin-studio-server-status-updates/popper-emulator-scripts.png)
 
 ### Troubleshooting
 
@@ -81,7 +81,7 @@ At this time, these events are not supported by PinballY (this will be addressed
 
 To communicate the table launch and exit events to the VPin Studio server, the "Run before (2)" and "Run after (1)" fields of Visual Pinball systems in PinballY are **automatically** written. 
 
-<img src="https://github.com/user-attachments/assets/0ed0f03f-24f1-4b19-a690-680b01ec14d2" width="600">
+<img src="screenshots/vpin-studio-server-status-updates/pinbally-run-before-after.png" width="600">
 
 The "Run before (2)" line should contain:
 

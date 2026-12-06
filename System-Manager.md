@@ -112,15 +112,45 @@ _Screens Validation Errors_
 
 ## DOF Tester
 
-**This is a hidden, advanced feature - it's disabled by default and has no visible toggle in the preferences.** To
-enable it, add `doftester.enabled=true` to `config/settings.properties` in your VPin Studio installation folder and
-restart the client. Once enabled, a **DOF Tester** tab appears next to Emulators and Screens.
+The DOF Tester fires the toys of your cabinet (flashers, contactors, LEDs, shaker, etc.) without starting a table.
+Use it to check your wiring and to see which of your tables are part of your DOF configuration.
+You find it in the **System** section of the navigation.
 
-The tab lists your tables with a **DOF Mapped** indicator (a green check if the table's DOF mapping was found) and
-its ROM. Selecting a table shows its **toys** - the individual DOF outputs (flashers, contactors, LED strings, etc.)
-extracted from the table's script. Each toy has a **Test** button to physically trigger that output on your cabinet
-for a configurable duration, which is useful for verifying your DOF/DirectOutput wiring without having to actually
-play the table. This screen only tests and displays existing DOF mappings - it doesn't let you create or edit the
-mapping itself, which is still managed through your DOF configuration files (linked via the settings button on this
-tab).
+**This feature is experimental.** Toys may be missing or react differently than during a game.
 
+### Requirements
+
+The DOF Tester uses your existing DOF installation, which must already be set up for your output controllers.
+The VPin Studio Server must run on Windows.
+
+1. Open the preferences and select **Tools → DOF**.
+2. Select the folder of your **DOF installation**. This is the folder that contains the `Config` folder.
+   Both the ZIP and the MSI version of DOF are supported.
+3. Make sure that the `Config` folder contains your DOF configuration (`directoutputconfig*.ini`). If it is missing, enter
+   your **API Key** from the [DOF Config Tool](http://configtool.vpuniverse.com) and press **Synchronize**.
+   You find the key there under "My Account".
+
+The API key is only required for the synchronization. You can also copy the configuration files into the folder yourself.
+
+### Testing Toys
+
+1. Select a table. The **DOF Mapped** column shows which tables have a DOF configuration.
+2. Set the **Test Duration** (10 to 2000 ms, the default is 200 ms).
+3. Press **Test** next to a toy.
+
+DOF can only fire table events, not single toys. Other toys that use the same event may react too, they are listed under **Also triggers**.
+
+For tables without a DOF configuration, only the events found in the table script are shown. They can not be tested.
+
+The DOF Tester does not change your DOF configuration. Use the DOF Config Tool to edit it.
+
+### Troubleshooting
+
+| Problem | Solution |
+|---|---|
+| The DOF installation folder is not set | Select the folder in the DOF preferences. |
+| `DirectOutputComObject.dll` was not found | The selected folder is not a valid DOF installation. The file must be in the folder itself or in its `x64` or `x86` subfolder. |
+| No DOF configuration files were found | Synchronize your DOF configuration in the DOF preferences. |
+| Toys can not be tested while a table is running | Exit the table first. |
+| The test reports no error, but nothing happens | Check the output controller setup of DOF and the wiring of the toy. |
+| The DOF Tester is missing in the navigation | The VPin Studio Server does not run on Windows. |

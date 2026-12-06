@@ -4,7 +4,7 @@ If you have received a dropbox download link with a test version of the VPin-Stu
 - Shutdown the Studio client on the cabinet and all other remote clients.
 - Shutdown the VPin Studio Server via the tray icon in the Windows taskbar on the cabinet.
 
-  <img width="497" height="320" alt="image" src="https://github.com/user-attachments/assets/336658f6-410f-4432-9214-1ff4a4748bb4" />
+  <img width="497" alt="image" src="screenshots/how-to-install-test-versions/server-tray-menu.png" />
 
 - Extract the files from the downloaded .zip file.
 - Replace (!) the existing .exe files with the one in the installation folder of the VPin Studio.

@@ -1,5 +1,3 @@
-# Running the VPin Studio Server on Linux
-
 The server runs on Linux in **Standalone** mode, next to a standalone build of Visual Pinball X
 (10.8.1, `VPinballX_BGFX` or `VPinballX_GL`) and any frontend. The Studio client connects to it from
 another machine like it would to a Windows cabinet.
@@ -99,7 +97,7 @@ VPX 10.8.1 still runs legacy installations, but discourages them. Use the per-ta
 1. Download `VPin-Studio-Server-linux-x64.zip` from the
    [latest release](https://github.com/syd711/vpin-studio/releases) and unzip it. It contains
    `vpin-studio-server.jar`, `VPin-Studio-Server-linux_x64.sh`, the repository's `resources` folder
-   and the Zulu FX JRE tarball. Alternatively, [build](#building) `vpin-studio-server.jar` yourself and
+   and the Zulu FX JRE tarball. Alternatively, [build](https://github.com/syd711/vpin-studio/blob/main/GETSTARTED.md) `vpin-studio-server.jar` yourself and
    assemble the same folder next to `VPin-Studio-Server-linux_x64.sh`, `resources`, and
    `zulu25.34.17-ca-fx-jre25.0.3-linux_x64.tar.gz` from <https://cdn.azul.com/zulu/bin/>.
    The server downloads its remaining data files on the first start.
@@ -157,3 +155,8 @@ to force it, for instance when the server starts before the session and `DISPLAY
   Windows-only `-Minimized` and `-Primary` options.
 - The server stops VPX with SIGTERM, and kills it only if it has not exited after 5 seconds.
 - When new tables are detected, the server stops a running VPX, as it does on Windows.
+
+## Next Steps
+
+- [Connect to the server from another machine](https://github.com/syd711/vpin-studio/wiki/Connection-Manager#remote-connections)
+- [Get to know the table overview](https://github.com/syd711/vpin-studio/wiki/Get-Started#3-the-table-overview)

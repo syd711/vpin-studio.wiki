@@ -1,6 +1,6 @@
 Another core feature and focus of development of the VPin Studio is the integration with Discord.
 
-A complete guilde of how to setup the VPin Studio Discord bot can be found in the preferences of the VPin Studio.
+A complete guide of how to setup the VPin Studio Discord bot can be found in the preferences of the VPin Studio.
 
 When a Discord bot should be added to a server, a list of permission can be configured which allows the bot to access
 the different services of a server. The given screenshots are showing the flags to set for the VPin Studio bot.
@@ -9,8 +9,8 @@ the different services of a server. The given screenshots are showing the flags 
 
 When you add the bot to your own Discord server, it needs enough permissions to post messages to the configured channels. The simplest way to guarantee this is to grant the bot the Discord **Administrator** permission,
 which is what the screenshots below show. If you'd rather not grant full admin, the bot needs at least **View Channel**,
-**Send Messages**, **Manage Messages**, **Embed Links**, **Attach Files** and **Read Message History** on the channels
-it posts to.
+**Send Messages**, **Embed Links** and **Attach Files** on the channels it posts to. Only channels where the bot has
+these permissions can be selected in the preferences.
 Use the **Validate Settings** button on the Discord bot preferences page to check whether the current settings are valid.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/bot-permissions-1.png?raw=true" width="900" /><br/>
@@ -39,7 +39,8 @@ _Adding Bot to Server Page_
 
 ## Bot Setup
 
-Open the settings and select **Discord Integration -> Bot FAQ**.
+Open the preferences and select **Discord → Bot FAQ**. The bot itself is configured under **Discord → Bot settings**.
+When you change the bot token, the selected server and channels are kept.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/faq-links.png?raw=true" width="600" />
 
@@ -69,15 +70,18 @@ Send **/commands** or **/help** at any time to get this list from the bot itself
 
 _Discord Bot Commands_
 
+Search terms are not case-sensitive. Long answers are split into several messages; `/ranks` shows the top 25.
+
 _**Unlike other bots, the commands for this bot can only be send as private messages. The bot will not respond if the command is executed
 on a channel. The reason for this is the support for multiple VPin bots on one Discord server.**_
 
-Because every member on the server can send private messages to the bot and requests statistics, the allowed users can be limited
-in the Discord Integration settings:
+Because every member on the server can send private messages to the bot and request statistics, the allowed users can be limited
+in the bot settings. If the allow list is empty, everyone who can send the bot a direct message can use the commands.
+Users of the list that can't be found on the server anymore are shown with their Discord id and are kept.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/user-filter.png?raw=true" width="900" />
 
-Additionally, you can also disable bot commands completely:
+Additionally, you can also disable bot commands completely. Then nobody can use them, regardless of the allow list:
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/discord/commands-disabled.png?raw=true" width="900" />
 
@@ -94,16 +98,23 @@ The default channel for new notifications can be configured in the preferences *
 _Default Channel Selection_
 
 By default, the VPin Studio server will send highscore updates to this channel if the corresponding table isn't part of a competition.
+Highscores found by the initial scan of a table or replayed events are not posted.
+
+### Bot Activity
+
+With **Show active table** enabled in the bot settings, the bot shows the table that is currently played as its
+Discord activity ("Playing …").
 
 ### Competition Notifications
 
 Competition notification are similar to the default highscore notifications, but also include the name of the competition the
-score has been created for. The channel where the update is posted may differ, because the update channel for a competition
+score has been created for, together with the current standings of the competition. If a competition message was
+posted, no additional default message is sent. The channel where the update is posted may differ, because the update channel for a competition
 can be selected individually.
 
 #### Offline Competitions
 
-Altough called "offline" competitions, the updates of these competitions can be published on Discord once the bot has been setup.
+Although called "offline" competitions, the updates of these competitions can be published on Discord once the bot has been setup.
 This gives other players which play on the same machine the opportunity to receive updates, if their scores have been beaten.
 The channel where these notifications are posted can be selected individually for every competition.
 

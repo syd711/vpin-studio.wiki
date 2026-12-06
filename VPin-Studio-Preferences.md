@@ -1,3 +1,22 @@
+The navigation of the preferences on the left groups the pages into sections; use **Find a setting…** at the top to
+jump to a page by name.
+
+| Section | Pages |
+|---|---|
+| VPin Studio | Cabinet, Client, Server, Backups ([Table Backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups#backup-folders)), Integrations ([Webhooks](https://github.com/syd711/vpin-studio/wiki/Webhooks)), [VR](https://github.com/syd711/vpin-studio/wiki/VR-Support), [Achievements](https://github.com/syd711/vpin-studio/wiki/Achievements), [AI assistants (MCP)](https://github.com/syd711/vpin-studio/wiki/AI-Assistants), [VPX Mobile](https://github.com/syd711/vpin-studio/wiki/VPXZ-Files) |
+| In-game | Controller setup, Overlay, Pause menu, Notifications |
+| Frontend | Popper / PinballX / PinballY settings, Media sources |
+| Validators & tagging | Screens, Tables, Backglasses ([Table Validations](https://github.com/syd711/vpin-studio/wiki/Table-Validations)) |
+| Highscores & players | [Highscore cards](https://github.com/syd711/vpin-studio/wiki/Highscore-Cards), Highscores, Player ranking |
+| Discord | [Bot settings, Bot FAQ, Discord client](https://github.com/syd711/vpin-studio/wiki/Discord-Integration) |
+| Tools | [Backglass server, DOF, DOFLinx, DMD device, VPin MAME, PINemHi, PinVol & volume](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences) |
+| Online services | [iScored](https://github.com/syd711/vpin-studio/wiki/iScored), [Virtual Pinball Spreadsheet](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#virtual-pinball-spreadsheet), [World of Virtual Pinball](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges) |
+| Help & support | Shortcuts, Report a bug |
+
+Pages of features that are not available for your setup (e.g. Windows-only tools on a Linux server, or the
+notifications in standalone mode) are hidden. The [VPin Mania](https://github.com/syd711/vpin-studio/wiki/Mania)
+settings have their own preferences window.
+
 ## Cabinet Settings
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/name-and-avatar.png?raw=true" width="600" />
@@ -140,9 +159,20 @@ The controller setup must be started on the cabinet itself. It configures the ke
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/controller-setup.png?raw=true" width="600" />
 
-You can also bind a **reset key** which will kill all emulators and restart the frontend.
+You can also bind a **reset key** which will kill all emulators and restart the frontend, and a **Switch Player** key
+which selects the next [active player](https://github.com/syd711/vpin-studio/wiki/Players#active-player).
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/controller-bindings.png?raw=true" width="600" />
+
+### Press Twice
+
+Every action key (reset, overlay, screenshot, pause, recording, VR toggle and switch player) has a **Press Twice**
+option. A key with this option only reacts when it is pressed twice in a row, e.g. to avoid an accidental reset when the
+key is also used for something else.
+
+- **Double press interval**: The maximum time in milliseconds between the two presses (default: 250 ms). Keep it larger
+  than the input debounce time of the [Pause Menu Preferences](#pause-menu-preferences).
+- An open pause menu is always closed with a single press of the pause key.
 
 
 ## Pause Menu Preferences
@@ -172,8 +202,15 @@ in the Virtual Pinball Spreadsheet.
 
 ## Overlay Preferences
 
-The overlay dashboard can be shown on startup of the VPin for via an additional button.
-The button for the overlay must have been mapped in the **Controller** preferences.
+The overlay is a full-screen dashboard (latest highscores, player ranking, competitions or an external web page) on the
+screen selected on this page. It can be shown when the frontend starts (**Show Overlay on Startup**) and with the
+overlay button, which must be mapped in the **Controller setup** preferences.
+
+- The overlay is hidden when a table is launched or the frontend exits. The overlay button still opens it during a game.
+- With **Show pause menu instead of overlay** (pause menu preferences), the pause button shows the overlay while no
+  table is running.
+- **Test Overlay** shows the overlay with the current settings for 10 seconds. Changes, including the screen, are used
+  the next time the overlay is shown; no restart is needed.
 
 ### Overlay Designs
 
@@ -199,13 +236,20 @@ Each event type has its own toggle, so you can enable only the ones that are use
 - Recording start / recording end (see [Media Recorder](https://github.com/syd711/vpin-studio/wiki/Media-Recorder#in-game-recorder))
 
 For the notification popup itself you can configure the display duration, the screen offset and the target screen
-it should appear on. Use the **Test** button to preview a notification with the current settings before saving.
+it should appear on. Use **Test Notification** to preview a notification with the current settings. If the
+notification could not be shown right away, a hint tells you why (queued behind other notifications, notifications
+disabled, not supported on this system, or failed).
+
+Notifications for highscores are only shown for real play: highscores found when a table is launched, by the initial
+scan or by replayed events don't create notifications. Achievement notifications of several tracked players are combined.
 
 <img src="screenshots/preferences-notifications.png" width="700" />
 
 _Notification Settings_
 
 ## Score Format
+
+These options are on the **Highscores** page.
 
 **Filter Highscores** restricts which highscores are processed for events and the dashboard to only those whose
 initials match one of your configured [players](https://github.com/syd711/vpin-studio/wiki/Players) - handy if
@@ -223,20 +267,26 @@ A read-only reference of every keyboard shortcut available in the table overview
 
 | Shortcut | Action |
 |---|---|
+| F2 – F8 | Open Tables / Backglasses / VPS Tables / Statistics / Backups / VPX Mobile / Media Recorder |
 | Ctrl+O | Open the table details dialog |
 | Ctrl+I | Open the table assets dialog |
+| Ctrl+M | Toggle between the asset and the table management view |
 | Ctrl+D | Open the table's Virtual Pinball Spreadsheet entry |
+| Ctrl+W | Reset the VPS update indicator |
 | Ctrl+U | Upload and import a table |
 | Ctrl+R | Force-reload the selected table(s) |
+| Ctrl+J | Scan the selected table(s) |
 | Ctrl+L | Launch the selected table |
 | Ctrl+B | Backup the selected table(s) |
 | Ctrl+T | Tag the selected table(s) |
+| Ctrl+E | Open the event log of the table |
+| Alt+E | Enable/disable the table |
 | Ctrl+F | Focus the search field |
 | Ctrl+K | Kill all frontend and VPX processes |
+| Ctrl+Shift+A / Ctrl+Shift+D | Activate / deactivate the selected tables |
 | Delete | Delete the selected table(s) |
-| F2-F7 | Switch between the All Tables / Backglasses / VPS Tables / Table Backups / Table Statistics / Media Recorder tabs |
 
-There are also four window-resize shortcuts (Ctrl+Alt+H/W/S for FullHD/WQHD/HD-ready) and Ctrl+Alt+U to reopen the
+There are also three window-resize shortcuts (Ctrl+Alt+H/W/S for FullHD/WQHD/HD ready) and Ctrl+Alt+U to reopen the
 latest release notes.
 
 <img src="screenshots/preferences-shortcuts.png" width="700" />

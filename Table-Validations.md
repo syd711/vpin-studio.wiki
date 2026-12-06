@@ -4,9 +4,9 @@ The table validation ensures that all tables are configured properly and gives y
 what configuration or assets are missing or should be adjusted. 
 If specific validators do not apply to your VPin,
 you can disable them in the preferences. Additionally, you can disable validations
-for every table. The colored icon in front of every table indicates the overall validation state
-of the table. If the icon is green, no issue was found. Otherwise check the footer information
-and take the required action.
+for every table. A red icon in front of a table indicates that an issue was found. Select the table, check the
+footer information and take the required action. Tables without issues have no icon by default. You can enable a green
+check mark for them in the [client settings](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#client-settings).
 
 ### Available Validators
 

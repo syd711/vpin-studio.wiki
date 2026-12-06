@@ -189,3 +189,8 @@ The following guidelines are not used by VPX itself, but are proposed for fronte
 ```
 
 <sub>The folder structure is based on the VPX 10.8.1 Beta documentation.</sub>
+
+## Next Steps
+
+- [Check the moved tables for issues](https://github.com/syd711/vpin-studio/wiki/Table-Validations)
+- [Enable live tracking for achievements](https://github.com/syd711/vpin-studio/wiki/Achievements#live-tracking-vpx-1081)

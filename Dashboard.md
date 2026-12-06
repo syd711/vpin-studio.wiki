@@ -2,7 +2,14 @@ The VPin-Studio comes with an overlay app that can be bound to a key and invoked
 anytime the frontend is running.
 
 The overlay app or dashboard gives you a brief summary about the "status" of your VPin.
-It includes the active competitions, player ranking and and latest scores, depending on the layout selected in the preferences.
+It includes the active competitions, player ranking and latest scores, depending on the layout selected in the preferences.
+
+The dashboard is shown on the cabinet only. In the VPin Studio client, the former dashboard view was replaced by
+[Achievements](https://github.com/syd711/vpin-studio/wiki/Achievements).
+
+The overlay is configured in **Preferences → Overlay** (see [Overlay Preferences](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#overlay-preferences)):
+it can be shown when the frontend starts and with the overlay button. It is hidden when a table is launched, but the
+overlay button still opens it during a game. **Test Overlay** shows it for 10 seconds.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/vpin-dashboard.png?raw=true" width="700" />
 
@@ -18,8 +25,8 @@ For PinUP Popper, you have to perform the following steps for this.
 
     <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/overlay-app-link.png?raw=true" width="400" />
 
-3. Copy the newly created link file into the game directory that is configured for you **PC Games** emulator. Make sure that the **PC Games** emulator is enabledi in Popper and also check if the symbolic link has the correct file suffix.
-4. Import the symoblic link as game into PinUP Popper
+3. Copy the newly created link file into the game directory that is configured for you **PC Games** emulator. Make sure that the **PC Games** emulator is enabled in Popper and also check if the symbolic link has the correct file suffix.
+4. Import the symbolic link as game into PinUP Popper
 
    <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/overlay-import.png?raw=true" width="700" />
 
@@ -50,7 +57,8 @@ Depending on the features you are using, different widgets are shown for each la
 ### External Page
 
 Embedding external pages into the dashboard is useful when you use a software like iScored.
-You can embed your iScored scoreboard then and show it together with the dashboard.
+You can embed your iScored scoreboard then and show it together with the dashboard. The address may be entered
+without `https://`; the page is loaded once when the overlay is shown.
 
 ### Latest Highscore Widget
 
@@ -73,7 +81,7 @@ _Player Ranking Widget_
 The total score of the player is calculated by a certain amount of points for every score position.
 Additionally, the amount of competitions won by the player can also be taken into account.
 
-These points can be customized in the Settings: **_Players Prefernces -> Ranking_**
+These points can be customized in the Settings: **Preferences → Player ranking**
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/players/player-score-points.png?raw=true" width="500" />
 
@@ -85,7 +93,7 @@ _Player Ranking Points_
 The competition widget shows all mandatory information about an active competition such as the name, start- and end-date and
 the current highscore.
 
-When the widget is used on for the VPin overlay, the widgets shows an additionial row with the first place and some other additional data:
+When the widget is used for the VPin overlay, the widget shows an additional row with the first place and some other additional data:
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/dashboard/offline-competitions-widget-full.png?raw=true" width="700" />
 _Competition Widget Full View_

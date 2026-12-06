@@ -237,8 +237,25 @@ players that take part with your Discord account, players with an own Discord ac
 
 The Discord account you link in your settings belongs to your VPin Mania login, i.e. to the cabinet owner. **All
 highscores of all players of your cabinet(s) are posted into Discord challenges under your Discord account**, until an
-additional player has linked their own Discord account. The leaderboard then shows e.g. `@you (Player 2)` for scores
-of another player, and when that player wins, you are pinged.
+additional player has linked their own Discord account. When that player wins, you are pinged.
+
+On challenge leaderboards, every entry shows the VPin Mania player first, followed by the Discord account the score
+counts with:
+
+```
+🥇 1,341,514,140 BAKER (@metalgearcol)
+🥈   479,483,380 Tuttiweb1 (@tuttiweb1)
+🥉   358,244,190 PPervers (via @GerhardK)
+4.   329,222,160 McKrillRoy (via @GerhardK)
+```
+
+- `Player (@account)` - the player linked their own Discord account with an invite link.
+- `Player (via @owner)` - the player has no Discord account of their own, so the score counts with the Discord
+  account of the cabinet owner. In the example, PPervers and McKrillRoy are two different players on @GerhardK's
+  cabinet. VPin Mania doesn't know which of your players is "you", so your own player is shown with `via` too.
+- `Player` - no Discord account at all, e.g. after the Discord account was unlinked.
+
+The winner announcement at the end of a challenge uses the same format.
 
 Additional players need to link their Discord account separately. They don't need an own VPin Mania login for this:
 
@@ -291,7 +308,7 @@ Sharing your activity is **disabled by default**. To enable it, open the VPin St
 the header toolbar and select **Data & Privacy Settings**. In the section **Discord Settings**, enable
 **Share my activity**.
 
-<img src="screenshots/mania/discord-privacy.png" width="700" />
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/mania/discord-privacy.png?raw=true" width="700" />
 
 _Mania Privacy Settings_
 

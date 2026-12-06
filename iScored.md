@@ -81,7 +81,7 @@ iScored allows a player to submit multiple scores. If you want to multi-score su
 
 iScored Game Rooms can be configured with tags. This means you can auto-tag tables that are matched against one of the Game Rooms. The configuration dialog for a Game Room has an additional "Tags" field. These table tags are added or removed when the game room is synchronized. 
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/ef1e9316-ab95-4236-a390-9f202fde9bf3" />
+<img width="700" alt="image" src="screenshots/iscored/game-room-tags.png" />
 
 E.g. you can add the tag _Syd711_ and create a new SQL playlist with:
 
@@ -89,7 +89,7 @@ E.g. you can add the tag _Syd711_ and create a new SQL playlist with:
 
 This allows you to create separate playlists for every iScored Game Room.
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/6c9be51c-a323-410e-9d7b-c3abdf6278b9" />
+<img width="800" alt="image" src="screenshots/iscored/playlist-sql-tags.png" />
 
 
 
@@ -104,4 +104,4 @@ The highscore submission to iScored may fail for various reasons.
 
 For an easier troubleshooting, go to the table overview and select **Event Log** from the table you want to check the highscore for.
 It will show the log of the last "session" with this table and should reveal why or why not a score was posted to iScored.
-<img width="760" height="542" alt="image" src="https://github.com/user-attachments/assets/e41b4708-59bc-49b6-9e72-8e418d2c876b" />
+<img width="760" alt="image" src="screenshots/iscored/event-log-context-menu.png" />
