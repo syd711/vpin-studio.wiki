@@ -58,7 +58,9 @@ notifications shown before the switch still named the previous player.
 The plugins are built for one VPX version (`.github/workflows/build-vpx-plugins.yml`, released as
 `vpx-plugins-*` pre-releases of the VPin Studio repository). Nothing is changed while VPX is running; the installation
 is done after VPX was closed. When a VPX update replaces the PinMAME plugin with a newer official one, the live
-tracking stays off until a plugin build for that version is released. Without the plugins (or when they are not
+tracking stays off until a plugin build for that version is released. A VPX update into the same folder (e.g. 10.8.1 to
+10.9) leaves the old score-server plugin in place, which crashes the new VPX on every table start: VPin Studio checks
+this on startup and uninstalls a plugin that was built for another VPX version. Without the plugins (or when they are not
 connected), tables are tracked as described above.
 
 ## Multiplayer games

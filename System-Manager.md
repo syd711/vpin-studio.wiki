@@ -44,6 +44,10 @@ Use the **Create** button to add a new emulator. Pick the **Emulator Type** from
 immediately and shows either a **Validation Successful** message or an **Emulator Validation Failed** error. Give the emulator
 a folder-safe **Name** and confirm with **Create Emulator**.
 
+For PinUP Popper, the dropdown also offers **Visual Pinball X 10.9**: a VPX emulator preset for a VPX 10.9 installation
+next to the existing one (`VisualPinball109` folder, `VPinballX_BGFX64.exe -play`, shared media folder, no Keep Displays,
+no ROM folder). See [Creating a VPX 10.9 Emulator](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#creating-a-vpx-109-emulator).
+
 ### Editing an Emulator
 
 Select an emulator from the table to edit its details in the right-hand panel:

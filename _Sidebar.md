@@ -52,6 +52,8 @@
     * [Move Table…](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#move-table)
     * [Which files are moved where?](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#which-files-are-moved-where)
     * [VPX 10.8.1 Folder Structure](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#vpx-1081-folder-structure)
+    * [VPX 10.9](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#vpx-109)
+    * [Creating a VPX 10.9 Emulator](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#creating-a-vpx-109-emulator)
 * [Statistics](https://github.com/syd711/vpin-studio/wiki/Table-Statistics)
 
 ## Compete

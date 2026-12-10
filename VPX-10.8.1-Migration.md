@@ -1,7 +1,7 @@
 Visual Pinball X 10.8.1 introduces a new file layout: instead of collecting everything in global folders (`Tables`, `VPinMAME\roms`, `VPinMAME\nvram`, `Music`, `User`, ...), **every table lives in its own folder** together with all its companion files. VPin Studio helps you migrate your tables into a VPX 10.8.1 installation with the **Move Table…** action.
 
 > [!WARNING]
-> **PinUP Popper does not support the new VPX 10.8.1 media structure yet.** Popper still reads its media (wheels, playfield videos, backglass videos, ...) from its own `POPMedia` folders. VPin Studio therefore keeps the table media in the PinUP Popper media folders of the target emulator for now and does **not** move it into the new `medias/` table subfolder. Once Popper supports the new structure, VPin Studio will follow.
+> **PinUP Popper does not support the new VPX 10.8.1 media structure yet.** Popper still reads its media (wheels, playfield videos, backglass videos, ...) from its own `POPMedia` folders. VPin Studio therefore keeps the table media in the PinUP Popper media folders of the target emulator. With the option **Copy the media into the medias folder of the table**, a copy is additionally placed into the new `medias/` table subfolder, e.g. for the built-in frontend of VPX 10.9.
 
 > [!NOTE]
 > The legacy file layout is still supported by VPX 10.8.1, but it is discouraged and support will likely be dropped at some point.
@@ -18,7 +18,12 @@ Next to it, you find the **Clone Table** action (shortcut **Shift+F7**). It work
 |--------|-------------|
 | **Target VPX Emulator** | The VPX emulator the table is moved to. For a single table, the emulator the table currently belongs to is not offered. The dialog shows the version of the selected emulator and which file layout it uses, see [File Layout of the Target Emulator](#file-layout-of-the-target-emulator). |
 | **Move into a subfolder** | Places the table into its own new folder inside the tables folder of the target emulator. If the folder already exists, a unique name is generated. For a VPX 10.8.1 emulator, this option is always enabled and cannot be unchecked, as the table needs its own folder for its ROM, NVRAM and other files. For older VPX versions, it is optional. |
+| **Skip VPinMAME related files** | VPX 10.8.1 or newer only. The ROM, NVRAM, PinMAME `.cfg`, ALT sound and ALT color files are not placed next to the table, so it keeps using the shared VPinMAME folders. |
+| **Copy the media into the medias folder of the table** | VPX 10.8.1 or newer only. The frontend media is additionally copied into the `medias` folder of the table as `(Type) <folder name>.ext`, see [Frontend Media and Information Files](#frontend-media-and-information-files). The first media file of each screen is used: Playfield, Backglass, DMD (as `ScoreView`), Topper, Wheel, GameHelp, GameInfo, Loading, Audio and AudioLaunch. |
+| **Copy the coin door settings (VPMKeys.vbs)** | Only shown if the `scripts\VPMKeys.vbs` of the target installation differs from the one of the source installation. VPX 10.9 has no setting for the coin door switches yet, they are still read from this file only. The previous file of the target is kept as `VPMKeys.vbs.bak`. |
 | **Subfolder naming pattern** | Only enabled if **Move into a subfolder** is checked. Defines the name of the new folder:<br>• **Table Name (Asset Basename)**: the table name, as used for the media files<br>• **Table Display Name**: the name shown in the frontend, e.g. `Twister (Sega 1996)`<br>• **Table Filename**: the filename of the .vpx file without its extension |
+
+Below the options, the dialog lists what has to be done by hand on the target installation, see [VPX 10.9](#vpx-109).
 
 If **Move into a subfolder** is not checked, an existing subfolder of the table is preserved and a table located directly in the tables folder stays there.
 
@@ -41,13 +46,15 @@ This works in both directions: a table moved from VPX 10.8.0 to 10.8.1 gets the 
 3. The companion files and assets are copied (see below).
 4. **Only after all this succeeded**, the original table is deleted from the source emulator: the .vpx file, its `.directb2s`, `.pov`, `.ini`, `.vr.ini`, `.res`, `.vbs` files, its frontend media and the frontend entry.
 
+If the table uses a ROM alias, the alias is taken over: for the VPX 10.8.1 layout it is written into `pinmame\alias.txt` of the table folder (VPX 10.9 ignores `VPMAlias.txt`), otherwise into the `VPMAlias.txt` of the target emulator.
+
 ROMs, NVRAM files, PinMAME `.cfg` files, highscore files, ALT sound, ALT color, PUP packs, DMD packages and music files of a table in the shared layout are **only copied, never deleted** from the source. These files are usually shared by ROM name, so other tables of the source emulator may still need them. You can clean them up later, e.g. via the delete dialog of the table overview.
 
-A table in the VPX 10.8.1 layout owns all files of its folder. When it is moved, its **whole table folder is deleted** once the move has succeeded, unless the folder still contains another table.
+A table in the VPX 10.8.1 layout owns all files of its folder. All files and folders of it that are not listed below (rule sheets, `scripts`, `pinmame\memmaps`, `pinmame\gamedefs`, `medias`, ...) are copied too, except the `cache` folder and other `.vpx` files; existing files are never overwritten. Files named after the source folder are renamed after the new folder. When the table is moved, its **whole table folder is deleted** once the move has succeeded, unless the folder still contains another table.
 
 ### How does VPin Studio detect the VPX 10.8.1 layout?
 
-VPin Studio treats a table as using the VPX 10.8.1 layout if it is located in its own subfolder of the tables folder **and this subfolder contains a `pinmame` folder**. The **Move Table…** action always creates this folder when it moves a table to a VPX 10.8.1 emulator, even for tables without a ROM. For these tables, all lookups (ROM, NVRAM, highscores, ALT sound, ALT color, music, ...) and all later uploads use the folders next to the table.
+VPin Studio treats a table as using the VPX 10.8.1 layout if it is located in its own subfolder of the tables folder **and this subfolder contains a `pinmame` folder**. The **Move Table…** action always creates this folder when it moves a table to a VPX 10.8.1 emulator, even for tables without a ROM. A table uploaded to a VPX 10.8.1 emulator gets it too, as the upload always places it into its own folder. For these tables, all lookups (ROM, NVRAM, highscores, ALT sound, ALT color, music, ...) and all later uploads use the folders next to the table.
 
 Standalone installations without a VPinMAME folder (e.g. Linux or macOS) always use the VPX 10.8.1 layout for all tables.
 
@@ -58,18 +65,21 @@ In the following table, `<table folder>` is the folder of the moved .vpx file, `
 | File | Action | VPX 10.8.0 or older (shared layout) | VPX 10.8.1 or newer |
 |------|--------|------------------------------|--------------------------------------------|
 | Table file (`.vpx`) | moved | `<tables folder>\[<subfolder>\]<table>.vpx` | `<table folder>\<table>.vpx` |
-| Backglass (`.directb2s`) | moved | next to the table, `<table>.directb2s` | `<table folder>\<table>.directb2s` |
+| Backglass (`.directb2s`, `.B2SPro`) | moved, all versions incl. alternates like `<table> (1).directb2s` | next to the table, `<table>.directb2s` | `<table folder>\<table>.directb2s` |
 | Table settings (`.ini`) | moved | next to the table, `<table>.ini` | `<table folder>\<table>.ini` |
 | VR table settings (`.vr.ini`) | moved | next to the table, `<table>.vr.ini` | `<table folder>\<table>.vr.ini` |
 | Point of view (`.pov`) | moved | next to the table, `<table>.pov` | `<table folder>\<table>.pov` |
 | Backglass resolution (`.res`) | moved | next to the table, `<table>.res` | `<table folder>\<table>.res` |
-| Script override (`.vbs`) | deleted from source | - | - |
+| Script override (`.vbs`) | moved | next to the table, `<table>.vbs` | `<table folder>\<table>.vbs` |
+| Nixie / ScoreView layout (`.nix`, `.scv`) | copied | next to the table | `<table folder>\<table>.nix`, `<table>.scv` |
+| ROM alias | copied | `VPMAlias.txt` of the target emulator | `<table folder>\pinmame\alias.txt` |
 | Frontend media | moved | PinUP Popper media folders of the target emulator | PinUP Popper media folders of the target emulator (see warning above) |
 | ROM (`<rom>.zip`) | copied | VPinMAME `roms` folder | `<table folder>\pinmame\roms\<rom>.zip` |
 | NVRAM / highscores (`<rom>.nv`) | copied | VPinMAME `nvram` folder | `<table folder>\pinmame\nvram\<rom>.nv` |
 | PinMAME settings (`<rom>.cfg`) | copied | VPinMAME `cfg` folder | `<table folder>\pinmame\cfg\<rom>.cfg` |
 | EM highscore text file | copied | `<VPX installation>\User\` | `<table folder>\user\` |
 | `VPReg.stg` (script highscores) | copied, never overwritten | `<VPX installation>\User\VPReg.stg` | `<table folder>\user\VPReg.stg` |
+| `VPReg.ini` (script highscores, VPX 10.9) | copied with the table folder | - | `<table folder>\user\VPReg.ini` |
 | ALT sound | copied | VPinMAME `altsound\<rom>\` | `<table folder>\altsound\<rom>\` |
 | ALT color: Serum (`.cRZ`, `.cROM`) | copied | VPinMAME `altcolor\<rom>\` | `<table folder>\serum\<rom>\` |
 | ALT color: VNI (`.vni`, `.pal`, `.pac`) | copied | VPinMAME `altcolor\<rom>\` | `<table folder>\vni\<rom>\` |
@@ -158,7 +168,7 @@ Table Name (Manufacturer Year)/              <= Dedicated folder holding all fil
 
 ### Frontend Media and Information Files
 
-The following guidelines are not used by VPX itself, but are proposed for frontends to allow a "zero install" deployment of tables. **PinUP Popper does not support them yet.**
+The following guidelines are not used by VPX itself, but are proposed for frontends to allow a "zero install" deployment of tables. **PinUP Popper does not support them yet.** In **Standalone mode** (no frontend), VPin Studio reads and writes the table media in this `medias` folder (uploads, Asset Manager, media recorder, highscore cards, clone, move and delete). The DMD media is written as `(ScoreView)`, `(DMD)` is read as well.
 
 - Frontend media is stored in the `medias` folder, named like the table file or folder and prefixed with the media type in brackets. The predefined media types are:
   - `(Playfield)`, `(Backglass)`, `(DMD)`, `(FullDMD)`, `(Topper)`, `(Other)`, `(RealDMD)`, `(RealColorDMD)`: media for the corresponding displays
@@ -189,6 +199,59 @@ The following guidelines are not used by VPX itself, but are proposed for fronte
 ```
 
 <sub>The folder structure is based on the VPX 10.8.1 Beta documentation.</sub>
+
+## VPX 10.9
+
+VPX 10.9 replaces VPinMAME, the B2S Server, DMDExt, DOF and PinUP Player by **plugins**, which have to be enabled in
+the in-game settings (F12 → Settings → Plugins). The files VPin Studio places next to a table in the VPX 10.8.1
+layout are only used by these plugins. A good overview of the transition is the
+[Transitioning to 10.9 from a 10.8 Install](https://github.com/dekay/vpinball-wiki/wiki/Transitioning-to-10.9-from-a-10.8-Install)
+guide.
+
+### Creating a VPX 10.9 Emulator
+
+In PinUP Popper, VPX 10.9 is usually set up as an **additional emulator next to the existing VPX installation**, see the
+[PinUP Popper VPX 10.9 setup](https://www.nailbuster.com/wikipinup/doku.php?id=vpinball109). In the
+[System Manager](https://github.com/syd711/vpin-studio/wiki/System-Manager#adding-an-emulator), press **Create** and
+select **Visual Pinball X 10.9** as emulator type. The new emulator is preset to:
+
+- the installation folder `VisualPinball109` next to your existing VPX installation (e.g. `C:\vPinball\VisualPinball109`)
+  with its `Tables` folder as games folder,
+- launching `VPinballX_BGFX64.exe` with just `-play` (VPX 10.9 rejects `-Primary`, `-Minimized` and the true fullscreen
+  options of the 10.8 launch script),
+- the same media folder as the existing VPX emulator,
+- no **Keep Displays** (VPX 10.9 draws the FullDMD itself) and no ROM folder (VPX 10.9 reads the ROMs from the table folder).
+
+Install VPX 10.9 into this folder, then move or copy your tables with **Move Table…** / **Copy Table…** as described above.
+
+### Setup Hints
+
+The move/copy dialog checks the selected tables against the target installation and lists what has to be done by hand:
+
+| Hint | What to do |
+|------|------------|
+| Plugin not enabled | The `VPinballX.ini` of the target (`%APPDATA%\VPinballX\10.9\`) does not enable a plugin the tables need: **PinMAME** (ROM tables), **B2S** (backglasses, also required for DOF), **PUP** (PUP packs), **Serum** / **VNI** (colorizations), **AltSound**. |
+| PUP pack setup | A PUP pack has to be set up once for your screen layout: run the option batch file of the pack in its `pupvideos` folder or use the PUP pack options of VPin Studio. |
+| B2S DMD | With the B2S plugin, the DMD has to be added to every backglass once: B2S plugin settings → Edit B2S → Add DMD → Automatically Position. Disable the **Nixie** plugin while doing so, it does not work well together with full DMD backglasses. |
+| PAC colorizations | PAC files are not supported by any plugin. Disable the B2S plugin for these tables (table override), then VPX uses the legacy VPinMAME. |
+| `DmdDevice.ini` | The DMD position copied into the `DmdDevice.ini` of the target is only used by the legacy VPinMAME / DMDExt, not by the DMDUtil plugin. |
+| PINemHi | The PINemHi leaderboard does not support the VPX 10.9 plugins (they don't broadcast the ROM name). It only works for tables that are still played with the legacy VPinMAME. |
+
+More things to know about VPX 10.9:
+
+- **Highscores**: VPX 10.9 stores the values saved by a table script in `user\VPReg.ini` next to the table instead of
+  `VPReg.stg` (a legacy `VPReg.stg` is still read). VPin Studio reads, resets, backs up and restores the highscores of
+  both files. Highscore text files of EM tables are also looked up in the `user` folder next to the table and in the
+  `user` folder of the tables folder (the guide recommends to copy the old `Visual Pinball\User` folder there).
+- **ROM aliases**: `VPMAlias.txt` is ignored, even if the PinMAME plugin points to the VPinMAME folder. Each table needs
+  its alias in `pinmame\alias.txt` of its folder, which VPin Studio writes when moving a table and reads for its lookups.
+- **Coin door**: The coin door switches are still configured in `scripts\VPMKeys.vbs` of the VPX installation. Use the
+  option **Copy the coin door settings** to take over the file of your old installation.
+- **Achievements live tracking**: The score-server plugin is built for one VPX version. After a VPX update to 10.9 in
+  the same folder, VPin Studio uninstalls an incompatible plugin on startup (it crashed VPX on every table start), see
+  [Achievements](https://github.com/syd711/vpin-studio/wiki/Achievements).
+- **B2S table settings**: The B2S Server keeps them in a single `B2STableSettings.xml` per ROM, so they apply to the
+  moved table as well and nothing is copied.
 
 ## Next Steps
 

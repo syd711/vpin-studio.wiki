@@ -90,7 +90,9 @@ VPX 10.8.1 still runs legacy installations, but discourages them. Use the per-ta
   of an emulator and install into `<table folder>/pinmame/{roms,nvram,cfg}`. Music goes to `<table folder>/music/`, which
   the server creates if it is missing. With the legacy layout, these uploads still go to `VPinMAME/` and the emulator
   is selected as before.
-- The server does not use `cache/`, `medias/`, `pupvideos/` or the `.info` files.
+- Table media is read from and written to `<table folder>/medias/` as `(Type) <folder name>.ext`, see
+  [Frontend Media and Information Files](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#frontend-media-and-information-files).
+  The server does not use `cache/`, `pupvideos/` or the `.info` files.
 
 ## Installation
 
