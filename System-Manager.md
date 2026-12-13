@@ -28,6 +28,48 @@ _Updates Tab_
 Depending on the component, green system buttons are shown that open tools from these components.
 So they are only enabled, when you work on the cabinet, not remote.
 
+### VPX 10.9 Settings and Folders
+
+VPX 10.9 moved a lot of settings into its plugins: PinMAME, ALT Sound, Serum, VNI, PinUP Player and DOF run as plugins
+and read their files from the folder of the table first. Only if a folder is set in `VPinballX.ini`, they fall back to
+a shared folder. Without such a folder, VPX 10.9 does **not** read the shared `VPinMAME/altsound`, `VPinMAME/altcolor`
+or the PinUP Popper `PUPVideos` folders anymore.
+
+The **Visual Pinball** tab shows, for the emulator selected in the emulator box, which settings file VPX reads and
+where it looks for each kind of file. The check only reads, it does not change anything.
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/components/vpx-settings-check.png?raw=true" width="800" />
+
+_VPX Settings & Folders_
+
+- **Left column, "Settings"**: the `VPinballX.ini` VPX reads, where it comes from and a status (OK, number of warnings or
+  "Not created yet"). **Show details** opens the check.
+- **Right panel, "Settings & folders"** (switch next to "Log"):
+  - **Settings file**: the `VPinballX.ini` with its source (`-Ini` or `-PrefPath` option of the launch line, the AppData
+    folder of the VPX version, next to the VPX executable), the launch option as found in the launch script and other
+    `VPinballX.ini` files VPX ignores, e.g. the one of VPX 10.8 after an update.
+  - **Folders**: for ROMs/NVRAM/cfg, ALT Sound, Serum, VNI/PAL, PUP packs, DOF and the VPX table browser the lookup
+    order of VPX, the fallback folder and where it is set. A disabled plugin is shown as "Plugin off".
+  - **Tables**: how many tables have their own `pinmame` folder and the tables whose ALT sound, colorization or PUP pack
+    VPX will not find, with the list of their names.
+
+Every warning names the `VPinballX.ini` key or launch option to change. The keys (see
+[vpinball#4661](https://github.com/vpinball/vpinball/issues/4661)):
+
+| Key | Content |
+|---|---|
+| `[Plugin.PinMAME] PinMAMEPath` | Folder with `roms`, `nvram`, `cfg`, … for the tables without `pinmame/roms` next to them |
+| `[Plugin.AltSound] Folder` | The `altsound` folder with one subfolder per ROM, e.g. `C:\vPinball\VPinMAME\altsound` |
+| `[Plugin.Serum] SerumPath`, `[Plugin.VNI] VniPath` | The colorization folder with one subfolder per ROM, e.g. `C:\vPinball\VPinMAME\altcolor` |
+| `[Plugin.PUP] PUPFolder` | The folder that contains `pupvideos`, e.g. `C:\vPinball\PinUPSystem` |
+| `[Plugin.DOF] DOFPath` | The folder that contains `directoutputconfig` (the DOF plugin is off unless `Enable = 1`) |
+| `[Frontend] TableFolders` | The table folders of the VPX table browser, `;` separated |
+
+With `-PrefPath <folder>` in the launch line, VPX keeps `VPinballX.ini` in that folder instead of AppData; `-Ini <file>`
+names the file itself. The Studio reads both from the launch script (PinUP Popper) or the emulator parameters
+(PinballX). The most important warnings (unresolved launch option, invalid PinMAME folder, PUP folder) are also shown
+in the **Emulators** tab.
+
 
 ## Emulators
 
@@ -148,6 +190,26 @@ For tables without a DOF configuration, only the events found in the table scrip
 
 The DOF Tester does not change your DOF configuration. Use the DOF Config Tool to edit it.
 
+### Custom Events
+
+The **Custom Events** tab fires a DOF trigger when something happens in VPin Studio, e.g. the knocker for a new
+highscore or a flasher sequence when an achievement is unlocked. Each custom event has:
+
+| Field | Description |
+|---|---|
+| Name | Your name for the event. |
+| Server Event | What fires the event: server started, frontend launched, table exited, new highscore, new #1 highscore, highscore posted to Discord or iScored, competition started or finished, achievement unlocked, badge earned, level up or active player switched. |
+| Table | Events that belong to a table can be limited to one VPX table. |
+| DOF Config (ROM) | The table config of your DOF configuration whose trigger is fired. Leave it empty to use the ROM of the table of the event. Events without a table need a ROM. |
+| DOF Trigger | The table elements to set, e.g. `E900`, `S24` or `W5 + L88=128`. The **Toys** button offers the triggers of the toys of the selected DOF config. |
+| Duration | How long the trigger stays on (10–2000 ms). |
+
+Use **Test** to fire the trigger right away. You can set up your own triggers with a custom table config in the DOF
+Config Tool, e.g. `E900` to `E999`, and use its ROM name here.
+
+DOF can only be used by one application at a time. Events that occur while a table is played are fired after the
+table has been exited. A server event fires a custom event at most once every 5 seconds.
+
 ### Troubleshooting
 
 | Problem | Solution |
@@ -156,5 +218,6 @@ The DOF Tester does not change your DOF configuration. Use the DOF Config Tool t
 | `DirectOutputComObject.dll` was not found | The selected folder is not a valid DOF installation. The file must be in the folder itself or in its `x64` or `x86` subfolder. |
 | No DOF configuration files were found | Synchronize your DOF configuration in the DOF preferences. |
 | Toys can not be tested while a table is running | Exit the table first. |
+| A custom event is not fired | Check that it is active, that the ROM is part of your DOF configuration and the server log for errors. |
 | The test reports no error, but nothing happens | Check the output controller setup of DOF and the wiring of the toy. |
 | The DOF Tester is missing in the navigation | The VPin Studio Server does not run on Windows. |
