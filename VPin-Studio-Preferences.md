@@ -63,7 +63,8 @@ if [VPin Mania](https://github.com/syd711/vpin-studio/wiki/Mania) is enabled, it
   types you explicitly check - if none are checked, it's used for all of them).
 
 Built-in web sources can be enabled/disabled and scoped to specific screens the same way, but their location isn't
-editable since it's provided by the VPin Studio itself.
+editable since it's provided by the VPin Studio itself. Disabled sources are not offered in the
+[Table Asset Manager](https://github.com/syd711/vpin-studio/wiki/Table-Asset-Manager).
 
 <img src="screenshots/preferences-media-sources.png" width="700" />
 
@@ -72,6 +73,18 @@ _Media Sources_
 <img src="screenshots/preferences-media-sources-add-dialog.png" width="700" />
 
 _Adding a Media Source_
+
+### VPinPlay Media
+
+<img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/vpinplay.png?raw=true" width="600" />
+
+_VPinPlay Media Source_
+
+The media library of [media.vpinplay.com](https://media.vpinplay.com) can be searched in the Table Asset Manager for
+wheels, logos, info, help, audio, topper and loading media. The source is disabled until you enter your personal
+**API key**: edit the **VPinPlay Media** entry of the media sources and enter the key, which you get on the website
+after logging in. The key is checked when it is saved; if it is rejected, check the key and the internet connection of
+the VPin Studio server.
 
 ## Server Settings
 

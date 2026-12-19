@@ -6,6 +6,7 @@
 * [Get Started](https://github.com/syd711/vpin-studio/wiki/Get-Started)
 * [Connection Manager](https://github.com/syd711/vpin-studio/wiki/Connection-Manager)
   * [Remote Connections](https://github.com/syd711/vpin-studio/wiki/Connection-Manager#remote-connections)
+  * [Switching Cabinets](https://github.com/syd711/vpin-studio/wiki/Connection-Manager#switching-cabinets)
 * [Updates](https://github.com/syd711/vpin-studio/wiki#updates)
 * [Features](https://github.com/syd711/vpin-studio/wiki#features)
 * [Third Party Integrations](https://github.com/syd711/vpin-studio/wiki#third-party-integrations)
@@ -41,16 +42,21 @@
     * [Screens](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager#screens)
     * [Script Options](https://github.com/syd711/vpin-studio/wiki/Table-Data-Manager#script-options)
   * [Table Uploads](https://github.com/syd711/vpin-studio/wiki/Tables#table-uploads)
+    * [Table Importer](https://github.com/syd711/vpin-studio/wiki/Tables#table-importer)
   * [Table Scans](https://github.com/syd711/vpin-studio/wiki/Table-Scans)
   * [Table Validations](https://github.com/syd711/vpin-studio/wiki/Table-Validations)
   * [Table Versions](https://github.com/syd711/vpin-studio/wiki/Tables#table-versions)
   * [Table Script Editor](https://github.com/syd711/vpin-studio/wiki/Tables#table-script-editor)
   * [Playlists](https://github.com/syd711/vpin-studio/wiki/Playlists)
 * [Backglasses](https://github.com/syd711/vpin-studio/wiki/Backglass-Manager)
+  * [B2S Pro Backglasses](https://github.com/syd711/vpin-studio/wiki/Backglass-Manager#b2s-pro-backglasses)
 * [Emulators](https://github.com/syd711/vpin-studio/wiki/System-Manager#emulators)
   * [VPX 10.8.1 Migration](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration)
-    * [Move Table…](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#move-table)
+    * [Move / Copy Table…](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#move-table)
     * [Which files are moved where?](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#which-files-are-moved-where)
+    * [Table Uploads](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#table-uploads)
+    * [Table Folder Media](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#table-folder-media)
+    * [Renaming a Table Folder](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#renaming-a-table-folder)
     * [VPX 10.8.1 Folder Structure](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#vpx-1081-folder-structure)
     * [VPX 10.9](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#vpx-109)
     * [Creating a VPX 10.9 Emulator](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#creating-a-vpx-109-emulator)
@@ -112,7 +118,10 @@
   * [Install VPXZ Files](https://github.com/syd711/vpin-studio/wiki/VPXZ-Files#install-vpxz-files)
 * [Screens](https://github.com/syd711/vpin-studio/wiki/System-Manager#screens)
 * [DOF Tester](https://github.com/syd711/vpin-studio/wiki/System-Manager#dof-tester)
+  * [Custom Events](https://github.com/syd711/vpin-studio/wiki/System-Manager#custom-events)
 * [Updates](https://github.com/syd711/vpin-studio/wiki/System-Manager#updates)
+  * [B2S Server and B2S Pro](https://github.com/syd711/vpin-studio/wiki/System-Manager#b2s-server-and-b2s-pro)
+  * [VPX 10.9 Settings and Folders](https://github.com/syd711/vpin-studio/wiki/System-Manager#vpx-109-settings-and-folders)
 
 ## Toolbar
 
@@ -175,6 +184,7 @@
 
 * [Popper Settings](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#popper-settings)
 * [Media Sources](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#media-sources)
+  * [VPinPlay Media](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#vpinplay-media)
 
 ### Validators & Tagging
 
@@ -197,6 +207,7 @@
 
 * [Backglass Server](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#backglass-server)
 * [DOF](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#direct-output-framework)
+* [DOF for VPX 10.9](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#dof-for-vpx-109)
 * [DOFLinx](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#doflinx)
 * [DMD Device](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#dmd-device-settings)
 * [VPin MAME](https://github.com/syd711/vpin-studio/wiki/3rd-Party-Preferences#vpin-mame)

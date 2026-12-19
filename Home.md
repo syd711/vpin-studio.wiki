@@ -48,6 +48,8 @@ Visit the YouTube channel: https://www.youtube.com/@vpin-studio/videos
 ### Automated Updates
 The VPin Studio comes with automated updates.
 The Studio will indicate that a new update is available by showing a download button on the header toolbar.
+The release notes dialog lists the versions with their changes and fixes, including the ones of all versions that are
+part of the update, and starts the update with **Update to x.y.z**.
 
 ### Manual Updates
 

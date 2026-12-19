@@ -35,6 +35,18 @@ frame pictures are not renamed because the `.res` file references them by their 
 
 _Dropping a Backglass File_
 
+## B2S Pro Backglasses
+
+`.B2SPro` backglasses can only be loaded by the [B2S Pro](https://github.com/KWildman69/B2S-Pro) server. If the
+standard B2S server is installed, the Backglass Manager shows a warning for tables with a `.B2SPro` file (the standard
+server shows the `.directb2s` file of the table instead, if there is one). Use **Change Server** to open the
+[B2S Server tab](https://github.com/syd711/vpin-studio/wiki/System-Manager#b2s-server-and-b2s-pro) of the System
+Manager and switch the server variant. The warning is not shown for VPX 10.9 emulators and can be switched off with
+**B2S Pro support** under **Preferences → Validators & Tagging → Backglasses**.
+
+The `.B2SPro.displays.xml` file with the DMD positions of a `.B2SPro` backglass is renamed, copied, deleted and backed
+up together with its backglass, like the frame picture of the `.res` file (`_Frames` folder).
+
 ## Generating a .res File
 
 The **.res Editor** button opens the .res Generator, which creates the `screenres`-based positioning file the backglass
@@ -43,6 +55,9 @@ stretched or centered, pick a **Frame Type** and an optional **Frame Picture**, 
 and size of the backglass and DMD relative to the frame using the values from `screenres.txt`. If no `screenres.txt` is
 found yet, run `B2S_ScreenResIdentifier.exe` first and reload. A DMD position stored for the table itself is kept; the global DMD position
 of `screenres.txt` is only used when the table has none.
+
+Values given as percentages in `ScreenRes.txt` and `.res` files (e.g. `100%`) are converted to pixels for editing and
+kept as they are when they have not been changed. The bulk conversion skips them, as they adapt to the screen.
 
 <img src="screenshots/backglass-manager-res-generator-dialog.png" width="400" />
 

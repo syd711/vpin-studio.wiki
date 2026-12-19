@@ -63,7 +63,7 @@ Displays the ROM name for the table.
 Displays the type of storage used for the highscores of this table. More information about this is in [Highscores](https://github.com/syd711/vpin-studio/wiki/Highscores).
 
 <u>**Emulator**</u><Br>
-Displays the emulator used to play this table.
+Displays the emulator used to play this table. Emulators that are disabled in the frontend are marked as "(disabled)", their tables are still listed and their highscores tracked.
 
 <u>**PinVol**</u><Br>
 Displays the Primary and Secondary volume for this table if PinVol is installed and being used. The tooltip clarifies this further.<BR>
@@ -126,7 +126,8 @@ _PinVol Settings_
 - **Launch** (Ctrl+L) - starts the table.
 - **Backup Table(s)** (Ctrl+B) *(bulk)* - see [Table Backups](https://github.com/syd711/vpin-studio/wiki/Table-Backups).
 - **Tag Table(s)** (Ctrl+T) *(bulk)* - see [Tagging Tables](#tagging-tables) below.
-- **Move Table(s)** (Shift+F6) / **Clone Table(s)** (Shift+F7) *(bulk)* - moves or copies tables to another VPX emulator, only shown if more than one VPX emulator is configured. See [VPX 10.8.1 Migration](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration).
+- **Move / Copy Table(s)** (Shift+F6) *(bulk)* - moves or copies tables to another VPX emulator, only shown if more than one VPX emulator is configured. See [VPX 10.8.1 Migration](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration).
+- **Table Folder Media** *(bulk)* - VPX 10.8.1+ tables in their own folder, not in Standalone mode: **Import into PinUP Popper…** copies the `medias` folder next to the table into the frontend media folders, **Copy Frontend Media into the Table Folder** does the opposite. See [Table Folder Media](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#table-folder-media).
 - **Delete** (Delete key) *(bulk)*
 
 The full shortcut list is also available under **Preferences -> Shortcuts**.

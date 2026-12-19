@@ -1,5 +1,6 @@
 While playing pinball is fun, playing with/against other people is even more fun. That's why the VPin Studio supports offline competitions to get more fun out of your VPin.
 For online competitions, see [iScored](https://github.com/syd711/vpin-studio/wiki/iScored), [World Of Virtual Pinball Challenges](https://github.com/syd711/vpin-studio/wiki/WOVP-Integration-%E2%80%90-World-Of-Virtual-Pinball-Challenges) and the [VPin Mania Discord Bot](https://github.com/syd711/vpin-studio/wiki/VPin-Mania-Discord-Bot).
+VPin Mania and WOVP challenges are synchronized every hour, use **Reload** on their competition tab for an immediate sync.
 
 ## Offline Competitions
 

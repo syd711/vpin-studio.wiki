@@ -24,6 +24,34 @@ The table upload itself comes with a set of options and allows to replace existi
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/uploads.png?raw=true" width="800" />
 
+The dialog can be resized and remembers its size. It shows the full target path of the table and offers these options:
+
+- **Put it in its own subfolder** - places the table into its own folder inside the tables folder of the emulator.
+  **Name suggestions** offers names taken from the table file, the folder in the archive, the archive name, the VPS
+  entry or the selected table. For VPX 10.8.1 and newer, the subfolder decides the file layout: with a subfolder, the
+  table gets its own `pinmame` folder for its ROM and NVRAM, without one it uses the shared VPinMAME folders. The
+  option is selected by default and your choice is remembered. See
+  [VPX 10.8.1 Migration](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#table-uploads).
+- **Keep existing file name** / **Keep existing display name** (when replacing a table) - keep the names of the existing
+  table instead of the ones from the upload.
+- **Also import the media of the table into PinUP Popper** - only shown if the archive contains a `medias` folder (VPX
+  10.8.1 table folder). The folder is installed next to the table and, with this option, copied into the frontend media
+  folders as well, see [Table Folder Media](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#table-folder-media).
+
+The VPS match of a new table is only guessed from the file name and marked as **Guessed**, you can adjust it after the
+upload. For replace and clone, the mapping of the existing table is shown.
+
+The **ROM**, **.nv** and **.cfg** uploads offer a table selection for VPX 10.8.1 and newer emulators: the files are
+installed into the `pinmame` folder of the selected table if it has one, otherwise into the shared VPinMAME folder.
+
+### Table Importer
+
+Tables that are in the tables folder of an emulator, but not in the frontend yet, are imported with the
+**Table Importer**. It opens automatically when a VPX or Future Pinball emulator is created, or its games folder is
+changed, and the folder contains tables that are not imported yet. For tables of the VPX 10.8.1 layout, it shows the
+number of files in their `medias` folder, and the option **Import the media of the table folders into the frontend**
+copies them into the frontend media folders (existing media is kept).
+
 ## Table Data Manager
 
 The Table Data Manager is the center where all table meta-data sources are gathered.

@@ -71,7 +71,9 @@ Once everything is set up, you find the new competitions tab "WOVP competitions 
 
 Note that you do not need to add tables to the challenges yourself. The matching happens automatically and is explained in the next section.
 
-> **You can always press the reload button on the WOVP competitions view to synchronize the view again!**
+> **The challenges are synchronized every hour. You can always press the reload button on the WOVP competitions view to synchronize them right away!**
+
+"KO Battle Royale" challenges are shown as KO tournaments.
 
 
 ## Submit Scores

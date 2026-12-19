@@ -77,6 +77,7 @@ For more details about this resolving, see the [Default Background](#default-bac
 _The Default Background View_
 
 To enable the highscore generation, a valid frontend target screen must be selected in the preferences under _*Highscore Preferences -> Card Preferences*_.
+In Standalone mode (no frontend), these preferences are available too, the cards are saved into the `medias` folder of the table.
 
 > If a screen has been selected, but the corresponding key binding isn't configured in PinUP Popper, an additional error messsage will be shown.
 > In that case, open the *PinUP Popper Config* tool, select _*Popper Setup -> Controller Setup*_ and add a key binding that matches the selected screen.

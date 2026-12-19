@@ -42,7 +42,7 @@ if `ffmpeg` finished without error, so a broken clip never replaces an existing 
 
 _Recorder Dialog_
 
-While a recording runs, the screen previews are paused and no second recording can be started. **Stop Recording**
+While the screens are captured, their previews are paused ("Preview paused while recording"). No second recording can be started while a recording runs. **Stop Recording**
 cancels the running recording; the videos of the tables recorded so far are kept.
 
 ## In-Game Recorder

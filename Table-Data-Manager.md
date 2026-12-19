@@ -20,6 +20,20 @@ _Score Data Tab_
 
 _Statistics Tab_
 
+### Read-Only Mode
+
+PinUP Popper locks its database while it is running, so the Table Data Manager opens **read-only** then, e.g. from the
+**Statistics** or the competitions: a hint at the top says that changes can't be saved. When you open it from
+**Library → Tables**, the "frontend is running" warning offers **Open Read-Only** besides stopping the frontend, so you
+can check the data of a table without interrupting Popper.
+
+### Renaming the Table Folder
+
+The folder button next to the file name renames the folder of a VPX table that is located in its own folder. The
+folder is renamed for all tables in it, and files named after the folder (e.g. the backglass, the `.info` file and the
+media of the `medias` folder) are renamed too. See
+[VPX 10.8.1 Migration](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#renaming-a-table-folder).
+
 ### Auto-Filled Fields
 
 When the auto-fill action of the Table Data Manager is used, the following fields will be filled:

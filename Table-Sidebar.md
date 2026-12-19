@@ -164,6 +164,10 @@ The preferences page there allows you to define the global defaults for the MAME
 The Virtual Pinball Spreadsheet section shows the available resources for the selected table based on the database of 
 https://virtual-pinball-spreadsheet.web.app/.
 The matching database entry is resolved automatically, but you may have to adjust or search for the correct table and table version yourself.
+Besides the file name and the table information, the auto-match uses hints of the table script (ROM, VR room, physics,
+credited authors and version) to choose between tables with the same name and between the versions of a table, so
+it also works for file names without a version. An explicit version in the file name or the table information still wins.
+Already imported tables don't have to be scanned again, their script is read with the next auto-match.
 You can also filter the resources that are already available for the selected table.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/tables/vps-view.png?raw=true" width="600"/>

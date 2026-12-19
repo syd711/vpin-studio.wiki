@@ -8,6 +8,12 @@ connection is unreachable and may just be asleep, a Wake-on-LAN button appears n
 magic packet and re-checks the connection. This requires WOL to be enabled and configured on the target cabinet
 itself, as described below.
 
+You don't have to enter the MAC address yourself: the VPin Studio Server reports the MAC address of its network
+adapter, and the Studio stores it with the connection while it is connected to the cabinet. Connect to the cabinet
+once while it is awake. As the address no longer has to be looked up in the local network, it is also known on macOS
+and for cabinets in another subnet (the magic packet is sent as broadcast, so your network still has to deliver it to
+the cabinet). A woken cabinet is shown as online as soon as its server has started.
+
 ## Enabling WOL On The Cabinet
 
 To enable WOL on the cabinet so it can be woken up, follow these steps:

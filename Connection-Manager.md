@@ -14,11 +14,19 @@ _Connection Manager_
 
 You can create additional connections here by entering the matching IP of the cabinet the Studio should connect to.
 The connections are stored automatically, so that you can re-connect with one click the next time.
-Cabinets on the same network are also auto-discovered and offered here.
+Cabinets on the same network are also auto-discovered and offered here. Each cabinet is listed once, and **This PC**
+is always shown when a VPin Studio Server runs on this computer. On macOS, the saved connections are checked before
+localhost on startup.
 
 If a saved connection appears to be asleep, a Wake-on-LAN button shows up for it so you can power the cabinet back
 on remotely - see [Wake-On-Lan Support](https://github.com/syd711/vpin-studio/wiki/Wake-On-Lan-Support) for how to
-configure this.
+configure this. A woken cabinet is shown as online as soon as its server has started.
+
+### Switching Cabinets
+
+While you are connected, the settings menu of the toolbar lists your other saved connections above **Disconnect**, so
+you can switch to another cabinet directly. When you are connected to a remote cabinet and a server runs on your own
+computer, **This PC** switches back to it.
 
 ## Maintenance Mode
 

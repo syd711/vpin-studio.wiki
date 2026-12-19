@@ -11,9 +11,38 @@ The Backglass Server section provides the global default settings for this compo
 You can setup an automatic sync between your cabinet and the DOF config tool here.
 Note that the 32-bit and 64-bit setup have been merged inside DOF, so there is no need for separate installations anymore 
 and only one installation folder is supported here.
-You can also trigger a DOF synchornization everytime view the drop-down menu of the preferences splitmenu button.
+You can also trigger a DOF synchronization at any time via the drop-down menu of the preferences split menu button.
 
 <img src="https://github.com/syd711/vpin-studio/blob/main/documentation/preferences/3rd/dof.png?raw=true" width="600" />
+
+### DOF for VPX 10.9
+
+VPX 10.9 drives DOF with its own DOF plugin (libdof) instead of the DOF installation in e.g. `C:\DirectOutput`. The plugin
+is only used if `[Plugin.DOF] Enable = 1` is set in the `VPinballX.ini`. It reads the DOF configuration from its own
+`directoutputconfig` folder:
+
+- the folder set as `[Plugin.DOF] DOFPath` in the `VPinballX.ini`, or
+- the folder of the `VPinballX.ini`, e.g. `%AppData%\VPinballX\10.9\directoutputconfig`.
+
+The **VPX 10.9 Config Folders** section lists this folder for every VPX emulator with the DOF plugin enabled. It is only
+shown if there is such an emulator. The status of each folder:
+
+| Status | Meaning |
+|---|---|
+| Up to date | The folder has the same configuration files as the `Config` folder of the DOF installation (or there is no DOF installation to compare with). |
+| No config | There are no `directoutputconfig*.ini` files in the folder, so VPX has no DOF effects. |
+| Outdated | The configuration files differ from the ones of the DOF installation. |
+| Folder missing | The folder set as `[Plugin.DOF] DOFPath` does not exist. The synchronization skips it. |
+
+The **Synchronize** button and the automatic synchronization copy the configuration from the DOF Config Tool into
+these folders too. A cabinet without a DOF installation can be synchronized as well. The automatic synchronization also
+runs on server start when one of these folders has no configuration yet or is outdated.
+
+**DOF used twice:** The section shows a warning when the B2S server plugins are activated (see
+[Backglass Server](#backglass-server)) and DirectOutput is installed as B2S plugin (in the `Plugins64` or `Plugins`
+folder of the B2S server). Tables that start the B2S server then drive your output controllers twice: through the B2S
+server and through the DOF plugin of VPX. Remove DirectOutput from the B2S plugin folder or switch off the DOF plugin of
+VPX (`[Plugin.DOF] Enable = 0`). Keep the B2S plugins activated, PinUP Player needs them.
 
 ## DOFLinx
 

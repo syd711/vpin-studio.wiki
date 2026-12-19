@@ -19,6 +19,8 @@ The validators currently cover, among others:
   Wheel, Logo)
 - Virtual Pinball Spreadsheet mapping, and ALT Color/ALT Sound/PUP pack availability according to the VPS entry
 - force-stereo configuration issues
+- Serum colorizations of VPX 10.9 tables that only have a `.cRZ` file: VPX 10.9 only loads `.cROMc` files (see
+  [VPX 10.9](https://github.com/syd711/vpin-studio/wiki/VPX-10.8.1-Migration#setup-hints))
 - a missing **Controller.stop** call in the table's exit script (see
   [Highscores are not written](https://github.com/syd711/vpin-studio/wiki/Highscores-are-not-written---Controller.stop-Function))
 - mismatched NVOffset values between tables that share the same ROM

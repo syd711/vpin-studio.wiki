@@ -225,3 +225,17 @@ The workaround is to open the file _system.properties_ and add the following ent
 ```vpx.installationDir=C:\\vPinball\\VisualPinball```
 
 Change the path so that is matches with your system and restart the server so that the folder is read.
+### VPX crashes when I launch a table from the Studio
+
+If VPX crashes after a table has been launched from VPin Studio, an alert shows the reason (or the exit code), the
+module VPX crashed in and the location of the `crash.txt` report VPX has written. Attach this file when you report the
+problem to the table author or the VPX developers.
+
+A common cause after an update to VPX 10.9 is the score-server plugin of the
+[achievements live tracking](https://github.com/syd711/vpin-studio/wiki/Achievements), which is built for one VPX
+version: VPin Studio uninstalls an incompatible plugin on startup.
+
+### The server installation does not finish
+
+If the server does not start within 3 minutes after **Install Service**, the installation stops waiting and shows
+an error. Check the server log in the `logs` folder of the installation.

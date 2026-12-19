@@ -9,6 +9,13 @@ The same applies if you have selected PinballX. Once selected, you can simply pr
 
 **Note that a sharing of assets between these two frontend types is not supported and not intended.**
 
+Besides the frontend's own media, the search uses the
+[media sources](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#media-sources) you have enabled, e.g.
+your own folders or the [VPinPlay media library](https://github.com/syd711/vpin-studio/wiki/VPin-Studio-Preferences#vpinplay-media).
+Disabled sources are not listed in the source selection.
+
+Downloads show their progress. If a download fails, the existing media file is kept and the error is shown.
+
 
 Depending on the selected screen, you have additional operations available, like 
 - a full-screen option for the loading screeen
